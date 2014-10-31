@@ -1,4 +1,4 @@
-## Implemented as of October 31, 2014
+### Implemented as of October 31, 2014
 * Single-image view
 * Two-page view
 * Scroll View
@@ -10,7 +10,7 @@
 * Compare view
 * Book-reading view
 
-## In progress
+### In progress
 * Make and view annotations
 * Bookmark and state saving
 * IIIF Image API compliance (1.1 and 2.0) 
@@ -18,7 +18,7 @@
 * New OpenSeadragon coordinate system
 * Additional workspace configurations
 
-## Backlog for 2.0 release
+### Backlog for 2.0 release
 
 * Free-form mode
 * Embed workspace - needs to be responsive to small widths
@@ -30,7 +30,7 @@
 * Updated MetadataView 
 * Non IIIF / Static Images
 
-## Deferred post-2.0 release
+### Deferred post-2.0 release
 * Transparency settings
 * Transcription / translation views
 * Mobile friendly /touch compatibility
