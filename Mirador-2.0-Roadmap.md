@@ -1,4 +1,5 @@
 ### Implemented as of October 31, 2014
+* Object load window
 * Single-image view
 * Two-page view
 * Scroll View
