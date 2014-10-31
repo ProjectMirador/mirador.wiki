@@ -24,8 +24,8 @@ Below is the development roadmap for Mirador 2.0. The scheduled release date is 
 ### Backlog for 2.0 release
 
 * Free-form mode
-* Embed workspace - needs to be responsive to small widths
-* Zen mode - preconfigured with no chrome
+* Embed workspace
+* Zen mode
 * Visual and UX design review
 * Dynamic ruler
 * Image choice
