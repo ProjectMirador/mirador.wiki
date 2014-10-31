@@ -1,3 +1,5 @@
+Below is the development roadmap for Mirador 2.0. The scheduled release date is **January 16, 2015**. 
+
 ### Implemented as of October 31, 2014
 * Object load window
 * Single-image view
