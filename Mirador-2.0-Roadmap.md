@@ -40,7 +40,7 @@ Below is the development roadmap for Mirador 2.0. The scheduled release date is 
 * Full support for collections
 
 ### Implemented as of October 31, 2014
-* **Object load window**. View a single image from an image in the workspace using OpenSeadragon.
+* **Object load window**.
 * Single-image view
 * Two-page view
 * Scroll View
