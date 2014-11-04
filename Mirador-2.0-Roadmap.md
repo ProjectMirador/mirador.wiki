@@ -69,3 +69,9 @@ Below is the development roadmap for Mirador 2.0. The scheduled release date is 
 * **Detail images**. The ability to display detail images as zoomable overlays on top of a base image.   
 * **Updated MetadataView**. An enhanced version of the metadata view that supports metadata fields, multiple languages and canvas-level metadata.  
 * **Non IIIF / Static Images**. Support for displaying images that are declared as part of a canvas but are not hosted by a IIIF-compliant service.
+
+## Deferred post-2.0 release
+* **Transparency settings**. When overlaying multiple images on a canvas the ability to change the transparency of an image to reveal the overlap between the images.  
+* **Transcription / translation views**. Special views specifically designed to display full transcriptions and translations of text. This may be side-by-side views of transcribed/translated texts, or overlays.  
+* **Mobile friendly**. Optimizations for mobile devices and full touch compatibility.  
+* **Full support for collections**. The ability to identify collections and load all manifests contained in a collection into the Mirador load window.
