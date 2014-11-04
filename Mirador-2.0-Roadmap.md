@@ -1,7 +1,7 @@
 Below is the development roadmap for Mirador 2.0. The scheduled release date is **January 16, 2015**. 
 
 ### Implemented as of October 31, 2014
-* **Object load window**.
+* **Object load window**. Redesigned view for selecting objects to add to the Mirador workspace. 
 * **Single-image view**. View a single image from an image in the workspace using OpenSeadragon.
 * **Two-page view**. Side-by-side, or “page-turn” view of two images simulating an open book or bound volume.  OpenSeadragon enables zooming and panning of both pages simultaneously. 
 * **Scroll View**. A continuous horizontal scroll of all images in an object.  Clicking an image in scroll view will take the user to single-image view. 
