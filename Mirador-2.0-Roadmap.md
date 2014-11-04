@@ -8,7 +8,7 @@ Below is the development roadmap for Mirador 2.0. The scheduled release date is 
 * **Thumbnail view**. A gallery / grid view of thumbnails for all images in an object. Clicking an image in thumbnail view will take the user to single-image view.  
 * **Thumbnail filmstrip**. A single row filmstrip of thumbnails can be displayed below the single image or two-page view to support navigation of the object.  Clicking an image in the filmstrip will take the user to that image or pair of images in the main viewport. 
 * **Table of contents**. Displays a table of contents to the left of the image viewport that enables the user to navigate the object. Derived from labels of ranges defined in the manifest.  
-* **Metadata view**. Basic metadata display derived from the manifest.  
+* **Metadata view**. Metadata display derived from the manifest, with support for metadata fields and multiple languages.  
 * **Compare view**. A workspace configuration that allows the user to add different objects and images to two side-by-side viewports that can be independently controlled for comparison.  
 * **Book-reading view**. A workspace configuration that displays a selected object in a single viewport in two-page view, with a horizontal thumbnail film-strip at the bottom of the viewport, and a table of contents to the left.  Optimized for a page-turned, book reading experience.  
 * **Configurable workspaces**. Allows implementers of Mirador to create and enable specific workspace configurations.  
@@ -28,7 +28,7 @@ Below is the development roadmap for Mirador 2.0. The scheduled release date is 
 * **Dynamic ruler**. Image and page-turn views will include a virtual ruler. The units of the ruler will be set by size information presented by the IIIF APIs.  If no size information is available, the user will be able to enter height, width and units to generate an appropriately scaled ruler. This is similar to Mirador 1.0.
 * **Image choice**. The ability to toggle between multiple full image representations of the same canvas.  Similar to image choice feature in Mirador 1.0.
 * **Detail images**. The ability to display detail images as zoomable overlays on top of a base image.   
-* **Updated MetadataView**. An enhanced version of the metadata view that supports metadata fields, multiple languages and canvas-level metadata.  
+* **Canvas-level metadata**. Support for display of metadata at the individual canvas level.  
 * **Non IIIF / Static Images**. Support for displaying images that are declared as part of a canvas but are not hosted by a IIIF-compliant service.
 
 ### Deferred post-2.0 release
