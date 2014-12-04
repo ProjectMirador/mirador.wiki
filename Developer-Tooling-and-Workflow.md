@@ -1,9 +1,11 @@
 # Background Information
 ## Javascript and Node
+
 ### The NPM package manager
 ### Javascript Resources
 ### Bower Package Manager
 ## Grunt
+[grunt](http://gruntjs.com/) is a task-runner for managing repetitive tasks involved in the development process, such as building, linting, format-checking, and compressing files, running tests and generating coverage reports, and reloading the browser on file changes (for interactive feedback of feature development).
 ### Building and Compressing
 ### Source Maps
 ### Livereload
@@ -12,6 +14,9 @@
 ## Jasmine and Istanbul
 ## Git Hooks
 ## Editorconfig and jsHint
+Contributors use a variety of text editors according to circumstance and preference. This can introduce inconsistencies in the source text files, such as spaces being replaced with tabs, indentation spans being shortened, and whitespace being added or subtracted from the end of lines. Using your editor's [EditorConfig](http://editorconfig.org/) plugin resolves these inconsistencies while allowing each developer to use her own preferences while developing.
+
+[JSHint](http://jshint.com) enforces the style of the code. Mirador uses the idiomatic.js styleguide. 
 # Cloning and Running the Project
 To begin working on the project, fork it on github or clone locally:
 `git clone https://github.com/IIIF/m2.git`
