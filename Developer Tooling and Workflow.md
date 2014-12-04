@@ -4,7 +4,7 @@
 #### Javascript Resources
 #### Bower Package Manager
 ### Project Management with Grunt
-[Grunt](http://gruntjs.com/) is a task-runner for managing repetitive tasks involved in the development process, such as building, linting, format-checking, and compressing files, running tests and generating coverage reports, and reloading the browser on file changes (for interactive feedback of feature development).
+[Grunt](http://gruntjs.com/) is a utility for managing repetitive tasks involved in the development process, such as building, linting, format-checking, and compressing files, running tests and generating coverage reports, and reloading the browser on file changes (for interactive feedback during feature development).
 #### Building and Compressing
 #### Source Maps
 #### Livereload
