@@ -1,3 +1,5 @@
+Mirador 2.0 was organised around making changes in user interaction and code quality and extensibility.The mock-ups that guided this process are available [ here ](http://sul-reader-test.stanford.edu/mocks/).
+
 At the end of each sprint, we record a video of our progress. Below are links to videos from our previous sprint demos, hosted on the IIIF Youtube Channel. Sprint 3 will wrap up on May 30th.   
 
 1.  Demo 1: [ Event Harness and basic initialisation ]()
