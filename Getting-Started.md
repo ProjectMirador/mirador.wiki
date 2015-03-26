@@ -1,5 +1,5 @@
 To begin working on the project, fork it on github or clone locally:
-`git clone https://github.com/IIIF/m2.git`
+`git clone https://github.com/IIIF/mirador.git`
 
 Install all dependencies with `npm install` and `bower install`. Run `grunt`.
 
