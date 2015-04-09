@@ -1,4 +1,4 @@
-Below is the development roadmap for Mirador 2.0. The scheduled release date is **January 16, 2015**. 
+Below is the development roadmap for Mirador 2.0.
 
 ### Implemented as of March 27th, 2015
 * **Object load window**. Redesigned view for selecting objects to add to the Mirador workspace, including support for loading manifests and collections.
