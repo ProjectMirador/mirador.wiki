@@ -35,4 +35,4 @@ If areas of the documentation are lacking or you believe you have a question or 
 The current roadmap and milestones are kept up-to-date through the wiki and issue tracker. Committers tend to be notified of issues as soon as they appear, and review all issues at least weekly. The roadmap is continuously updated with input from the community through the IIIF-Discuss and Mirador-Tech mailing lists, as well as at a bi-weekly conference call with several partners interested in Mirador-related developments.  
 
 ### Mirador Demo and Live Instances
-[Mirador Instances](https://github.com/IIIF/mirador/wiki/)
+[Mirador Instances](https://github.com/IIIF/mirador/wiki/Mirador-Instances)
