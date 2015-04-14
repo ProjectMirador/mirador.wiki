@@ -15,7 +15,6 @@ Below is the development roadmap for Mirador 2.0.
 * **IIIF API compliance**. Mirador can be used with image resources that are made available by IIIF-compliant services.  It will support versions 1.1 and 2.0 of the IIIF Image API and versions 1.0 and 2.0 of the IIIF Presentation API.
 * **Make annotations**. Allows a user to draw rectangular bounding boxes and then annotate the region of interest with text, images or media. Uses Annotator. 
 * **View annotations**.  Allows a user to view annotations of a canvas as highlighted regions and overlays. Uses Annotator. 
-  
 * **State saving and bookmarking**. The state of a Mirador session is autosaved frequently, including the objects being viewed, their zoom and pan position, and other options.  This allows the user to easily recover their session where they left off in case a browser crashes or is closed, or the user otherwise navigates away from Mirador.  The user can bookmark a session and share it with others using a persistent URL. 
 * **Additional workspace configurations/layouts**. The default Mirador installation will offer additional workspace configurations, including 2x2 and 3x3 comparison workspaces. 
 * **Embed workspace**.  Allows the user to generate embed code that will then allow them to embed their Mirador workspace in another webpage.  This will allow Mirador to be utilized as a component of a larger discovery environment, digital collection site or online research environment.  
@@ -30,6 +29,8 @@ Below is the development roadmap for Mirador 2.0.
 * **Canvas-level metadata**. Support for display of metadata at the individual canvas level.  
 * **Non IIIF / Static Images**. Support for displaying images that are declared as part of a canvas but are not hosted by a IIIF-compliant service.
 * **Internationalization**. Support for multiple languages in the user interface (Yale).
+* **Rotation**. Support for 90 degree rotations of images (SLU). 
+* **Image and color manipulation**. Support for brightness and contrast slider controls, toggle to greyscale, and color inversion (SLU). 
 
 ### Deferred post-2.1 release
 * **Transparency settings**. When overlaying multiple images on a canvas the ability to change the transparency of an image to reveal the overlap between the images.
