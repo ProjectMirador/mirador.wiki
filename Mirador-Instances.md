@@ -8,3 +8,6 @@ Side-by-side viewing of a manuscript that is now scattered in three parts in thr
 
 [BnF manuscripts related to Florus of Lyon](http://demos.biblissima-condorcet.fr/florus/manuscrits-florus/mirador/index.html) (Biblissima)  
 Mirador instance embedded in [this page](http://demos.biblissima-condorcet.fr/florus/), and initialized from a IIIF collection (i.e. from a `collectionURI`)
+
+[Biblissima IIIF endpoint](http://iiif.biblissima.fr/manifests/)  
+Mirador instance dynamically loading a manifest based on an Ark identifer passed in the URL (viewer is initialized as a single-object view of one Gallica item)
