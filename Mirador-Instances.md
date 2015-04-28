@@ -6,4 +6,5 @@ Side-by-side viewing of a medieval manuscript (coming from the [BVMM](http://bvm
 [Codex Florus dispersus](http://demos.biblissima-condorcet.fr/florus/florus-dispersus/mirador) (Biblissima)  
 Side-by-side viewing of a manuscript that is now scattered in three parts in three different libraries (Bibliothèque nationale de France, Bibliothèque de Genève, Bibliothèque nationale de la Russie à Saint-Pétersbourg). The first fragment is coming from [Gallica](http://gallica.bnf.fr/ark:/12148/btv1b8438674r) and the two others from [e-codices](http://e-codices.unifr.ch) (Virtual Manuscript Library of Switzerland).
 
-[BnF manuscripts related to Florus of Lyon](http://demos.biblissima-condorcet.fr/florus/manuscrits-florus/mirador/index.html) (Biblissima) (instance embedded in [this page](http://demos.biblissima-condorcet.fr/florus/))
+[BnF manuscripts related to Florus of Lyon](http://demos.biblissima-condorcet.fr/florus/manuscrits-florus/mirador/index.html) (Biblissima)  
+Mirador instance embedded in [this page](http://demos.biblissima-condorcet.fr/florus/), and initialized from a IIIF collection (i.e. from a `collectionURI`)
