@@ -5,14 +5,14 @@ __________________
 #####[For Contributors (You are submitting code to the IIIF/Mirador project)](#wiki-for-contributors)
 #####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
-[[Getting Started]]
+[[Getting Started]]   
 [Updating]()  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
 ## For Contributors
 [Getting Up and Running With a Development Instance]()  
-[Development Tooling and Workflow]()   
-[Making a Pull Request](https://github.com/IIIF/mirador/wiki/Making-a-Pull-Request)  
+[[Developer Tooling and Workflow]]   
+[[Making a Pull Request]]
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)    
 [Discussing Features and Community News]()  
 [Community Principles](https://github.com/IIIF/mirador/wiki/Community-Principles)
