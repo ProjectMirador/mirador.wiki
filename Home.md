@@ -5,7 +5,7 @@ __________________
 #####[For Contributors (You are submitting code to the IIIF/Mirador project)](#wiki-for-contributors)
 #####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
-[[Getting Started]    ]
+[[Getting Started]]
 [Updating]()  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
