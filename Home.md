@@ -12,7 +12,7 @@ __________________
 ## For Contributors
 [Getting Up and Running With a Development Instance]()  
 [[Developer Tooling and Workflow]]   
-[[Making a Pull Request]]
+[[Making a Pull Request]]   
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)    
 [Discussing Features and Community News]()  
 [Community Principles](https://github.com/IIIF/mirador/wiki/Community-Principles)
