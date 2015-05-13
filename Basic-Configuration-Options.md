@@ -23,11 +23,9 @@
 * **id**: [unique window ID - set by application and automatically gets set and saved by SaveController]
 * **displayLayout**: [_true_, false], whether or not to display all slot layout options, removing individual menu options is separate (see **layoutOptions**)
 * **layoutOptions**: control individual menu items in layout menu. if **displayLayout** is false, these options won't be applied
-*     {
-       * **newObject**: [_true_, false]
-       * **close**: [_true_, false]
-       * **slotRight**: [_true_, false]
-       * **slotLeft**: [_true_, false]
-       * **slotAbove**: [_true_, false]
-       * **slotBelow**: [_true_, false]
-*     }
+       * **layoutOptions.newObject**: [_true_, false]
+       * **layoutOptions.close**: [_true_, false]
+       * **layoutOptions.slotRight**: [_true_, false]
+       * **layoutOptions.slotLeft**: [_true_, false]
+       * **layoutOptions.slotAbove**: [_true_, false]
+       * **layoutOptions.slotBelow**: [_true_, false]
