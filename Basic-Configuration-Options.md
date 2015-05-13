@@ -1,6 +1,33 @@
 # Application-level Configuration
+* **id**: ID of HTML element that will be used by Mirador
+* **data**: Array of manifest URIs to load into Mirador.  Each item in the array must use the following format: `{ "manifestUri": "[Manifest URI]", "location": "[Institution Name]"}`
 * **saveSession**: Whether or not to save a user's session to local storage (Default: true)
 * **layout**: Default configuration of slots on load (Default: '1x1')
 * **mainMenuSettings.show**: Whether or not to display the top menu (Default: true)
+* **mainMenuSettings.buttons.bookmark**: Controls display of 'Bookmark' in the top menu (Default: true)
+* **mainMenuSettings.buttons.layout**: Controls display of 'Change Layout' in the top menu (Default: true)
+* **mainMenuSettings.buttons.options**: Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented. (Default: false)
+* **showAddFromURLBox**: Controls display of "Add new object from URL" on manifest listing page (Default: true)
 
 # Loaded Objects
+**windowObjects** is an array that indicates settings for individual windows in Mirador. Defaults are in _italics_.
+* **loadedManifest**: [Manifest URI] The manifest URI must be in **data**, above. 
+* **availableViews**: defaults to ['ThumbnailsView', 'ImageView', 'ScrollView', 'BookView'], any subset removes the others
+* **viewType**: The default view to load for this window. One of ['ThumbnailsView', 'ImageView', 'ScrollView', 'BookView'].  If using availableViews, must be in that subset
+* **canvasID**: [Canvas URI] If set, must reference a canvas in **loadedManifest**.  The window will open on this particular canvas.
+* **bottomPanel**: [_true_, false] whether or not to make the bottom panel available/visible in this window
+* **sidePanel**: [_true_, false] whether or not to make the side panel available/visible in this window
+* **overlay**: [_true_, false] whether or not to make the overlay (used for the metadata view) available/visible in this window
+* **annotationLayer**: [_true_, false] whether or not to make annotation layer available in this window
+* **windowOptions**: [data specific to the view type, such as OSD bounds and zoom level - automatically gets set and saved by SaveController]
+* **id**: [unique window ID - set by application and automatically gets set and saved by SaveController]
+* **displayLayout**: [_true_, false], whether or not to display all slot layout options, removing individual menu options is separate (see **layoutOptions**)
+* **layoutOptions**: control individual menu items in layout menu. if **displayLayout** is false, these options won't be applied
+*     {
+       * **newObject**: [_true_, false]
+       * **close**: [_true_, false]
+       * **slotRight**: [_true_, false]
+       * **slotLeft**: [_true_, false]
+       * **slotAbove**: [_true_, false]
+       * **slotBelow**: [_true_, false]
+*     }
