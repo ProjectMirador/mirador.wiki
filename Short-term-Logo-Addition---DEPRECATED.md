@@ -1,3 +1,4 @@
+_This is now deprecated.  Please use the [logo field] (http://iiif.io/api/presentation/2.0/#rights-and-licensing-properties) on the manifest to have your institution's logo display in Mirador_
 ### How to add a logo to the M2 repo
 
 1. Create your own branch!
