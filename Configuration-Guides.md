@@ -7,6 +7,7 @@ Without much configuration, Mirador initialises with most of its features enable
 ### Book Viewer
 ### Zen Mode (minimal interaction and options)
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
+
 ![a "Zen Mode" configuration](https://cloud.githubusercontent.com/assets/145874/9024728/1c2aa308-3894-11e5-9f7f-e9af615df3ba.png)
 
 The configuration and initialisation for this mode looks like this: 
@@ -17,25 +18,25 @@ Mirador({
           'show' : false
         },
         "data": [
-{"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json",
-                           "location": "My Repository"}
+           {"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json",
+            "location": "My Repository"}
           // For a working example, try...
-          // { "manifestUri": "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json",                           "location": "Stanford University"}
+          // {"manifestUri": "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json",
+          //  "location": "Stanford University"}
         ],
         "windowObjects": [
-              {
-"loadedManifest": "http://same/iiif/id/as/above/to/your/manifest.json",
+              {"loadedManifest": "http://same/iiif/id/as/above/to/your/manifest.json",
                 // For the example above:
                 // "loadedManifest": "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json",
-                "layoutOptions": {
+               "layoutOptions": {
                   "close": false,
                   "slotRight": false,
                   "slotLeft": false,
                   "slotAbove": false,
                   "slotBelow": false
-                }
-              }
-            ]
+               }
+             }
+           ]
       });
 ```
 ## Describing Initial State
