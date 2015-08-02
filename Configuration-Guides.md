@@ -1,7 +1,7 @@
 # Configuring Mirador
 Without much configuration, Mirador initialises with most of its features enabled by default. To create "stripped-down" views, features may be turned off or configured to behave differently through the initial configuration. Several of the more common configurations are described here.
 
-For a full list of configuration options, see the [[Complete Configuration API page|Complete-Configuration-API]].
+For a full list of configuration options, see the [[Complete Configuration API page|Complete-Configuration-API]]. Mirador uses the same configuration object for saving and managing its own state as you do for describing your preferences, so for an even more granular view, you can have a look at Mirador's internal default [settings file](https://github.com/IIIF/mirador/blob/master/js/src/settings.js). Any of these same options can be used on configuration.
 
 ## Getting Started
 Mirador is initialised by a javascript function call. This function call takes a single argument: the javascript configuration object. You might be familiar with this pattern from using jQuery plugins. 
@@ -32,8 +32,21 @@ This will display a blank Mirador workspace with your manifest loaded into the m
 
 The `id:...` property above is a string of the `id` attribute of the DOM element where you want to put Mirador. Mirador will fit the size of this container, so you'll need to use CSS to make it the size and shape you want Mirador to take.
 
-The `data: [...]` property, which is an array, contains a list of the IIIF Manifests you want your users to have access to in Mirador. Each manifest is an object (`{ ... }`), and have two valid properties: `manifestUri:...`, and `location:...` 
-It is important to note here that 
+The `data: [...]` property, which is an array, contains a list of the IIIF Manifests you want your users to have access to in Mirador. Each manifest is an object (`{ ... }`), and have two valid properties: `manifestUri:...`, and `location:...`.
+
+`manifestUri` is the URI (and @id field) of your [IIIF Presentation API Manifest](http://iiif.io/api/presentation/2.0/#manifest).
+
+`location` is a string representing your image repository or institution. This will appear in the manifest listing interface so the user will know where the resource comes from.
+
+It is important to note here that you may need to place the initialisation call inside of an onLoad handler, such as jQuery's. This will cause Mirador to initialise only after the DOM (and in particular the DOM element whose `id` you pass into the configuration, has finished loading).
+
+````
+$(function() {
+  Mirador({
+    // Your configuration here...
+  }); 
+});
+````
 ## Common Recipes
 ### Full-screen, Full-options
 For a full-screen Mirador instance 
@@ -73,6 +86,7 @@ Mirador({
       });
 ```
 ## Describing Initial State
+In many cases, you will want to control exactly what state Mirador will be in when it opens, such has having a certain number of windows already opened into a comparison layout. This section will walk through the different kinds of initial state you can specify through the configuration options.
 ### Opening onto the Object Listing Page
 ### Specifying Open Windows in the Workspace
 ### Describing Comparison Layouts
