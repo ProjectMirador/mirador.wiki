@@ -1,5 +1,5 @@
 # Configuring Mirador
-Without much configuration, Mirador initialises with most of its features enabled by default. To create "stripped-down" views, features may be turned off or configured to behave differently through the initial configuration. Several of the more common configurations are described here.
+Without much configuration, Mirador initialises with most of its features enabled by default. To create "stripped-down" views, features may be turned off or configured to behave differently through the initial configuration options. Several of the more common configurations are described here.
 
 For a full list of configuration options, see the [[Complete Configuration API page|Complete-Configuration-API]]. Mirador uses the same configuration object for saving and managing its own state as you do for describing your preferences, so for an even more granular view, you can have a look at Mirador's internal default [settings file](https://github.com/IIIF/mirador/blob/master/js/src/settings.js). Any of these same options can be used on configuration.
 
@@ -8,7 +8,7 @@ Mirador is initialised by a javascript function call. This function call takes a
 
 The configuration object is just a normal [javascript object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer), and looks something like this:
 
-````
+````javascript
 {
 optionName: optionValue
 // More Options ...
@@ -17,7 +17,7 @@ optionName: optionValue
 
 The simplest valid configuration for mirador looks like this:
 
-````
+````javascript
  Mirador({
         id: "viewer",
         data: [
@@ -38,9 +38,9 @@ The `data: [...]` property, which is an array, contains a list of the IIIF Manif
 
 `location` is a string representing your image repository or institution. This will appear in the manifest listing interface so the user will know where the resource comes from.
 
-It is important to note here that you may need to place the initialisation call inside of an onLoad handler, such as jQuery's. This will cause Mirador to initialise only after the DOM (and in particular the DOM element whose `id` you pass into the configuration, has finished loading).
+It is important to note here that you may need to place the initialisation call inside of an "[onload](https://developer.mozilla.org/en-US/docs/Web/API/GlobalEventHandlers/onload)" handler, such as [jQuery's](https://learn.jquery.com/using-jquery-core/document-ready/). This will cause Mirador to initialise only after the DOM (and in particular the DOM element whose `id` attribute value you pass into the configuration) has finished loading.
 
-````
+````javascript
 $(function() {
   Mirador({
     // Your configuration here...
@@ -48,9 +48,21 @@ $(function() {
 });
 ````
 ## Common Recipes
+The three most common configurations for Mirador are listed below. More advanced kinds of configuration, as well as smaller, more specific toggles, are covered in the following sections.
 ### Full-screen, Full-options
-For a full-screen Mirador instance 
+One of the most common configurations is a full-screen deployment with the default features activated. Little is needed to achieve this configuration, but examining its several parts and modifications is useful in understanding more complex configurations.
+#### The Container
+#### Adding Manifests
+#### Specifying Which Manifests Will Be Open
+#### Common Additional Configurations
+When using the full-screen full-featured configuration, many deployers' next questions are: 
+- How do I populate a Mirador instance dynamically?
+- How do I enable Mirador's annotation feature?
+- How do I save and share the current workspace of a Mirador instance?
+- How do I open more than one window on load?
+- How do I describe the layout of windows?
 ### Book Viewer
+This configuration provides a minimal, zooming book reader, similar to the Internet Archive Bookreader. The instance is configured to show a specific book of the developer's choosing, displayed in a 2-page spread with a collapsible table of contents for navigation. This section also describes a number of other features the developer may wish to disable depending on the particular book reading experience desired. 
 ### Zen Mode (minimal interaction and options)
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
 
@@ -91,9 +103,12 @@ In many cases, you will want to control exactly what state Mirador will be in wh
 ### Specifying Open Windows in the Workspace
 ### Describing Comparison Layouts
 ## Embedding
+### iFrame
+### Within the Same Page (Multiple Instances)
 ## Advanced
 ### Adding a Logo or Title to the Menu Bar 
 ### Setting Limits on User Interaction (Common Features to Turn On and Off)
+### Controlling Mirador Dynamically
 ### Theming
 ### Adding Tools or Functionality
 ### Creating Modules
