@@ -61,6 +61,7 @@ When using the full-screen full-featured configuration, many deployers' next que
 - How do I save and share the current workspace of a Mirador instance?
 - How do I open more than one window on load?
 - How do I describe the layout of windows?
+
 ### Book Viewer
 This configuration provides a minimal, zooming book reader, similar to the Internet Archive Bookreader. The instance is configured to show a specific book of the developer's choosing, displayed in a 2-page spread with a collapsible table of contents for navigation. This section also describes a number of other features the developer may wish to disable depending on the particular book reading experience desired. 
 ### Zen Mode (minimal interaction and options)
