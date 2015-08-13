@@ -107,6 +107,10 @@ ready for review
 - Flexibly rearrange tools, panels, etc. (above or below, big or small)
 
 ## Mock Ups
+These are the base mock-ups. More details about each segment can be found in the relevant github issues. In general the design centres around the addition of a new tabbed side panel that provides a text representation of manifest structure and related content (such as the table of contents, multiple sequences, detail and alternate imagery, and annotations from multiple lists), as well as the addition of a new, movable panel to house the contents of user-selected annotation lists and their editing tools.  
+
+Focusing on the transcription and translation use cases: lists of transcription or translation annotations in the "texts" or "annotations" panel may be clicked to open a bottom panel for easier reading and for editing. This transcription reading and editing panel may be repositioned to the right or to the bottom as desired, and multiple opened lists will be placed on top of each other or side-by-side in the moveable annotations panel. Editing is done "in-place" for an annotation, and new annotations or full page annotations workflows are initiated from the panel corresponding to the list that is open. A set of keyboard shortcuts were described to support a smooth (and accessible) transcription workflow. Again, more detailed information should be in the relevant github issues.
+
 ![](https://cloud.githubusercontent.com/assets/145874/9209693/bdbfff3e-402c-11e5-9628-655666c570ee.png)
 ![](https://cloud.githubusercontent.com/assets/145874/9209694/bdc33302-402c-11e5-8ddc-46dd0292588f.png)
 ![](https://cloud.githubusercontent.com/assets/145874/9209695/bdc34aa4-402c-11e5-9050-743029c9501a.png)
