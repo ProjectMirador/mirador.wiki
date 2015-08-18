@@ -19,6 +19,8 @@
 * **sidePanel**: [_true_, false] whether or not to make the side panel available/visible in this window
 * **overlay**: [_true_, false] whether or not to make the overlay (used for the metadata view) available/visible in this window
 * **annotationLayer**: [_true_, false] whether or not to make annotation layer available in this window
+* **annotationCreation**: [_true_, false] whether or not to make annotation creation available in this window, only valid if annotationLayer is set to True and an annotationEndpoint is defined. This setting does NOT affect whether or not a user can edit an individual annotation that has already been created.
+* **fullScreen**: [_true_, false] whether or not to make the full screen button visible to user
 * **windowOptions**: [data specific to the view type, such as OSD bounds and zoom level - automatically gets set and saved by SaveController]
 * **id**: [unique window ID - set by application and automatically gets set and saved by SaveController]
 * **displayLayout**: [_true_, false], whether or not to display all slot layout options, removing individual menu options is separate (see **layoutOptions**)
