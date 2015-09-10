@@ -107,7 +107,66 @@ In many cases, you will want to control exactly what state Mirador will be in wh
 ### iFrame
 ### Within the Same Page (Multiple Instances)
 ## Advanced
-### Adding a Logo or Title to the Menu Bar 
+### Adding Buttons to the Menu Bar
+Additional buttons can be added to Mirador via a `userButtons` setting in the configuration object.  This setting defaults to `null`, but can be set to an `Array` of `Object`s representing links to be added to the menu.
+
+These objects can have the following properties:
+
+| Property | Description  |
+| -------- | ------------ |
+| `label`&nbsp;**(required)** | text label assigned to the link created |
+| `attributes` | HTML attributes to add to the `<a>` tag. If there is a callback attribute for this button, this MUST exist and MUST contain an `id` value. |
+| `li_attributes` | HTML attributes to add to the `<li>` tag for this button. |
+| `iconClass` | An HTML class or space-separated list of classes. If present, an empty span with said classes will be prepended to the contents of the `<a>` tag within the button. |
+| `sublist` | a sublist of buttons, with the same structure as the primary list. Used for implementing dropdowns and other submenus |
+| `ul_attributes` | If the button contains a sublist, this contains attributes to attach to the `<ul>` tag for that sublist. Otherwise ignored |
+| `callback` | boolean value - if true, an error will be thrown if the button doesn't contain an `id` property. |
+
+As an example, here's an abridged version of the relevant configuration in use at Harvard as of 2015-9-10:
+
+```javascript
+Mirador({
+  "mainMenuSettings" : {
+      "userButtons": [
+        {"label": "Help",
+         "iconClass": "fa fa-question-circle",
+         "attributes": { "class": "help", "href": "http://nrs.harvard.edu/urn-3:hul.ois:hlviewerhelp"}},
+        {"label": "Cite",
+         "iconClass": "fa fa-quote-left",
+         "attributes": { "class": "cite", "href": "#no-op"}},
+        {"label": "Related Links",
+         "iconClass": "fa fa-link",
+         "attributes": { "class": "links", "href": "#no-op"}},
+      ]
+    }
+});
+```
+
+Which produces the following HTML added to Mirador's main menu:
+
+```html
+<ul class="user-buttons mirador-main-menu">
+  <li>
+    <a class="help" href="http://nrs.harvard.edu/urn-3:hul.ois:hlviewerhelp">
+      <span class="fa fa-question-circle">
+      </span> Help
+    </a>
+  </li>
+  <li>
+    <a class="cite" href="#no-op">
+      <span class="fa fa-quote-left">
+      </span> Cite
+    </a>
+  </li>
+  <li>
+    <a class="links" href="#no-op">
+      <span class="fa fa-link">
+      </span> Related Links
+    </a>
+  </li>
+</ul>
+```
+### Adding a Logo or Title to the Menu Bar
 ### Setting Limits on User Interaction (Common Features to Turn On and Off)
 ### Controlling Mirador Dynamically
 ### Theming
