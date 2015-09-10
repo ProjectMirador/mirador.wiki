@@ -6,6 +6,7 @@ The following tours of Mirador's sub-systems will give a useful orientation towa
 ## Saving
 ## Windowing
 ## Manifest Processing
+## Request Handling
 ## Event System and Component Synchronisation
 ## Annotation Loading and Saving
 ## Annotation Rendering
