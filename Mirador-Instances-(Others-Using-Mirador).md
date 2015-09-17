@@ -12,3 +12,6 @@ Mirador instance embedded in [this page](http://demos.biblissima-condorcet.fr/fl
 
 [Biblissima IIIF endpoint](http://iiif.biblissima.fr/manifests/)  
 Mirador instance dynamically loading a manifest based on an Ark identifer passed in the URL (viewer is initialized as a single-object view of one Gallica item)
+
+[Harvard Library page turner for the Digital Repository Service](http://iiif.lib.harvard.edu/manifests/view/drs:5981093$7b)  
+Mirador instance dynamically loading a manifest based on a DRS identifer and page positioning parameters passed in the URL. The viewer has been enhanced with Harvard branding and a plugable toolbar that links to local Harvard APIs for citations, full text search, and printing to PDF.
