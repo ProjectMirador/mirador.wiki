@@ -167,6 +167,35 @@ Which produces the following HTML added to Mirador's main menu:
 </ul>
 ```
 ### Adding a Logo or Title to the Menu Bar
+
+Adding a user-logo is quite similar to creating a user-button except that it expects an object rather than an array. So after you've finished adding your custom buttons you can add your logo like this: 
+
+    Mirador({
+      "mainMenuSettings" : {
+        "userButtons": [
+           {"label": "Help",
+            "iconClass": "fa fa-question-circle",
+            "attributes": { "class": "help", "href": "http://nrs.harvard.edu/urn-3:hul.ois:hlviewerhelp"}},
+           {"label": "Cite",
+            "iconClass": "fa fa-quote-left",
+            "attributes": { "class": "cite", "href": "#no-op"}},
+           {"label": "Related Links",
+            "iconClass": "fa fa-link",
+            "attributes": { "class": "links", "href": "#no-op"}},
+          ],
+        "userLogo": {
+            "label": "Sentences Commentary Text Archive Image Viewer", 
+            "attributes": { "id": "scta-logo", "href": "http://scta.info"}
+         }
+       }
+     });
+
+A couple of working examples can be found here:
+
+* [https://github.com/harvard-library/metadata_server/blob/master/manifests/st atic/manifests/dev.js#L135](https://github.com/harvard-library/metadata_server/blob/master/manifests/st atic/manifests/dev.js#L135)
+* [https://github.com/jeffreycwitt/mirador/blob/master/index.html#L47](https://github.com/jeffreycwitt/mirador/blob/master/index.html#L47)
+
+
 ### Setting Limits on User Interaction (Common Features to Turn On and Off)
 ### Controlling Mirador Dynamically
 ### Theming
