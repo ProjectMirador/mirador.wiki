@@ -55,12 +55,13 @@ One of the most common configurations is a full-screen deployment with the defau
 #### Adding Manifests
 #### Specifying Which Manifests Will Be Open
 You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbNail` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbNail` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
-       
+     Mirador({
        "windowObjects" : [
           {"loadedManifest" : "http://scta.info/iiif/pg-lon/manifest", 
           "canvasID" : "http://scta.info/iiif/pg-lon/canvas/L20r", 
           "viewType" : "ImageView"}
-        ] 
+        ]
+      }); 
 #### Common Additional Configurations
 When using the full-screen full-featured configuration, many deployers' next questions are: 
 - How do I populate a Mirador instance dynamically?
