@@ -224,8 +224,9 @@ Adding a user-logo is quite similar to creating a user-button except that it exp
 
 A couple of working examples can be found here:
 
-* [https://github.com/harvard-library/metadata_server/blob/master/manifests/st atic/manifests/dev.js#L135](https://github.com/harvard-library/metadata_server/blob/master/manifests/st atic/manifests/dev.js#L135)
+* [https://github.com/harvard-library/metadata_server/blob/master/manifests/static/manifests/dev.js#L135](https://github.com/harvard-library/metadata_server/blob/master/manifests/static/manifests/dev.js#L135)
 * [https://github.com/jeffreycwitt/mirador/blob/master/index.html#L47](https://github.com/jeffreycwitt/mirador/blob/master/index.html#L47)
+* [https://github.com/regisrob/demos.biblissima/blob/master/mirador/index.html#L54](https://github.com/regisrob/demos.biblissima/blob/master/mirador/index.html#L54)
 
 
 ### Setting Limits on User Interaction (Common Features to Turn On and Off)
