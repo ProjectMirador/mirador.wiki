@@ -14,7 +14,6 @@ If you are using an annotation database that does not already have an available 
 ### Required Adaptor Properties
 * `annotationsList` - a current list of open annotations
 * `dfd` - a Deferred object that is resolved when searches are complete
-* `windowID` - id of window that is interacting with the endpoint
 
 ### Required Adaptor Methods
 * `init()` : initializes any adaptor-specific properties
