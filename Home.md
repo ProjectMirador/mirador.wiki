@@ -13,7 +13,7 @@ __________________
 ## For Contributors
 [[Getting Started]]  
 [[Mirador Initialization]]  
-[[Annotation Layer]] 
+[[Annotation Layer]]  
 [[Complete Configuration API]]  
 [[Developer Tooling and Workflow]]   
 [[Making a Pull Request]]   
