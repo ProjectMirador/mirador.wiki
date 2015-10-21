@@ -160,6 +160,7 @@ Mirador({
                 // For the example above:
                 // "loadedManifest": "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json",
                // "canvasID" : "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/canvas/canvas-1"
+               "viewType" : "ImageView",
                "displayLayout": false,
                "bottomPanel" : false,
                "sidePanel" : false,
