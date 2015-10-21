@@ -7,11 +7,12 @@ __________________
 ## For Integrators  
 [[Getting Started]]
 [[Complete Configuration API]]
-[[Mirador Initialization]]  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
 ## For Contributors
-[Getting Up and Running With a Development Instance]()  
+[[Getting Started]]
+[[Mirador Initialization]]  
+[[Complete Configuration API]]
 [[Developer Tooling and Workflow]]   
 [[Making a Pull Request]]   
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)    
