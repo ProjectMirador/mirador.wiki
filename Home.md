@@ -6,6 +6,7 @@ __________________
 #####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
 [[Getting Started]]  
+[[Configuration Guides]]  
 [[Complete Configuration API]]  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
