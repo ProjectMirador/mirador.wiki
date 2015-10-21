@@ -6,7 +6,7 @@
 #### [CATCH/Annotator](https://github.com/annotationsatharvard/catcha)
 ## Enabling Mirador to Communicate With this Backend
 ### Available Adaptor Modules
-#### [CATCH/Annotator](https://github.com/IIIF/mirador/blob/master/js/src/annotations/catchEndpoint.js)
+#### [CatchEndpoint](https://github.com/IIIF/mirador/blob/master/js/src/annotations/catchEndpoint.js)
 #### SimpleAnnotationServer
 #### Elastic Search
 #### Triannon
