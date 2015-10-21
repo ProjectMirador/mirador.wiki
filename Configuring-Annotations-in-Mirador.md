@@ -12,4 +12,20 @@
 #### Triannon
 ### Necessary Configuration Options
 #### Required Options
+```javascript
+{
+ "name" : "Name of backend",
+ "module" : "NameEndpoint" (e.g. CatchEndpoint)
+}
+```
 #### Module-specific Options 
+```javascript
+{
+ "name" : "Name of backend",
+ "module" : "NameEndpoint", //e.g. CatchEndpoint
+ "options" : {
+   key1 : value1, //whatever the endpoint needs, such as URL, API Key, etc
+   key2 : value2
+ }
+}
+```
