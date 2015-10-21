@@ -5,10 +5,10 @@
 ### Available Backends
 ## Enabling Mirador to Communicate With this Backend
 ### Available Adaptor Modules
+#### (CATCH/Annotator)[https://github.com/annotationsatharvard/catcha]
 #### SimpleAnnotationServer
 #### Elastic Search
 #### Triannon
-#### CATCH/Annotator
 ### Necessary Configuration Options
 #### Required Options
 #### Module-specific Options 
