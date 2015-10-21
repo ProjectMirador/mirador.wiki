@@ -14,12 +14,11 @@ If you are using an annotation database that does not already have an available 
 ### Required Adaptor Properties
 * `annotationsList` - a current list of open annotations
 * `dfd` - a Deferred object that is resolved when searches are complete
-* `uri` - current canvas URI
 * `windowID` - id of window that is interacting with the endpoint
 
 ### Required Adaptor Methods
 * `init()` : initializes any adaptor-specific properties
-* `search(options, successCallback, errorCallback)` : searches the endpoint given a set of key/value pair options. On success of the AJAX call, this function updates `annotationsList` with the latest set of open annotations and resolves the `dfd` object.  If the endpoint does not return open annotations, use the optional method `getAnnotationInOA`.
+* `search(options, successCallback, errorCallback)` : searches the endpoint given a set of key/value pair options (including {"uri" : "[canvas-id"}). On success of the AJAX call, this function updates `annotationsList` with the latest set of open annotations and resolves the `dfd` object.  If the endpoint does not return open annotations, use the optional method `getAnnotationInOA`.
 * `create(oaAnnotation, successCallback, errorCallback)` : passes a new annotation to the endpoint.  If the endpoint does not use the OA model, use the optional method `getAnnotationInEndpoint`.  Upon successful creation of the annotation, this method passes the open annotation to `successCallback`. Mirador supplies the success and error callbacks when it calls this method.
 * `update(oaAnnotation, successCallback, errorCallback)` : passes an existing OA annotation that needs to be updated in the endpoint. If the endpoint does not use the OA model, use the optional method `getAnnotationInEndpoint`. Mirador supplies the success and error callbacks when it calls this method.
 * `deleteAnnotation(annotationID, successCallback, errorCallback)` : deletes an existing annotation in the endpoint by the annotation's id.  Mirador supplies the success and error callbacks when it calls this method.
