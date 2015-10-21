@@ -2,7 +2,7 @@
 
 ## The main-menu-bar and mirador-viewer wrapper
 
-When a `$.Mirador` object is initiated from the `index.html` file, this initializes the `$.Viewer` ([viewer.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js)) using any config information specified in the `$.Mirador` object.
+When a `$.Mirador` object is initialized in `index.html`, this initializes the `$.Viewer` ([viewer.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js)) using any config information specified in the `$.Mirador` object.
 
 The initialization of the `$.Viewer` object then does a lot of work.
 
