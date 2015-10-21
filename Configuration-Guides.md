@@ -77,7 +77,7 @@ Second, you can pass in an object pointing to a `collectionUri`, which contains 
 Note that, at the present, Mirador can only parse collections that are one level deep. So if your collection data is a collection of collections, Mirador will not be able to find your manifests. Supporting more complicated collections is on the Mirador roadmap.
 
 #### Specifying Which Manifests Will Be Open
-You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbNail` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbNail` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
+You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
      
      Mirador({
        "windowObjects" : [
