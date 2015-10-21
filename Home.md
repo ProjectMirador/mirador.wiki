@@ -5,14 +5,14 @@ __________________
 #####[For Contributors (You are submitting code to the IIIF/Mirador project)](#wiki-for-contributors)
 #####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
-[[Getting Started]]
-[[Complete Configuration API]]
+[[Getting Started]]  
+[[Complete Configuration API]]  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
 ## For Contributors
-[[Getting Started]]
+[[Getting Started]]  
 [[Mirador Initialization]]  
-[[Complete Configuration API]]
+[[Complete Configuration API]]  
 [[Developer Tooling and Workflow]]   
 [[Making a Pull Request]]   
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)    
