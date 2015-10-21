@@ -1,4 +1,4 @@
-#Mirador Initialize Walk Through
+#Mirador Initialization Walk Through
 
 ## The main-menu-bar and mirador-viewer wrapper
 
