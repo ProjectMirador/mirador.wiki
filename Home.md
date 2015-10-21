@@ -6,7 +6,7 @@ __________________
 #####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
 [[Getting Started]]   
-[Updating]()  
+[[Mirador Initialization]]  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
 ## For Contributors
