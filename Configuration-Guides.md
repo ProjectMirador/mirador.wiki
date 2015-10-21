@@ -123,7 +123,6 @@ You can specify which manifest will be open when the page loads by using the `wi
 ```
 ##### Common Additional Configurations
 When using the full-screen full-featured configuration, many deployers' next questions are: 
-- How do I populate a Mirador instance dynamically?
 - How do I enable Mirador's annotation feature?
 - How do I save and share the current workspace of a Mirador instance?
 - How do I open more than one window on load?
