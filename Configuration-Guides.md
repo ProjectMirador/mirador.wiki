@@ -99,6 +99,14 @@ Second, you can pass in an object pointing to a `collectionUri`, which contains 
 ```
 Note that, at the present, Mirador can only parse collections that are one level deep. So if your collection data is a collection of collections, Mirador will not be able to find your manifests. Supporting more complicated collections is on the Mirador roadmap.
 
+Within the application, there are two other ways for end users to add manifests to Mirador:
+
+1. If `showAddFromURLBox` has not been disabled, an end user can add a known IIIF manifest URL through the `Add new object from URL` box
+<img width="1355" alt="screen shot 2015-10-21 at 3 33 50 pm" src="https://cloud.githubusercontent.com/assets/2371632/10647890/3ece96f8-7809-11e5-9ac9-c0a9f76685eb.png">
+
+2. Mirador can handle an end user dropping a IIIF manifest into a window using [IIIF Drag-and-drop](http://zimeon.github.io/iiif-dragndrop/)
+![drag_and_drop](https://cloud.githubusercontent.com/assets/2371632/10648186/fe55be06-780a-11e5-9cdc-766533902602.gif)
+
 ##### Specifying Which Manifests Will Be Open
 You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
      
