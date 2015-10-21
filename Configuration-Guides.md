@@ -21,7 +21,7 @@ The simplest valid configuration for mirador looks like this:
  Mirador({
         id: "viewer",
         data: [
-           {"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json"}
+           {"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json", location : "My Repository"}
         ]
       });
 ````
@@ -48,45 +48,72 @@ $(function() {
 });
 ````
 ## Common Recipes
-The three most common configurations for Mirador are listed below. More advanced kinds of configuration, as well as smaller, more specific toggles, are covered in the following sections.
+The three most common configurations (Full Options, Book Viewer, Zen Mode) for Mirador are listed below. More advanced kinds of configuration, as well as smaller, more specific toggles, are covered in the following sections.
 ### Full-screen, Full-options
-One of the most common configurations is a full-screen deployment with the default features activated. Little is needed to achieve this configuration, but examining its several parts and modifications is useful in understanding more complex configurations.
-#### The Container
-#### Adding Manifests
+One of the most common configurations is a full-screen deployment with all of the default features activated. Little is needed to achieve this configuration, but examining its several parts and modifications is useful in understanding more complex configurations.
+##### The Container
+In order to initialize Mirador, it needs to be attached to an existing HTML div through that div's id.  For example:
+```html
+<!DOCTYPE html>
+...
+<body>
+  // An element to contain the viewer instance.
+  <div id="viewer"></div>
+
+  <script src="build/mirador/mirador.js"></script>
+  <script type="text/javascript">
+    $(function() {
+      Mirador({
+        "id": "viewer", // The CSS ID selector for the containing element.
+        "data": [ 
+         ...
+        ],
+      });
+    });
+  </script>
+</body>
+</html>
+```
+##### Adding Manifests
 
 There are a couple of different ways you can add manifests to your Mirador instance. 
 
 First you can pass objects into the data array that identify the desired `manifestUri`. See below.
 
+```javascript
      Mirador({
         id: "viewer",
         data: [
-           {"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json"}
+           {"manifestUri": "http://iiif/id/and/uri/of/your/manifest.json", location : "My Repository"}
         ]
       });
-
+```
 Second, you can pass in an object pointing to a `collectionUri`, which contains a list of manifests that Mirador will parse. See below. 
-    
+```javascript    
      Mirador({
         id: "viewer",
         data: [
            {"collectionUri": "http://iiif/id/and/uri/of/your/collection.json"}
         ]
       });
-
+```
 Note that, at the present, Mirador can only parse collections that are one level deep. So if your collection data is a collection of collections, Mirador will not be able to find your manifests. Supporting more complicated collections is on the Mirador roadmap.
 
-#### Specifying Which Manifests Will Be Open
+##### Specifying Which Manifests Will Be Open
 You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
      
+```javascript
      Mirador({
+       ...
        "windowObjects" : [
-          {"loadedManifest" : "http://scta.info/iiif/pg-lon/manifest", 
-          "canvasID" : "http://scta.info/iiif/pg-lon/canvas/L20r", 
+          {
+          "loadedManifest" : "http://iiif/id/and/uri/of/your/manifest.json", 
+          "canvasID" : "http://iiif/id/and/uri/of/your/canvas/canvas-id", 
           "viewType" : "ImageView"}
         ]
       }); 
-#### Common Additional Configurations
+```
+##### Common Additional Configurations
 When using the full-screen full-featured configuration, many deployers' next questions are: 
 - How do I populate a Mirador instance dynamically?
 - How do I enable Mirador's annotation feature?
@@ -96,6 +123,17 @@ When using the full-screen full-featured configuration, many deployers' next que
 
 ### Book Viewer
 This configuration provides a minimal, zooming book reader, similar to the Internet Archive Bookreader. The instance is configured to show a specific book of the developer's choosing, displayed in a 2-page spread with a collapsible table of contents for navigation. This section also describes a number of other features the developer may wish to disable depending on the particular book reading experience desired. 
+```javascript
+Mirador({
+       ...
+       "windowObjects" : [
+          {
+          "loadedManifest" : "http://iiif/id/and/uri/of/your/manifest.json", 
+          "canvasID" : "http://iiif/id/and/uri/of/your/canvas/canvas-id", 
+          "viewType" : "BookView"}
+        ]
+      });
+``` 
 ### Zen Mode (minimal interaction and options)
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
 
@@ -116,16 +154,16 @@ Mirador({
           //  "location": "Stanford University"}
         ],
         "windowObjects": [
-              {"loadedManifest": "http://same/iiif/id/as/above/to/your/manifest.json",
+              {
+               "loadedManifest": "http://same/iiif/id/as/above/to/your/manifest.json",
+               "canvasID" : "http://iiif/id/and/uri/of/your/canvas/canvas-id",
                 // For the example above:
                 // "loadedManifest": "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json",
-               "layoutOptions": {
-                  "close": false,
-                  "slotRight": false,
-                  "slotLeft": false,
-                  "slotAbove": false,
-                  "slotBelow": false
-               }
+               // "canvasID" : "http://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/canvas/canvas-1"
+               "displayLayout": false,
+               "bottomPanel" : false,
+               "sidePanel" : false,
+               "annotationLayer" : false
              }
            ]
       });
