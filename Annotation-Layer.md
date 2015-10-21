@@ -1,10 +1,10 @@
-#What happens when you click the annotation button?
+#What happens when a user clicks the annotation button?
 
 When a user clicks on the "comments icon," they are clicking on a link found in the `$.Hud` template. When clicked, this fires an event bound to the class `.mirador-osd-annotations-layer`. 
 
 This event in turn looks for the the `annoState` state machine and calls a function depending on the current state of this state machine.
 
-When the `$.Hud` object is created it first fires a function called `createStateMachine()` which creates a new `StateMachine` assigned to `this.annoState.` In the creation of this `StateMachine` a number of callback events are defined that will trigger depending on the current state of the machine.
+When the `$.Hud` object is created it first fires a function called `createStateMachine()` which creates a new `StateMachine` assigned to `annoState`. In the creation of this `StateMachine` a number of callback events are defined that will trigger depending on the current state of the machine.
 
 The states are:
 * **none**: the initial state
@@ -36,8 +36,6 @@ It is finally here in the `$.OsdCanvasRenderer` that the blue boxes the user see
 But it is not immediately obvious when this is done because `$.OsdCanvasRenderer` does not actually call any functions on initialization. However, it does have a `render()` function. 
 
 `render()` takes the list array and, for each annotation within the list, creates a div and places that div on the designated regions of the OpenSeadragon canvas. To do this, it uses `parseRegion()` to get the coordinates of the annotation and then uses `getOsdFrame()` to create rectangle bounds on the OSD canvas.
-
-[it's unclear to me from looking at `parseRegion` and `getOsdFrame` what the UI will do if the annotations is on the entire canvas and no specific coordinate region is mentioned.]
 
 But the question remains, when did `render()` get fired? For this we have to return to `$.AnnotationsLayer`.
 
