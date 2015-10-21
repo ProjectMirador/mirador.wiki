@@ -4,7 +4,7 @@ Manifests that contain valid [Annotation Lists](http://iiif.io/api/presentation/
 ### Setting Up a Backend Annotation Store
 You can use any annotation database to store/retrieve annotations for Mirador.  This requires writing an adaptor in Mirador to communicate with your database (see **Enabling Mirador to Communicate With a Backend**)
 #### Available Backends
-* [CATCH/Annotator](https://github.com/annotationsatharvard/catcha)  
+* [CATCH](https://github.com/annotationsatharvard/catcha)  
 * SimpleAnnotationServer
 * Elastic Search
 * Triannon
