@@ -2,17 +2,17 @@
 
 ## The main-menu-bar and mirador-viewer wrapper
 
-When a `$.Mirador` object is initialized in `index.html`, this initializes the `$.Viewer` ([viewer.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js)) using any config information specified in the `$.Mirador` object.
+When a `$.Mirador` object is initialized in `index.html`, this initializes `$.Viewer` ([viewer.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js)) using any config information specified in the `$.Mirador` object.
 
-The initialization of the `$.Viewer` object then does a lot of work.
+The initialization of `$.Viewer` then does a lot of work.
 
-First, it builds the `$.mainMenu` object (that is, if `showMainMenu` is set to true) ([line 61](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js#L61)) and adds this as a property to the $.Viewer object.
+First, it builds the `$.mainMenu` object (that is, if `showMainMenu` is set to true) ([line 61](https://github.com/IIIF/mirador/blob/master/js/src/viewer.js#L61)) and adds this as a property to $.Viewer.
 
-The `$.mainMenu` object is defined in [/viewer/mainMenu.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer/mainMenu.js)). On [line 37](https://github.com/IIIF/mirador/blob/master/js/src/viewer/mainMenu.js#L37), the object initialization function uses this jQuery `appendTo()` method to append the main menu into the DOM tree as `div.mirador-main-menu-bar` positioned as a direct child of `div.viewer` or whatever `div` id was specified in the original `$.Mirador` object setup. 
+`$.mainMenu` is defined in [/viewer/mainMenu.js](https://github.com/IIIF/mirador/blob/master/js/src/viewer/mainMenu.js)). On [line 37](https://github.com/IIIF/mirador/blob/master/js/src/viewer/mainMenu.js#L37), the object initialization function uses jQuery's `appendTo()` method to append the main menu into the DOM tree as `div.mirador-main-menu-bar` positioned as a direct child of `div.viewer` or whatever id was specified in the original `$.Mirador` object setup. 
 
-As we will see, this process of appending `div` elements (which correspond to javascript objects) to existing `div` elements is the usual method in which Mirador constructs the html page that the user sees. However, the next step is an exception.
+This process of appending `div` elements (which correspond to javascript objects) to existing `div` elements is the usual method in which Mirador constructs the html page that the user sees. However, the next step is an exception.
 
-After adding the `$.mainMenu`, the viewer initialization loads the viewing area, `div.mirador-viewer` as a following-sibling of `div.main-menu-bar`.  It does this by creating a jQuery object as property of `$.Viewer` called canvas (`this.canvas`) giving it the class name `mirador-viewer` and appending (again using the jQuery method `.appendTo()` to the the `$.Viewer` object element. This `div` is used as a container to separate everything that follows from the `div.main-menu-bar`.
+After adding the `$.mainMenu`, the viewer initialization loads the viewing area, `div.mirador-viewer` as a following-sibling of `div.main-menu-bar`.  It does this by creating a jQuery object as a property of `$.Viewer` called canvas (`this.canvas`) giving it the class name `mirador-viewer` and appending (again using the jQuery method `.appendTo()` to the the `$.Viewer` object element. This `div` is used as a container to separate everything that follows from the `div.main-menu-bar`.
 
 The canvas position is then slightly adjusted if the original Mirador object set mainMenu to false.
 
@@ -20,7 +20,7 @@ The canvas position is then slightly adjusted if the original Mirador object set
 
 The next step is to create a workspace within the mirador viewer-wrapper that was just created. The same approach is used as before. 
 
-A `$.Workspace` object ([workspace.js](https://github.com/IIIF/mirador/blob/master/js/src/workspace.js)) is added as a property to the `$.Viewer` object (as `this.workspace`) and a number of parameters are passed to the initialization function including a target element for the jQuery `appendTo()` function. In this case `this.element.find('.mirador-viewer')`.
+A `$.Workspace` object ([workspace.js](https://github.com/IIIF/mirador/blob/master/js/src/workspace.js)) is added as a property to `$.Viewer` (as `this.workspace`) and a number of parameters are passed to the initialization function including a target element for the jQuery `appendTo()` function. In this case `this.element.find('.mirador-viewer')`.
 
 Here one should not confuse the parent object of the `$.Workspace` object (the `$.Viewer` object) with the parent element `div.mirador-viewer` in the DOM.
 
@@ -38,12 +38,10 @@ At this point the complete DOM tree at initialization has been constructed.
 
 Three final things happen upon initialization. 
 
-First, since there is now `div.workspace-container` along with three different panels created within the `div.mirador-viewer,` Mirador needs to decide which panel to display as the default.
+1. Since there is now `div.workspace-container` along with three different panels created within the `div.mirador-viewer,` Mirador needs to decide which panel to display as the default. The default is set to the workspace (or `div.workspace-container`) while the `workspacePanel`, `manifestPanel`, and `bookmarkPanel` remain out of view.
 
-The default is set to the workspace (or `div.workspace-container`) while the `workspacePanel`, `manifestPanel`, and `bookmarkPanel` remain out of view.
+2. It binds events to several different functions included in the `viewer.js` file.
 
-Second, it binds events to several different functions included in the `viewer.js` file.
+3. It begins retrieving `manifestData` from the manifest urls supplied in the original `$.Mirador` object. 
 
-Third, it begins retrieving `manifestData` from the manifest urls supplied in the original `$.Mirador` object. 
-
-For each supplied manifest a `$.Manifest` object is created which upon initialization requests the `.json` data using jQuery's AJAX method. The loaded manifest objects eventually get placed in array which is attached to the `$.Viewer` object with the property `.manifests` which becomes available for later use.
+For each supplied manifest a `$.Manifest` object is created which upon initialization requests the `.json` data using jQuery's AJAX method. The loaded manifest objects eventually get placed in array which is attached to the `$.Viewer` object with the property `manifests` which becomes available for later use.
