@@ -4,9 +4,11 @@
 * **saveSession**: Whether or not to save a user's session to local storage (Default: true)
 * **layout**: Default configuration of slots on load (Default: '1x1')
 * **mainMenuSettings.show**: Whether or not to display the top menu (Default: true)
-* **mainMenuSettings.buttons.bookmark**: Controls display of 'Bookmark' in the top menu (Default: true)
-* **mainMenuSettings.buttons.layout**: Controls display of 'Change Layout' in the top menu (Default: true)
-* **mainMenuSettings.buttons.options**: Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented. (Default: false)
+* **mainMenuSettings.buttons**: Control individual buttons in the top menu
+  - **mainMenuSettings.buttons.bookmark**: Controls display of 'Bookmark' in the top menu (Default: true)
+  - **mainMenuSettings.buttons.layout**: Controls display of 'Change Layout' in the top menu (Default: true)
+  - **mainMenuSettings.buttons.options**: Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented. (Default: false)
+  - **mainMenuSettings.buttons.fullScreenViewer**: Controls display of the 'Full Screen' button in the top menu, which allows for fullscreen view of Mirador (Default: true)
 * **showAddFromURLBox**: Controls display of "Add new object from URL" on manifest listing page (Default: true)
 
 
