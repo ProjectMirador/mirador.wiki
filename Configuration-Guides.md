@@ -64,12 +64,15 @@ $(function() {
 ## Common Recipes
 The three most common configurations (Full Options, Book Viewer, Zen Mode) for Mirador are listed below. More advanced kinds of configuration, as well as smaller, more specific toggles, are covered in the following sections.
 ### Full screen with all options
-One of the most common configurations is a full-screen deployment with all of the default features activated. Little is needed to achieve this configuration, but examining its several parts and modifications is useful in understanding more complex configurations.
+One of the most common configurations is to create an HTML page in which Mirador takes up the full width and height of the page, with all of the default features activated. There are only a few required configuration options to get a fully featured Mirador instance: the [container](#the-container) and the [manifests](#manifests) to load into Mirador.
 ##### The Container
 In order to initialize Mirador, it needs to be attached to an existing HTML div through that div's id.  For example:
 ```html
 <!DOCTYPE html>
+<head>
 ...
+  <style type="text/css">#viewer {width: 100%; height: 100%;}</style>
+</head>
 <body>
   // An element to contain the viewer instance.
   <div id="viewer"></div>
@@ -88,7 +91,7 @@ In order to initialize Mirador, it needs to be attached to an existing HTML div 
 </body>
 </html>
 ```
-##### Adding Manifests
+##### Manifests
 
 There are a couple of different ways you can add manifests to your Mirador instance. 
 
