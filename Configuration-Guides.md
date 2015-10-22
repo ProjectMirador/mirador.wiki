@@ -3,6 +3,20 @@ Without much configuration, Mirador initialises with most of its features enable
 
 For a full list of configuration options, see the [[Complete Configuration API page|Complete-Configuration-API]]. Mirador uses the same configuration object for saving and managing its own state as you do for describing your preferences, so for an even more granular view, you can have a look at Mirador's internal default [settings file](https://github.com/IIIF/mirador/blob/master/js/src/settings.js). Any of these same options can be used on configuration.
 
+### Table of Contents
+* [Getting Started](#getting-started) 
+* [Common Recipes](#common-recipes)
+  - [Full screen with all options](#full-screen-with-all-options)
+  - [Book Viewer](#book-viewer)
+  - [Zen Mode](#zen-mode)
+* [Describing Initial State](#describing-initial-state)
+* [Embedding](#embedding)
+* [Advanced](#advanced)
+  - [Adding Buttons to the Menu Bar](#adding-buttons-to-the-menu-bar)
+  - [Adding a Logo or Title to the Menu Bar](#adding-a-logo-or-title-to-the-menu-bar)
+
+***
+
 ## Getting Started
 Mirador is initialised by a javascript function call. This function call takes a single argument: the javascript configuration object. You might be familiar with this pattern from using jQuery plugins. 
 
@@ -49,7 +63,7 @@ $(function() {
 ````
 ## Common Recipes
 The three most common configurations (Full Options, Book Viewer, Zen Mode) for Mirador are listed below. More advanced kinds of configuration, as well as smaller, more specific toggles, are covered in the following sections.
-### Full-screen, Full-options
+### Full screen with all options
 One of the most common configurations is a full-screen deployment with all of the default features activated. Little is needed to achieve this configuration, but examining its several parts and modifications is useful in understanding more complex configurations.
 ##### The Container
 In order to initialize Mirador, it needs to be attached to an existing HTML div through that div's id.  For example:
@@ -141,7 +155,7 @@ Mirador({
         ]
       });
 ``` 
-### Zen Mode (minimal interaction and options)
+### Zen Mode
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
 
 ![a "Zen Mode" configuration](https://cloud.githubusercontent.com/assets/145874/9024728/1c2aa308-3894-11e5-9f7f-e9af615df3ba.png)
