@@ -196,7 +196,13 @@ In many cases, you will want to control exactly what state Mirador will be in wh
 ### Specifying Open Windows in the Workspace
 ### Describing Comparison Layouts
 ## Embedding
-### iFrame
+### iframe
+In order to embed a Mirador instance in an iframe, create [full screen](#full-screen-with-all-options) instance with any configuration options you need.  Your iframe element will look something like this:
+```html
+<iframe title="Mirador" src="URL to Mirador instance" allowfullscreen="true" webkitallowfullscreen="true" mozallowfullscreen="true"></iframe>
+```
+You can size and style the iframe as you need to, and Mirador will exist within its bounds.  Adding the *allowfullscreen attributes allow the full screen option in Mirador to work.  Of course, if you choose to disable this in Mirador, you don't need to have these attributes in your iframe.
+
 ### Within the Same Page (Multiple Instances)
 ## Advanced
 ### Adding Buttons to the Menu Bar
