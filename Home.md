@@ -15,7 +15,6 @@ __________________
 [[Getting Started]]  
 [[Mirador Initialization]]  
 [[Annotation Layer]]  
-[[Complete Configuration API]]  
 [[Developer Tooling and Workflow]]   
 [[Making a Pull Request]]   
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)    
