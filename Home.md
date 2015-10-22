@@ -7,6 +7,7 @@ __________________
 ## For Integrators  
 [[Getting Started]]  
 [[Configuration Guides]]  
+[[Configuring-Annotations-in-Mirador]]  
 [[Complete Configuration API]]  
 [Getting Help](https://github.com/IIIF/mirador/wiki/Getting-Help)
 
