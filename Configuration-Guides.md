@@ -125,7 +125,7 @@ Within the application, there are two other ways for end users to add manifests 
 ![drag_and_drop](https://cloud.githubusercontent.com/assets/2371632/10648186/fe55be06-780a-11e5-9cdc-766533902602.gif)
 
 ##### Specifying Which Manifests Will Be Open
-You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"`. See the example below. 
+You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"` as seen in the example below. Other options that can be added to `windowObjects` can be found in the [Complete Configuration API](https://github.com/IIIF/mirador/wiki/Complete-Configuration-API#loaded-objects).
      
 ```javascript
      Mirador({
