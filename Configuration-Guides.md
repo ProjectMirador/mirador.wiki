@@ -42,7 +42,7 @@ The simplest valid configuration for mirador looks like this:
 
 This will display a blank Mirador workspace with your manifest loaded into the manifest listing menu. 
 
-![A blank Mirador Workspace. The user can add an object from the manifest listing at any time](https://cloud.githubusercontent.com/assets/145874/9024882/de8af50c-389d-11e5-822a-9d049e1abce5.png)
+![A blank Mirador Workspace. The user can add an object from the manifest listing at any time](https://cloud.githubusercontent.com/assets/2371632/10763775/a7fb52f0-7ca1-11e5-83fe-9f07955a1a06.png)
 
 The `id:...` property above is a string of the `id` attribute of the DOM element where you want to put Mirador. Mirador will fit the size of this container, so you'll need to use CSS to make it the size and shape you want Mirador to take.
 
@@ -124,8 +124,15 @@ Within the application, there are two other ways for end users to add manifests 
 2. Mirador can handle an end user dropping a IIIF manifest into a window using [IIIF Drag-and-drop](http://zimeon.github.io/iiif-dragndrop/)
 ![drag_and_drop](https://cloud.githubusercontent.com/assets/2371632/10648186/fe55be06-780a-11e5-9cdc-766533902602.gif)
 
-##### Specifying Which Manifests Will Be Open
-You can specify which manifest will be open when the page loads by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"` as seen in the example below. Other options that can be added to `windowObjects` can be found in the [Complete Configuration API](https://github.com/IIIF/mirador/wiki/Complete-Configuration-API#loaded-objects).
+##### Common Additional Configurations
+When using the full-screen full-featured configuration, many deployers' next questions are: 
+- How do I enable Mirador's annotation feature?
+- How do I save and share the current workspace of a Mirador instance?
+- How do I open more than one window on load?
+- How do I describe the layout of windows?
+
+### Specifying Which Manifest Will Open
+By default, Mirador is configured to open with a single window.  You can specify which manifest will be open in that window by using the `windowObjects` key. The `windowObjects` key expects an array of objects. Within the object you can name the manifest that will be opened with `loadedManifest` and even specify which canvas the viewer will focus on with `canvasID`. The default view, however, is the `ThumbnailsView` `viewType`, so if you want the viewer to open with the `ImageView` rather than the `ThumbnailsView` view, you need specify as such with `"viewType" : "ImageView"` as seen in the example below. Other options that can be added to `windowObjects` can be found in the [Complete Configuration API](https://github.com/IIIF/mirador/wiki/Complete-Configuration-API#loaded-objects).
      
 ```javascript
      Mirador({
@@ -138,15 +145,9 @@ You can specify which manifest will be open when the page loads by using the `wi
         ]
       }); 
 ```
-##### Common Additional Configurations
-When using the full-screen full-featured configuration, many deployers' next questions are: 
-- How do I enable Mirador's annotation feature?
-- How do I save and share the current workspace of a Mirador instance?
-- How do I open more than one window on load?
-- How do I describe the layout of windows?
 
 ### Book Viewer
-This configuration provides a minimal, zooming book reader, similar to the Internet Archive Bookreader. The instance is configured to show a specific book of the developer's choosing, displayed in a 2-page spread with a collapsible table of contents for navigation. This section also describes a number of other features the developer may wish to disable depending on the particular book reading experience desired. 
+Similar to the [previous section](#specifying-which-manifest-will-open), this configuration provides a minimal, zooming book reader, similar to the Internet Archive Bookreader. The instance is configured to show a specific book of the developer's choosing, displayed in a 2-page spread. 
 ```javascript
 Mirador({
        ...
@@ -158,6 +159,35 @@ Mirador({
         ]
       });
 ``` 
+
+### Describing Comparison Layouts
+By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid.  To create an instance of Mirador that opens two windows side by side and places a manifest in each one:
+```javascript
+     Mirador({
+        id: "viewer",
+        layout: "1x2",
+        data: [
+           {"manifestUri": "http://iiif.lib.harvard.edu/manifests/drs:5981093", "location" : "Harvard University"},
+           {"manifestUri": "http://iiif.biblissima.fr/manifests/ark:/12148/btv1b84539771/manifest.json", "location":"BnF"}
+        ],
+ "windowObjects": [
+            {
+             "loadedManifest" : "http://iiif.lib.harvard.edu/manifests/drs:5981093",
+             "slotAddress" : "row1.column1",
+             "viewType" : "ImageView"
+            },
+            {
+             "loadedManifest" : "http://iiif.biblissima.fr/manifests/ark:/12148/btv1b84539771/manifest.json",
+             "slotAddress" : "row1.column2",
+             "viewType" : "ImageView"
+            }
+         ]
+      });
+```
+<img width="1385" alt="screen shot 2015-10-27 at 11 51 52 am" src="https://cloud.githubusercontent.com/assets/2371632/10763681/49c0f014-7ca1-11e5-8065-89edb957a78a.png">
+
+
+### Specifying Open Windows in the Workspace
 ### Zen Mode
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
 
@@ -196,8 +226,6 @@ Mirador({
 ## Describing Initial State
 In many cases, you will want to control exactly what state Mirador will be in when it opens, such has having a certain number of windows already opened into a comparison layout. This section will walk through the different kinds of initial state you can specify through the configuration options.
 ### Opening onto the Object Listing Page
-### Specifying Open Windows in the Workspace
-### Describing Comparison Layouts
 ## Embedding
 ### iframe
 In order to embed a Mirador instance in an iframe, create [full screen](#full-screen-with-all-options) instance with any configuration options you need.  Your iframe element will look something like this:
