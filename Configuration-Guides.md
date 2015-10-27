@@ -7,9 +7,10 @@ For a full list of configuration options, see the [[Complete Configuration API p
 * [Getting Started](#getting-started) 
 * [Common Recipes](#common-recipes)
   - [Full screen with all options](#full-screen-with-all-options)
+  - [Specifying Which Manifest Will Open](#specifying-which-manifest-will-open)
   - [Book Viewer](#book-viewer)
+  - [Describing Layouts](#describing-layouts)
   - [Zen Mode](#zen-mode)
-* [Describing Initial State](#describing-initial-state)
 * [Embedding](#embedding)
 * [Advanced](#advanced)
   - [Adding Buttons to the Menu Bar](#adding-buttons-to-the-menu-bar)
@@ -119,7 +120,7 @@ Note that, at the present, Mirador can only parse collections that are one level
 Within the application, there are two other ways for end users to add manifests to Mirador:
 
 1. If `showAddFromURLBox` has not been disabled, an end user can add a known IIIF manifest URL through the `Add new object from URL` box
-<img width="1355" alt="screen shot 2015-10-21 at 3 33 50 pm" src="https://cloud.githubusercontent.com/assets/2371632/10647890/3ece96f8-7809-11e5-9ac9-c0a9f76685eb.png">
+![Object listing page](https://cloud.githubusercontent.com/assets/2371632/10647890/3ece96f8-7809-11e5-9ac9-c0a9f76685eb.png)
 
 2. Mirador can handle an end user dropping a IIIF manifest into a window using [IIIF Drag-and-drop](http://zimeon.github.io/iiif-dragndrop/)
 ![drag_and_drop](https://cloud.githubusercontent.com/assets/2371632/10648186/fe55be06-780a-11e5-9cdc-766533902602.gif)
@@ -160,7 +161,7 @@ Mirador({
       });
 ``` 
 
-### Describing Comparison Layouts
+### Describing Layouts
 By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid.  To create an instance of Mirador that opens two windows side by side and places a manifest in each one:
 ```javascript
      Mirador({
@@ -184,10 +185,13 @@ By default, Mirador opens with a single window.  However, it is possible to conf
          ]
       });
 ```
-<img width="1385" alt="screen shot 2015-10-27 at 11 51 52 am" src="https://cloud.githubusercontent.com/assets/2371632/10763681/49c0f014-7ca1-11e5-8065-89edb957a78a.png">
+![Comparison Layout in Mirador]
+(https://cloud.githubusercontent.com/assets/2371632/10763681/49c0f014-7ca1-11e5-8065-89edb957a78a.png)
 
+It is also possible to have non-grid layouts in Mirador.  You can create these custom layouts using a drop down menu in Mirador:
+<img src="https://cloud.githubusercontent.com/assets/2371632/10764078/e574ffc2-7ca2-11e5-8558-cfb2d86d6122.png" alt="layout drop down menu" width="150">
+![custom layout](https://cloud.githubusercontent.com/assets/2371632/10764293/d307c116-7ca3-11e5-9135-04829b704e0e.png)
 
-### Specifying Open Windows in the Workspace
 ### Zen Mode
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
 
@@ -223,9 +227,9 @@ Mirador({
            ]
       });
 ```
-## Describing Initial State
-In many cases, you will want to control exactly what state Mirador will be in when it opens, such has having a certain number of windows already opened into a comparison layout. This section will walk through the different kinds of initial state you can specify through the configuration options.
 ### Opening onto the Object Listing Page
+### Specifying Open Windows in the Workspace
+
 ## Embedding
 ### iframe
 In order to embed a Mirador instance in an iframe, create [full screen](#full-screen-with-all-options) instance with any configuration options you need.  Your iframe element will look something like this:
