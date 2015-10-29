@@ -163,7 +163,7 @@ Mirador({
 ``` 
 
 ### Describing Layouts
-By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid.  To create an instance of Mirador that opens two windows side by side and places a manifest in each window:
+By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid, using the `layout` option.  If you want to specify which window a specific manifest loads into, use `slotAddress` in `windowObjects`.  Otherwise, Mirador, will arbitrarily load objects into windows based on a first-come, first-served basis.  To create an instance of Mirador that opens two windows side by side and places a manifest in each window:
 ```javascript
      Mirador({
         id: "viewer",
@@ -190,8 +190,8 @@ By default, Mirador opens with a single window.  However, it is possible to conf
 (https://cloud.githubusercontent.com/assets/2371632/10763681/49c0f014-7ca1-11e5-8065-89edb957a78a.png)
 
 It is also possible to have non-grid layouts in Mirador.  You can create these custom layouts using a drop down menu in Mirador:
-<img src="https://cloud.githubusercontent.com/assets/2371632/10764078/e574ffc2-7ca2-11e5-8558-cfb2d86d6122.png" alt="layout drop down menu" width="150">
-![custom layout](https://cloud.githubusercontent.com/assets/2371632/10764293/d307c116-7ca3-11e5-9135-04829b704e0e.png)
+<img src="https://cloud.githubusercontent.com/assets/2371632/10764078/e574ffc2-7ca2-11e5-8558-cfb2d86d6122.png" alt="layout drop down menu" width="150"> 
+![custom layout](https://cloud.githubusercontent.com/assets/2371632/10764293/d307c116-7ca3-11e5-9135-04829b704e0e.png) 
 
 ### Zen Mode
 A very barebones version of the viewer can be created by turning off the top menubar and a number of the window-level options. Doing so prevents the user from opening other objects, spawning more workspace slots or windows, and closing the current window. For example:
