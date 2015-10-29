@@ -163,7 +163,7 @@ Mirador({
 ``` 
 
 ### Describing Layouts
-By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid.  To create an instance of Mirador that opens two windows side by side and places a manifest in each one:
+By default, Mirador opens with a single window.  However, it is possible to configure Mirador to open up with any number of windows, positioned in a grid.  To create an instance of Mirador that opens two windows side by side and places a manifest in each window:
 ```javascript
      Mirador({
         id: "viewer",
