@@ -67,7 +67,7 @@ The three most common configurations (Full Options, Book Viewer, Zen Mode) for M
 ### Full screen with all options
 One of the most common configurations is to create an HTML page in which Mirador takes up the full width and height of the page, with all of the default features activated. There are only a few required configuration options to get a fully featured Mirador instance: the [container](#the-container) and the [manifests](#manifests) to load into Mirador.
 ##### The Container
-In order to initialize Mirador, it needs to be attached to an existing HTML div through that div's id.  For example:
+In order to initialize Mirador, it needs to be attached to an existing HTML div through that element's id.  You also need to explicitly set that element's width and height.  In this example, we are using the full width and height of the page, so we add the following css: `#viewer {width: 100%; height: 100%;}`.
 ```html
 <!DOCTYPE html>
 <head>
@@ -92,6 +92,7 @@ In order to initialize Mirador, it needs to be attached to an existing HTML div 
 </body>
 </html>
 ```
+Changing the height and width of Mirador's root element allows you place it in an HTML page with other content.
 ##### Manifests
 
 There are a couple of different ways you can add manifests to your Mirador instance. 
