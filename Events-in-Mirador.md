@@ -5,21 +5,37 @@ This pub/sub pattern can be used in functionality in Mirador, as well as from ex
 ### Published events in Mirador (Work in Progress)
 Event Name | Arguments | Description
 ------------- | ------------- | ------------- 
+annotationCreated.[WindowID] | Annotation as OA, OpenSeadragon Overlay
+annotationDeleted.[WindowID] | Annotation ID
+annotationEditorAvailable.[WindowID] | None
+annotationListLoaded.[WindowID] | None
+annotationUpdated.[WindowID] | Annotation as OA
+bottomPanelSet.[WindowID] | Boolean indicating visibility
 catchAnnotationsLoaded.[WindowID] | Array of CATCH annotations
 catchAnnotationDeleted.[WindowID] | Annotation ID
 catchAnnotationUpdated.[WindowID] | CATCH annotation as JSON
 catchAnnotationCreated.[WindowID] | Response from CATCH as JSON
-overlaysRendered.[WindowID] | None      
-tooltipViewerSet.[WindowID] | None
+currentCanvasIDUpdated.[WindowID] | Current Canvas ID
 disableRectTool.[WindowID] | None
-annotationEditorAvailable.[WindowID] | None
-enableRectTool.[WindowID] | None
-annotationDeleted.[WindowID] | Annotation ID
-annotationUpdated.[WindowID] | Annotation as OA
-annotationEditorAvailable.[WindowID] | None
 disableTooltips.[WindowID] | None
+enableRectTool.[WindowID] | None
 enableTooltips.[WindowID] | None
-annotationCreated.[WindowID] | Annotation as OA, OpenSeadragon Overlay
-enableTooltips.[WindowID] | None
-saveControllerConfigUpdated | None
+focusUpdated | None
+imageBoundsUpdated | { WindowID, OpenSeadragon Bounds }
+layoutChanged | Layout
 manifestPanelWidthChanged | width
+manifestQueued | Manifest as JSON, Repository Location
+manifestReceived |  Manifest as JSON
+modeChange.[WindowID] | Annotation Mode - one of ['displayAnnotations', 'editingAnnotations', 'default']
+osdOpen.[WindowID] | None
+overlaysRendered.[WindowID] | None      
+removeOverlay.[WindowID] | Annotation ID
+saveControllerConfigUpdated | None
+tooltipViewerSet.[WindowID] | None
+updateAnnotationList.[WindowID] | None
+windowAdded | { WindowID, Slot address }
+windowRemoved | WindowID of Removed Window
+windowSlotAdded | { WindowID, Slot address }
+windowSlotAddressUpdated | { WindowID, Slot address }
+windowUpdated | { WindowID, state of a specific window option }
+removeTooltips.[WindowID] | None
