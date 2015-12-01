@@ -14,6 +14,7 @@ __________________
 ## For Contributors
 [[Getting Started]]  
 [[Mirador Initialization]]  
+[[Events in Mirador]]  
 [[Annotation Layer]]  
 [[Developer Tooling and Workflow]]   
 [[Making a Pull Request]]   
