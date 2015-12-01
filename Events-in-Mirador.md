@@ -1,6 +1,6 @@
 Increasingly, Mirador is taking advantage of the [publish-subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern) to provide information about the current state of Mirador, often changed through actions by the user.
 
-This pub/sub pattern can be used in functionality in Mirador, as well as from external applications that developers wish to have interact with Mirador.
+This pub/sub pattern can be used in adding new functionality in Mirador, as well as from external applications that developers wish to have interact with Mirador.
 
 ### Published events in Mirador (Work in Progress)
 Event Name | Arguments | Description
