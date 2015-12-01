@@ -5,12 +5,12 @@ This pub/sub pattern can be used in functionality in Mirador, as well as from ex
 ### Published events in Mirador (Work in Progress)
 Event Name | Arguments | Description
 ------------- | ------------- | ------------- 
-annotationCreated.[WindowID] | Annotation as OA, OpenSeadragon Overlay
-annotationDeleted.[WindowID] | Annotation ID
-annotationEditorAvailable.[WindowID] | None
-annotationListLoaded.[WindowID] | None
-annotationUpdated.[WindowID] | Annotation as OA
-bottomPanelSet.[WindowID] | Boolean indicating visibility
+annotationCreated.[WindowID] | Annotation as OA, OpenSeadragon Overlay | When a user clicks to save an annotation, publish the Open Annotation and its corresponding overlay element so that it can be saved to the annotation store
+annotationDeleted.[WindowID] | Annotation ID | When a user clicks to delete an annotation, publish the annotation identifier so it can be removed from the annotation store
+annotationEditorAvailable.[WindowID] | None | Indicate that the Rich Text Editor for annotations is initialized and ready
+annotationListLoaded.[WindowID] | None | Publish every time Window's master annotation list is changed (through create, update, delete, search, etc)
+annotationUpdated.[WindowID] | Annotation as OA | When a user clicks to save an existing annotation, publish the new Open Annotation so it can be saved to the annotation store
+bottomPanelSet.[WindowID] | Boolean indicating visibility | Indicates current visibility of the bottom panel
 catchAnnotationsLoaded.[WindowID] | Array of CATCH annotations
 catchAnnotationDeleted.[WindowID] | Annotation ID
 catchAnnotationUpdated.[WindowID] | CATCH annotation as JSON
