@@ -24,18 +24,18 @@ focusUpdated | None | Indicate that a focus in any window has changed
 imageBoundsUpdated | { WindowID, OpenSeadragon Bounds } | When the OpenSeadragon canvas has been panned or zoomed, publish the new OSD bounds and the associated window ID
 layoutChanged | Layout | Publish when the layout of windows has changed (by adding/removing a slot, or creating a grid of slots)
 manifestPanelWidthChanged | width | Publish when the browser window has been resized, causing a change in the width of the manifest gallery
-manifestQueued | Manifest as JSON, Repository Location | 
-manifestReceived |  Manifest as JSON
-modeChange.[WindowID] | Annotation Mode - one of ['displayAnnotations', 'editingAnnotations', 'default']
-osdOpen.[WindowID] | None
-overlaysRendered.[WindowID] | None      
-removeOverlay.[WindowID] | Annotation ID
-saveControllerConfigUpdated | None
-tooltipViewerSet.[WindowID] | None
-updateAnnotationList.[WindowID] | None
-windowAdded | { WindowID, Slot address }
-windowRemoved | WindowID of Removed Window
-windowSlotAdded | { WindowID, Slot address }
-windowSlotAddressUpdated | { WindowID, Slot address }
-windowUpdated | { WindowID, state of a specific window option }
-removeTooltips.[WindowID] | None
+manifestQueued | Manifest as JSON, Repository Location | Publish when a manifest has been requested, but has not yet been received
+manifestReceived |  Manifest as JSON | Publish when a manifest has been successfully received
+modeChange.[WindowID] | Annotation Mode - one of ['displayAnnotations', 'editingAnnotations', 'default'] | Published when the annotation mode has changed, usually by clicking the different buttons in the annotation menu
+osdOpen.[WindowID] | None | Publish when the OpenSeadragon object has opened
+overlaysRendered.[WindowID] | None | On rendering of all annotation overlays in OpenSeadragon
+removeOverlay.[WindowID] | Annotation ID | After successful deletion of an annotation, indicate that its corresponding overlay can now be removed, using its id
+saveControllerConfigUpdated | None | Indicate that the SaveController configuration has changed
+tooltipViewerSet.[WindowID] | None | Indicate that the content for the tooltip to view an annotation has been set
+updateAnnotationList.[WindowID] | None | Forces the annotation list for a window to be refreshed
+windowAdded | { WindowID, Slot address } | A new window has been added with a given identifier and slot address
+windowRemoved | WindowID of Removed Window | A window has been removed from the layout, passing the id of the deleted window
+windowSlotAdded | { WindowID, Slot address } | A slot for a window has been added
+windowSlotAddressUpdated | { WindowID, Slot address } | The slot address for a window has been updated, due to a layout change
+windowUpdated | { WindowID, state of a specific window option } | Indicates a specific configuration in the window has changed
+removeTooltips.[WindowID] | None | Publish that existing annotation tooltips should be removed, usually due to a change in the canvas ID
