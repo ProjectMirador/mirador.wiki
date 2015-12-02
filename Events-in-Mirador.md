@@ -11,12 +11,12 @@ annotationEditorAvailable.[WindowID] | None | Indicate that the Rich Text Editor
 annotationListLoaded.[WindowID] | None | Publish every time Window's master annotation list is changed (through create, update, delete, search, etc)
 annotationUpdated.[WindowID] | Annotation as OA | When a user clicks to save an existing annotation, publish the new Open Annotation so it can be saved to the annotation store
 bottomPanelSet.[WindowID] | Boolean indicating visibility | Indicates current visibility of the bottom panel
-catchAnnotationsLoaded.[WindowID] | Array of CATCH annotations
-catchAnnotationDeleted.[WindowID] | Annotation ID
-catchAnnotationUpdated.[WindowID] | CATCH annotation as JSON
-catchAnnotationCreated.[WindowID] | Response from CATCH as JSON
-currentCanvasIDUpdated.[WindowID] | Current Canvas ID
-disableRectTool.[WindowID] | None
+catchAnnotationsLoaded.[WindowID] | Array of CATCH annotations | Publishes the CATCH-formatted list of annotations for a canvas after a successful search
+catchAnnotationDeleted.[WindowID] | Annotation ID | Publishes the id of the annotation that was deleted from the CATCH store
+catchAnnotationUpdated.[WindowID] | CATCH annotation as JSON | Publishes the CATCH-formatted annotation after a successful save
+catchAnnotationCreated.[WindowID] | Response from CATCH as JSON | Publishes the CATCH-formatted annotation after a successful save
+currentCanvasIDUpdated.[WindowID] | Current Canvas ID | When a user selects a new canvas, publish its id
+disableRectTool.[WindowID] | None | 
 disableTooltips.[WindowID] | None
 enableRectTool.[WindowID] | None
 enableTooltips.[WindowID] | None
