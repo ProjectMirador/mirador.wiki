@@ -16,15 +16,15 @@ catchAnnotationDeleted.[WindowID] | Annotation ID | Publishes the id of the anno
 catchAnnotationUpdated.[WindowID] | CATCH annotation as JSON | Publishes the CATCH-formatted annotation after a successful save
 catchAnnotationCreated.[WindowID] | Response from CATCH as JSON | Publishes the CATCH-formatted annotation after a successful save
 currentCanvasIDUpdated.[WindowID] | Current Canvas ID | When a user selects a new canvas, publish its id
-disableRectTool.[WindowID] | None | 
-disableTooltips.[WindowID] | None
-enableRectTool.[WindowID] | None
-enableTooltips.[WindowID] | None
-focusUpdated | None
-imageBoundsUpdated | { WindowID, OpenSeadragon Bounds }
-layoutChanged | Layout
-manifestPanelWidthChanged | width
-manifestQueued | Manifest as JSON, Repository Location
+disableRectTool.[WindowID] | None | Disable annotation drawing
+disableTooltips.[WindowID] | None | Disable tooltip display through mouse over
+enableRectTool.[WindowID] | None | Enable annotation drawing
+enableTooltips.[WindowID] | None | Enable tooltip display through mouse over
+focusUpdated | None | Indicate that a focus in any window has changed
+imageBoundsUpdated | { WindowID, OpenSeadragon Bounds } | When the OpenSeadragon canvas has been panned or zoomed, publish the new OSD bounds and the associated window ID
+layoutChanged | Layout | Publish when the layout of windows has changed (by adding/removing a slot, or creating a grid of slots)
+manifestPanelWidthChanged | width | Publish when the browser window has been resized, causing a change in the width of the manifest gallery
+manifestQueued | Manifest as JSON, Repository Location | 
 manifestReceived |  Manifest as JSON
 modeChange.[WindowID] | Annotation Mode - one of ['displayAnnotations', 'editingAnnotations', 'default']
 osdOpen.[WindowID] | None
