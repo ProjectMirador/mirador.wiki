@@ -36,6 +36,7 @@ If your database does not use OA, you will need to write the following methods
 ### Configuration Options  
 #### Required Options  
 ```javascript
+"annotationEndpoint" :
 {
  "name" : "Name of backend",
  "module" : "NameEndpoint" (e.g. CatchEndpoint)
@@ -43,6 +44,7 @@ If your database does not use OA, you will need to write the following methods
 ```
 #### Module-specific Options 
 ```javascript
+"annotationEndpoint" :
 {
  "name" : "Name of backend",
  "module" : "NameEndpoint", //e.g. CatchEndpoint
