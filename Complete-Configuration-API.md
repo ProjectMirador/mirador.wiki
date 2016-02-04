@@ -1,16 +1,17 @@
 # Application-level Configuration
+Defaults are in _italics_.
 * **id**: ID of HTML element that will be used by Mirador
 * **data**: Array of manifest URIs to load into Mirador.  Each item in the array must use the following format: `{ "manifestUri": "[Manifest URI]", "location": "[Institution Name]"}`
-* **saveSession**: Whether or not to save a user's session to local storage (Default: true)
+* **saveSession**: [_true_, false] Whether or not to save a user's session to local storage
 * **layout**: Default configuration of slots on load (Default: '1x1')
 * **openManifestsPage**: [true, _false_] Whether or not Mirador should display the manifests page on load. It is only valid if no windowObjects have been initialized.  If there are multiple slots, it will be bound to the first slot and the selected manifest will open in that slot
-* **mainMenuSettings.show**: Whether or not to display the top menu (Default: true)
+* **mainMenuSettings.show**: [_true_, false] Whether or not to display the top menu
 * **mainMenuSettings.buttons**: Control individual buttons in the top menu
-  - **mainMenuSettings.buttons.bookmark**: Controls display of 'Bookmark' in the top menu (Default: true)
-  - **mainMenuSettings.buttons.layout**: Controls display of 'Change Layout' in the top menu (Default: true)
-  - **mainMenuSettings.buttons.options**: Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented. (Default: false)
-  - **mainMenuSettings.buttons.fullScreenViewer**: Controls display of the 'Full Screen' button in the top menu, which allows for fullscreen view of Mirador (Default: true)
-* **showAddFromURLBox**: Controls display of "Add new object from URL" on manifest listing page (Default: true)
+  - **mainMenuSettings.buttons.bookmark**: [_true_, false] Controls display of 'Bookmark' in the top menu
+  - **mainMenuSettings.buttons.layout**: [_true_, false] Controls display of 'Change Layout' in the top menu
+  - **mainMenuSettings.buttons.options**: [true, _false_] Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented.
+  - **mainMenuSettings.buttons.fullScreenViewer**: [_true_, false] Controls display of the 'Full Screen' button in the top menu, which allows for fullscreen view of Mirador
+* **showAddFromURLBox**: [_true_, false] Controls display of "Add new object from URL" on manifest listing page
 
 
 ***
