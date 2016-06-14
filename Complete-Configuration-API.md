@@ -12,7 +12,9 @@ Defaults are in _italics_.
   - **mainMenuSettings.buttons.options**: [true, _false_] Controls display of 'Options' in the top menu.  Currently, 'Options' has not been implemented.
   - **mainMenuSettings.buttons.fullScreenViewer**: [_true_, false] Controls display of the 'Full Screen' button in the top menu, which allows for fullscreen view of Mirador
 * **showAddFromURLBox**: [_true_, false] Controls display of "Add new object from URL" on manifest listing page
-
+* **autoHideControls**: [_true_, false] Controls whether to hide buttons when the cursor is away from the canvas
+* **fadeDuration**: [_400_] Number of milliseconds to take to fade out buttons when the cursor is away from the canvas (requires enabling **autoHideControls**)
+* **timeoutDuration** [_3000_] Number of milliseconds that the cursor must spend away from the canvas before the buttons begin fading out (requires enabling **autoHideControls**)
 
 ***
 
