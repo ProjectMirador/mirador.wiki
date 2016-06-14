@@ -1,7 +1,7 @@
 ## Shareable Bookmarks in Mirador
 Shareable bookmark URLs in Mirador take the following form:
 
-`http://projectmirador.org/demo/?json=[uniqueid]`
+`http://mydomain.org/path/to/my/mirador/instance/?json=[uniqueid]`
 
 The `json` parameter in the URL contains a unique ID used by the JSON Storage Endpoint, which is responsible for storing viewer states under new IDs and retrieving viewer states based on existing IDs.
 
