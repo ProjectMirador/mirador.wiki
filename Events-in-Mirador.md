@@ -27,6 +27,7 @@ layoutChanged | Layout | Publish when the layout of windows has changed (by addi
 manifestPanelWidthChanged | width | Publish when the browser window has been resized, causing a change in the width of the manifest gallery
 manifestQueued | Manifest as JSON, Repository Location | Publish when a manifest has been requested, but has not yet been received
 manifestReceived |  Manifest as JSON | Publish when a manifest has been successfully received
+manifestListItemRendered | | Publish when a manifest list item has been rendered
 modeChange.[WindowID] | Annotation Mode - one of ['displayAnnotations', 'editingAnnotations', 'default'] | Published when the annotation mode has changed, usually by clicking the different buttons in the annotation menu
 osdOpen.[WindowID] | None | Publish when the OpenSeadragon object has opened
 overlaysRendered.[WindowID] | None | On rendering of all annotation overlays in OpenSeadragon
