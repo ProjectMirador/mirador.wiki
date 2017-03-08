@@ -114,3 +114,10 @@ Focusing on the transcription and translation use cases: lists of transcription 
 ![](https://cloud.githubusercontent.com/assets/145874/9209693/bdbfff3e-402c-11e5-9628-655666c570ee.png)
 ![](https://cloud.githubusercontent.com/assets/145874/9209694/bdc33302-402c-11e5-8ddc-46dd0292588f.png)
 ![](https://cloud.githubusercontent.com/assets/145874/9209695/bdc34aa4-402c-11e5-9050-743029c9501a.png)
+
+## Feedback on Above from ConservationSpace Team
+* in general, there don't seem to be enough visual mock-ups to fully understand the intent behind all of the use cases
+* not opposed to any of it, although if it complicates the use of Mirador, the simple annotation use cases should still be simple to achieve
+* generally, when there are many annotations on one image, it can be difficult to consume all of them at once - showing the text (whether it be annotation or transcription) in a tab on the left would help and they agree that visual ties between the text and the annotation region would be helpful - one of them suggested drawing lines from the text to the region, for example
+* if the "text" tab could be thought of as a type of annotation filter, that might be helpful in serving both the simple and complicated use cases
+* it would be good for there to be a standard callback when an annotation text is selected in the text dialog - along with a set of standard behaviors - that would enable customization of Mirador behavior for specific use cases
