@@ -1,9 +1,9 @@
 Welcome to the mirador wiki! Here you'll find any documentation you need to get up and running with Mirador. If you are a developer, you'll also find important resources for contributing to this exciting community project. If you have a specific question or request for documentation that doesn't seem to be covered here, please file an [issue](https://github.com/IIIF/mirador/issues?state=open) and some of our maintainers will answer it or integrate it into the documentation.
 __________________
-####Table of Contents
-#####[For Integrators (You are using Mirador in a project)](#wiki-for-integrators)
-#####[For Contributors (You are submitting code to the IIIF/Mirador project)](#wiki-for-contributors)
-#####[Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
+#### Table of Contents
+##### [For Integrators (You are using Mirador in a project)](#wiki-for-integrators)
+##### [For Contributors (You are submitting code to the IIIF/Mirador project)](#wiki-for-contributors)
+##### [Issues and Milestones](#wiki-how-we-manage-issues-and-milestones-1)
 ## For Integrators  
 [[Getting Started]]  
 [[Configuration Guides]]  
