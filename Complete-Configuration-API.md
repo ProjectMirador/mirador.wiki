@@ -1,6 +1,7 @@
 # Application-level Configuration
 Defaults are in _italics_.
 * **id**: ID of HTML element that will be used by Mirador
+* **buildPath**: Assign the default location of the Mirador directory
 * **data**: Array of manifest URIs to load into Mirador.  Each item in the array must use the following format: `{ "manifestUri": "[Manifest URI]", "location": "[Institution Name]"}`
 * **saveSession**: [_true_, false] Whether or not to save a user's session to local storage
 * **layout**: Default configuration of slots on load (Default: '1x1')
