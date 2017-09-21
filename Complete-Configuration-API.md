@@ -5,6 +5,7 @@ Defaults are in _italics_.
 * **data**: Array of manifest URIs to load into Mirador.  Each item in the array must use the following format: `{ "manifestUri": "[Manifest URI]", "location": "[Institution Name]"}`
 * **saveSession**: [_true_, false] Whether or not to save a user's session to local storage
 * **layout**: Default configuration of slots on load (Default: '1x1')
+* **annotationEndpoint**: Required to allow annotation creation. To store annotations locally, use `{ "name":"Local Storage", "module": "LocalStorageEndpoint" }`
 * **openManifestsPage**: [true, _false_] Whether or not Mirador should display the manifests page on load. It is only valid if no windowObjects have been initialized.  If there are multiple slots, it will be bound to the first slot and the selected manifest will open in that slot
 * **mainMenuSettings.show**: [_true_, false] Whether or not to display the top menu
 * **mainMenuSettings.buttons**: Control individual buttons in the top menu
