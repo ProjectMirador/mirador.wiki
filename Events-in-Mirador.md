@@ -20,6 +20,7 @@ disableRectTool.[WindowID] | None | Disable annotation drawing
 disableTooltips.[WindowID] | None | Disable tooltip display through mouse over
 enableRectTool.[WindowID] | None | Enable annotation drawing
 enableTooltips.[WindowID] | None | Enable tooltip display through mouse over
+fitBounds.[WindowID] | x, y, width, height | Dynamically set the OSD bounds to zoom/pan to specific locations on the canvas, e.g. `Mirador.eventEmitter.publish('fitBounds.scroll', {'x': 0, 'y': 0,'width': 750, 'height': 500});`
 focusUpdated | None | Indicate that a focus in any window has changed
 imageBoundsUpdated | { WindowID, OpenSeadragon Bounds } | When the OpenSeadragon canvas has been panned or zoomed, publish the new OSD bounds and the associated window ID
 imageRectangleUpdated | { WindowID, x,y,width,height as Image Pixels } | When the OpenSeadragon canvas has been panned or zoomed, publish the new OSD bounds in image pixels and the associated window ID
