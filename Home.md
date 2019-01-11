@@ -1,3 +1,9 @@
+__________________ Mirador 3
+ - [Testing hints and tricks for Mirador developers](https://github.com/ProjectMirador/mirador/wiki/M3---Testing-hints-and-tricks-for-Mirador-developers)
+
+
+__________________ Mirador 2
+
 Welcome to the mirador wiki! Here you'll find any documentation you need to get up and running with Mirador. If you are a developer, you'll also find important resources for contributing to this exciting community project. If you have a specific question or request for documentation that doesn't seem to be covered here, please file an [issue](https://github.com/IIIF/mirador/issues?state=open) and some of our maintainers will answer it or integrate it into the documentation.
 __________________
 #### Table of Contents
