@@ -21,4 +21,7 @@ Mirador uses [react](https://reactjs.org/) for UI rendering, and [redux](https:/
 [Redux DevTools for Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)  
 [Redux DevTools for Firefox](https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/)
 
+**Running Tests**  
+https://github.com/ProjectMirador/mirador/wiki/M3---Testing-hints-and-tricks-for-Mirador-developers
+
 
