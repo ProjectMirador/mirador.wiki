@@ -1,10 +1,10 @@
 ## Running the test suite
-
+All tests are run from the root directory of the project.
 ```sh
 $ npm test # an alias of npm run test
 ```
 
-Running the test suite headless
+Running the test suite headless.
 
 ```sh
 $ CI=true npm test
