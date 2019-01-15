@@ -2,6 +2,9 @@
 ## Background Information (Tooling)
 Mirador developers will need to have [Node.js and npm installed](https://www.npmjs.com/get-npm). Having Node version management software installed is also useful to switch Node.js versions. Checkout [Node Version Manager](https://github.com/creationix/nvm#installation).
 
+## Code conventions
+Raise new issues and add them to the [Pending](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions#pending) area. 
+
 ## First-time Setup
 **Clone the Repository**  
 `git clone git@github.com:ProjectMirador/mirador.git`
