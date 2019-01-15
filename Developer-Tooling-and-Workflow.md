@@ -15,10 +15,10 @@ run `npm start`. This will start the development server. You should now be able 
 **Developer Tools Extensions**  
 Mirador uses [react](https://reactjs.org/) for UI rendering, and [redux](https://redux.js.org/) for managing state. It can be very useful to install the related developer tools extensions.
 
-[React DevTools for Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)
+[React DevTools for Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)  
 [React DevTools for Firefox](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/)
 
-[Redux DevTools for Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
+[Redux DevTools for Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)  
 [Redux DevTools for Firefox](https://addons.mozilla.org/en-US/firefox/addon/reduxdevtools/)
 
 
