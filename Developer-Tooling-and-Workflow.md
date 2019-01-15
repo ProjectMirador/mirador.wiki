@@ -12,5 +12,6 @@ Mirador developers will need to have [Node.js and npm installed](https://www.npm
 **Start the Development Server**
 run `npm start`. This will start the development server. You should now be able to navigate to `localhost:4444` in your browser and see the Mirador workspace running.
 
-
+**Developer Tools Extensions**
+Mirador uses [react](https://reactjs.org/) for UI rendering, and [redux](https://redux.js.org/) for managing state. It can be very useful to install the related developer tools extensions.
 
