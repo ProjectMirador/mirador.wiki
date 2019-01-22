@@ -4,10 +4,10 @@ All tests are run from the root directory of the project.
 $ npm test # an alias of npm run test
 ```
 
-Running the test suite headless.
+Running the test suite not headless.
 
 ```sh
-$ CI=true npm test
+$ HEADLESS=false npm test
 ```
 
 Watching files and then rerunning tests
@@ -19,11 +19,11 @@ $ npm run test:watch # note you need to provide "run"
 Running a specific test
 
 ```sh
-$ CI=true npm test componentPlugins # will match tests to "componentPlugins" argument
+$ npm test componentPlugins # will match tests to "componentPlugins" argument
 ```
 
 Also works with `test:watch`
 
 ```sh
-$ CI=true npm run test:watch componentPlugins
+$ npm run test:watch componentPlugins
 ```
