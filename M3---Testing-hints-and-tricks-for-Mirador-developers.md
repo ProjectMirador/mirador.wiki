@@ -11,6 +11,7 @@ As an example, consider the following component:
 ```jsx
 export class SomeComponent extends Component {
   render() {
+    const numIdents = this.props.identifiers.length;
     return (
       <div>
         {
@@ -18,7 +19,7 @@ export class SomeComponent extends Component {
             <ChildComponent ident={ident} />
           ))
         }
-        <button onClick={() => this.props.doSomething(this.props.identifiers.length)}>
+        <button onClick={() => this.props.doSomething(numIdents)}>
           Do something!
         </button>
       </div>
@@ -46,7 +47,7 @@ describe('SomeComponent', () => {
   const idents = [4, 8, 15, 16, 23, 42];
 
   it('should render properly', () => {
-    const wrapper = shallow(<SomeComponent identifiers={idents} doSomething={() => null} />);
+    const wrapper = shallow(<SomeComponent identifiers={idents} doSomething={jest.fn()} />);
 
     // We only assert what the *shallow* render tree looks like, the only thing we care about
     // in the `ChildComponent` children is if they're passed the right props.
