@@ -47,8 +47,9 @@ describe('SomeComponent', () => {
   const idents = [4, 8, 15, 16, 23, 42];
 
   it('should render properly', () => {
+    const mockFn = jest.fn();
     const wrapper = shallow(
-      <SomeComponent identifiers={idents} doSomething={jest.fn()} />
+      <SomeComponent identifiers={idents} doSomething={mockFn} />
     );
 
     // We only assert what the *shallow* render tree looks like, the only thing we care about
@@ -61,6 +62,8 @@ describe('SomeComponent', () => {
         <ChildComponent ident={16} />
         <ChildComponent ident={23} />
         <ChildComponent ident={42} />
+        {/* Note that you don't have to include all the props, only those you want to verify */}
+        <button>Do something!</button>
       </div>
     )).toBe(true);
   });
