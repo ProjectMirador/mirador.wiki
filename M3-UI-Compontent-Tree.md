@@ -1,5 +1,7 @@
-- This is the ui component tree of Mirador 3. It should serve as an overview for developers. 
-- Components that only have technical purposes (e.g. wrapper components for connecting to redux store) have been ommited for the sake of quick orientation. 
+- This is a simplified tree of the ui components of Mirador 3. 
+- It should serve as an quick overview for developers.
+- You can inspect the detailed component tree in the react development tools but it is harder to read.
+- For the sake of quick orientation pure technical components have been ommited here.
 - This document is a draft may be outdated. It needs to get updated while Mirador 3 evolves.
 
 ```
