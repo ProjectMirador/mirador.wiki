@@ -6,7 +6,7 @@
 
 ```
 @ Material-UI components
-* List item components (there may be multiple) 
+* List item components that can occur multiple times.
 
 - App
   - @CssBaseline
