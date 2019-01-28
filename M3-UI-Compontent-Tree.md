@@ -37,3 +37,11 @@
           - @AddIcon
         - WorkspaceControlPanelButtons
 ```
+Additional resources that may help us keep track of this level of detail:
+#### React Cosmos
+An integrated demo environment that allows users to experiments with and see components in isolation. Enforces a functional, stateless paradigm for provable reusability.
+https://github.com/react-cosmos/react-cosmos
+
+#### React Storybook
+Similar, less featureful, concept with a more established history.
+https://storybook.js.org/
