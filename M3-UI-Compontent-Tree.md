@@ -5,7 +5,8 @@
 - This document is a draft and may be outdated. It needs to get updated while Mirador 3 evolves.
 
 ```
-Material-UI components have a leading @
+@ Material-UI components
+* List item components (there may be multiple) 
 
 - App
   - @CssBaseline
