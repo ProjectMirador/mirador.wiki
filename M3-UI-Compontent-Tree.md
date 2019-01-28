@@ -38,6 +38,11 @@
         - WorkspaceControlPanelButtons
 ```
 Additional resources that may help us keep track of this level of detail:
+#### JSDoc
+We have JSDoc installed in the project, we just need to start testing out how to generate the docs to we can set things up a bit more nicely. There are a few relevant issues and links for this:
+
+The [API Requirements ticket](https://github.com/ProjectMirador/mirador/issues/1693) has a currently blank area for documentation. Moving the discussion to that thread would help us fill that out.
+http://usejsdoc.org/about-getting-started.html#generating-a-website
 #### React Cosmos
 An integrated demo environment that allows users to experiments with and see components in isolation. Enforces a functional, stateless paradigm for provable reusability.
 https://github.com/react-cosmos/react-cosmos
