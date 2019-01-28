@@ -2,7 +2,7 @@
 - It should serve as an quick overview for developers.
 - You can inspect the detailed component tree in the react development tools but it is harder to read.
 - For the sake of quick orientation attributes and pure technical components and have been ommited here.
-- This document is a draft may be outdated. It needs to get updated while Mirador 3 evolves.
+- This document is a draft and may be outdated. It needs to get updated while Mirador 3 evolves.
 
 ```
 Material-UI components have a leading @
