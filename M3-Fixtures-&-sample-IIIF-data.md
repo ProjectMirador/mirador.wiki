@@ -1,0 +1,97 @@
+The list below is intended to be quick reference to different types of IIIF manifests and related resources (e.g., annotations) we need for Mirador 3 design and development. As the list becomes more complete it'll be easier to find manifests and related resources that can serve as sample data for Mirador 3 design, development, testing, and demonstration. 
+
+- [Simple cases](#simple-cases)
+- [Metadata](#metadata)
+- [Table of contents & sequences](#table-of-contents-and-sequences)
+- [Collections](#collections-and-multipart-works)
+- [Workspace and window issues](#workspace-and-window-issues)
+- [Layers](#layers)
+- [Annotations](#annotations)
+
+## Simple cases
+Examples that enable testing simple cases of M3 display and navigation.
+
+### One canvas, one image
+Single canvas with one image.
+- _Housing Plans for Greater Dublin_: https://data.ucd.ie/api/img/manifests/ucdlib:33064
+- _Typus Orbis Terrarum_: http://dms-data.stanford.edu/data/manifests/McLaughlin/bc788vp3448/manifest.json
+
+### Manifest with multiple canvases - individuals
+One canvas, one image — but with multiple canvases ("viewingHint": “individuals"). Enable us to test canvas navigation, changing canvas labels, and window sidebar features that change based on current canvas. 
+- _National Gallery of Art Collection Highlights_: https://media.nga.gov/public/manifests/nga_highlights.json
+
+### Manifest with multiple canvases - paged
+Multiple canvases intended to be viewed as a pages in an object, such as a book ("viewingHint": “paged). Enables us to test book view and associated features, in addition to canvas navigation, etc.
+- _Wunder der Vererbung_ book: https://wellcomelibrary.org/iiif/b18035723/manifest
+- _Cardiganshire Constabulary register of criminals_: http://dams.llgc.org.uk/iiif/2.0/4389767/manifest.json
+
+### Canvas(es) with no image (or any) resources
+To make sure we do the right thing for a manifest where this occurs.
+- > Need example
+
+## Metadata
+Examples with realistic metadata (e.g., long titles and/or descriptions, multiple metadata fields) to test the layout and interaction of the window metadata side panel.
+
+### Manifest metadata
+Can be simple canvas, single image example, but with rich, realistic manifest metadata.
+- _Housing Plans for Greater Dublin_: https://data.ucd.ie/api/img/manifests/ucdlib:33064
+
+### Canvas-level metadata
+Multiple canvases, each with unique canvas-level metadata.
+- > Need examples
+
+## Table of contents and sequences
+Examples that help testing the layout and interaction of the window TOC sidebar.
+
+### Hierarchical table of contents
+Example that contains a non-trivial table of contents, ideally one that include several levels of hierarchy.
+- > Need example
+
+### Multiple sequences
+Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
+- > Need example
+
+## Collections and multipart works
+There are some tricky design challenges to enable the user to navigate between collections and the collections and objects they contain, and with the similar but different case of multipart works. We could use realistic examples of these cases.
+
+- > Need example of a manifest that represents a collection of collections
+- > Need example of a collection with a “multi-part” viewing hint (Presentation 2)
+- > Need example of a collection with a “together” behavior (Presentation 3)
+
+## Workspace and window issues
+Examples that enable us to test less common workspace and window layout and display issues.
+
+### Extreme aspect ratios
+Manifests that contain canvases with extreme or very different aspect ratios.
+- > Need examples
+
+### Right-to-left and top-to-bottom orientation
+Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would help us design and develop to support manifests with non-LTR orientations.
+- > Need examples
+
+## Layers
+Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
+
+- > Need examples where the layers are used to provide different variations of the same image (e.g., spectral imagery)
+- > Need example where multiple layers are used to fill in different parts of the canvas with different images (e.g. image reconstruction)
+
+## Annotations
+Based on user feedback/requirements, we're adding quite a bit of annotation functionality to Mirador 3. To design, develop, and test this functionality we need realistic examples of manifests that contain/reference rich annotation data.
+
+### Full-text annotations
+- > Need example of page-level full-text transcription
+- > Need example of page-level full-text translation
+
+### Annotation attributes
+We're adding more options for the user to filter and selectively display annotations. Many of these options are based on annotation attributes, such as motivation, tags, author, etc. 
+- > Need example of annotations with attributes at the canvas level
+- > Need example of annotations with attributes at the region level
+
+### Media
+- > Need examples of annotations of different media types
+- > Need examples where the annotations themselves are different media types (e.g., an image or video annotation)
+
+### Story-oriented annotations
+An example might be the Life of Buddha, where annotations drive the navigation within and across canvases
+- > Need example
+
