@@ -27,7 +27,7 @@ Multiple canvases intended to be viewed as a pages in an object, such as a book 
 
 ### Canvas(es) with no image (or any) resources
 To make sure we do the right thing for a manifest where this occurs.
-- > Need example
+- > _Florus dispersus_ (reconstructed manuscript, with lacunae): https://demos.biblissima.fr/iiif/metadata/florus-dispersus/manifest.json
 
 ## Metadata
 Examples with realistic metadata (e.g., long titles and/or descriptions, multiple metadata fields) to test the layout and interaction of the window metadata side panel.
@@ -38,7 +38,7 @@ Can be simple canvas, single image example, but with rich, realistic manifest me
 
 ### Canvas-level metadata
 Multiple canvases, each with unique canvas-level metadata.
-- > Need examples
+- > _Centaures_ (manifest as a collection of images, gathering canvases from multiple manifests and bearing additional canvas-level metadata): http://beta.biblissima.fr/iiif/manifest/ark:/43093/desc57cb76cd3739a24a9277b6669d95b5f3a590e771
 
 ## Table of contents and sequences
 Examples that help testing the layout and interaction of the window TOC sidebar.
@@ -49,7 +49,7 @@ Example that contains a non-trivial table of contents, ideally one that include 
 
 ### Multiple sequences
 Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
-- > Need example
+- > _Urnäsch, Gemeindearchiv Urnäsch, Fragment_ (from e-codices, with Normal/Reader-friendly Sequences): https://www.e-codices.unifr.ch/metadata/iiif/gau-Fragment/manifest.json
 
 ## Collections and multipart works
 There are some tricky design challenges to enable the user to navigate between collections and the collections and objects they contain, and with the similar but different case of multipart works. We could use realistic examples of these cases.
@@ -73,7 +73,8 @@ Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
 
 - > Need examples where the layers are used to provide different variations of the same image (e.g., spectral imagery)
-- > Need example where multiple layers are used to fill in different parts of the canvas with different images (e.g. image reconstruction)
+- > Need example where multiple layers are used to fill in different parts of the canvas with different images (e.g. image reconstruction):
+* _Grandes Chroniques de France - Châteauroux BM ms. 5_ (Biblissima reconstructed manifest): https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json
 
 ## Annotations
 Based on user feedback/requirements, we're adding quite a bit of annotation functionality to Mirador 3. To design, develop, and test this functionality we need realistic examples of manifests that contain/reference rich annotation data.
