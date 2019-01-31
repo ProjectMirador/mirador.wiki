@@ -91,8 +91,9 @@ We're adding more options for the user to filter and selectively display annotat
 ### Media
 - > Need examples of annotations of different media types
 - > Need examples where the annotations themselves are different media types (e.g., an image or video annotation)
+- _Durham University Library. Cosin Manuscript V.ii.6_ (annotations which contains html images): https://iiif.durham.ac.uk/manifests/trifle/32150/t1/m4/q7/t1m4q77fr328/manifest ([annotationList](https://iiif.durham.ac.uk/manifests/trifle/32150/t1/m4/q7/t1m4q77fr328/list/t1txd07gs99c_t1t5999n4598))
 
 ### Story-oriented annotations
 An example might be the Life of Buddha, where annotations drive the navigation within and across canvases
-- > Need example
-
+- _Ocean liners_ (V&A/Digirati, [demo 1](https://canvas-panel.netlify.com/#/examples/fullpage?manifest=https://iiif.vam.ac.uk/collections/O1023003/manifest.json) and [demo 2](https://www.vam.ac.uk/articles/inside-an-ocean-liner-aquitania)): https://iiif.vam.ac.uk/collections/O1023003/manifest.json (Presentation 3)
+- _Holbein's Ambassadors_ (_Storiiies_ by Cogapp, [demo](http://storiiies.cogapp.com/viewer?manifest=http://storiiies.cogapp.com/holbein/manifest.json)): http://storiiies.cogapp.com/holbein/manifest.json (Presentation 2)
