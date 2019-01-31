@@ -63,7 +63,7 @@ Examples that enable us to test less common workspace and window layout and disp
 
 ### Extreme aspect ratios
 Manifests that contain canvases with extreme or very different aspect ratios.
-- > Need examples
+- _Urashima : ge (manque jô)_ (Gallica): https://gallica.bnf.fr/iiif/ark:/12148/btv1b10022508f/manifest.json
 
 ### Right-to-left and top-to-bottom orientation
 Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would help us design and develop to support manifests with non-LTR orientations.
