@@ -55,7 +55,7 @@ Example that contains at least two defined sequences for the order of the object
 There are some tricky design challenges to enable the user to navigate between collections and the collections and objects they contain, and with the similar but different case of multipart works. We could use realistic examples of these cases.
 
 - > Need example of a manifest that represents a collection of collections
-- > Need example of a collection with a “multi-part” viewing hint (Presentation 2)
+- _The biological basis of medicine_ (Wellcome Library, multi-volumes work represented as a Collection with a “multi-part” viewing hint): https://wellcomelibrary.org/iiif/collection/b18031511 (Presentation 2)
 - > Need example of a collection with a “together” behavior (Presentation 3)
 
 ## Workspace and window issues
