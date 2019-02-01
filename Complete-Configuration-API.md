@@ -7,6 +7,9 @@ Defaults are in _italics_.
 * **layout**: Default configuration of slots on load (Default: '1x1')
 * **annotationEndpoint**: Required to allow annotation creation. To store annotations locally, use `{ "name":"Local Storage", "module": "LocalStorageEndpoint" }`
 * **openManifestsPage**: [true, _false_] Whether or not Mirador should display the manifests page on load. It is only valid if no windowObjects have been initialized.  If there are multiple slots, it will be bound to the first slot and the selected manifest will open in that slot
+* **manifestsPanel.name**: [_'Classic Mirador Manifests Panel'_] A description of the manifest selection panel enabled for Mirador. This is only a reminder --- the actual panel type is specified in **manifestsPanel.module**.
+* **manifestsPanel.module**: [_'ManifestsPanel'_, 'CollectionTreeManifestsPanel'] The class name of the manifest selection panel enabled for Mirador. `ManifestsPanel` is the classic manifests-only panel, and `CollectionTreeManifestsPanel` is an expanded version of `ManifestsPanel` with an additional collection navigation tree. Aside from the above, it is also possible to implement other panel types in the source code (see `js/src/viewer/manifestsPanel.js` and `js/src/viewer/collectionTreeManifestsPanel.js` as examples) and specify its class name here.
+* **manifestsPanel.options**: Additional options passed into the selected manifest panel object. May be useful when building a custom manifest selection panel type.
 * **mainMenuSettings.show**: [_true_, false] Whether or not to display the top menu
 * **mainMenuSettings.buttons**: Control individual buttons in the top menu
   - **mainMenuSettings.buttons.bookmark**: [_true_, false] Controls display of 'Bookmark' in the top menu
