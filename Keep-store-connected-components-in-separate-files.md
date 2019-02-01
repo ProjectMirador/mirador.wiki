@@ -59,7 +59,7 @@ class Overview extends React.Component {
     return (
         <div>
           // ...
-          <ManifestList someInfo="That's a very impressive list!"
+          <ManifestList someInfo="That's a very impressive list!" />
         </div>
     );
   }
