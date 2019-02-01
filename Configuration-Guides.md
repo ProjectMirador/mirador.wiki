@@ -229,8 +229,37 @@ Mirador({
            ]
       });
 ```
-### Opening onto the Object Listing Page
-### Specifying Open Windows in the Workspace
+### Opening the Object Listing Page Automatically
+To open the object listing page automatically on startup, set the `openManifestsPage` attribute to `true` and omit the `windowObjects` attribute.
+```javascript
+Mirador({
+  id: "viewer",
+  data: [
+    {manifestUri: "https://dms-data.stanford.edu/data/manifests/Walters/qm670kv1873/manifest.json", location: "Stanford University"},
+    {manifestUri: "https://iiif.lib.harvard.edu/manifests/drs:5981093", location: "Harvard University"}
+  ],
+  openManifestsPage: true
+});
+```
+
+### Browsing a Nested Collection with the Collection Tree Panel
+To browse a nested collection's tree structure, set the `manifestsPanel.module` attribute to `"CollectionTreeManifestsPanel"` and include at least one collection-type URI in `data`. If the collection does not have any immediate manifest children, it's strongly recommended to select some manifests to serve as previews of what material the collection contains.
+```javascript
+Mirador({
+  id: "viewer",
+  data: [
+    { collectionUri: "https://iiif.library.utoronto.ca/presentation/v2/collections/hollar:root", location: "University of Toronto" },
+    { manifestUri: "https://iiif.library.utoronto.ca/presentation/v2/hollar:Hollar_a_3000/manifest", location: "University of Toronto" },
+    { manifestUri: "https://iiif.library.utoronto.ca/presentation/v2/hollar:Hollar_a_3001/manifest", location: "University of Toronto" },
+    { manifestUri: "https://iiif.library.utoronto.ca/presentation/v2/hollar:Hollar_a_3002/manifest", location: "University of Toronto" }
+  ],
+  manifestsPanel: {
+    name: "Collection tree browser",
+    module: "CollectionTreeManifestsPanel"
+  },
+  openManifestsPage: true
+});
+```
 
 ## Embedding
 ### iframe
