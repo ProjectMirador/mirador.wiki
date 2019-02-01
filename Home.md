@@ -3,7 +3,7 @@
  - [Testing hints and tricks for Mirador developers](https://github.com/ProjectMirador/mirador/wiki/M3---Testing-hints-and-tricks-for-Mirador-developers)
 - [Code conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/Accessibility-Guidelines-for-Contributors)
-- [UI Component Tree](https://github.com/ProjectMirador/mirador/wiki/M3-UI-Compontent-Tree)
+- [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 __________________
 # Mirador 2
 
