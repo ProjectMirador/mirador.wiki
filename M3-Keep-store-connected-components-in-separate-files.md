@@ -9,7 +9,7 @@ In addition when we keep this two kinds of components in separate files we incre
 
 Our pure, unconnected components are placed in the `src/component/` folder:
 
-src/component/ManifestList.js
+*src/component/ManifestList.js*
 ```javascript
 class ManifestList extends React.Component {
   render() {
@@ -32,9 +32,9 @@ ManifestList.propTypes = {
 export default ManifestList;
 ```
 
-The connected components are placed in the 'src/connected/' folder. The files are exactly named as the unconnected components they wrap.
+The connected components are placed in the 'src/containers/' folder. The files are exactly named as the unconnected components they wrap.
 
-src/connected/ManifestList.js
+*src/containers/ManifestList.js*
 ```javascript
 import { connect } from 'react-redux';
 import ManifestList from '../components/ManifestList';
@@ -48,11 +48,11 @@ const mapStateToProps = state => {
 export default connect(mapStateToProps)(ManifestList);
 ```
 
-In other files we can now choose to import the connected or the unconnected version. In the application code we usually want the connected one, so we import it from the `src/connected` folder.
+In other files we can now choose to import the connected or the unconnected version. In the application code we usually want the connected one, so we import it from the `src/containers` folder.
 
-src/components/Overview.js
+*src/components/Overview.js*
 ```javascript
-import ManifestList from '../connected/ManifestList';
+import ManifestList from '../containers/ManifestList';
 
 class Overview extends React.Component {
   render() {
@@ -68,7 +68,7 @@ class Overview extends React.Component {
 // ...
 ```
 
-The same applies to unit tests: If we want to test the unconnected component we import from `src/component/` otherwise from `src/connected`.
+The same applies to unit tests: If we want to test the unconnected component we import from `src/component/` otherwise from `src/containers/`.
 
 ### Problems
 
