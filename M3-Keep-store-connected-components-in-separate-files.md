@@ -32,7 +32,7 @@ ManifestList.propTypes = {
 export default ManifestList;
 ```
 
-The connected components are placed in the 'src/containers/' folder. The files are exactly named as the unconnected components they wrap.
+The connected components are placed in the `src/containers/` folder. The files are exactly named as the unconnected components they wrap.
 
 *src/containers/ManifestList.js*
 ```javascript
