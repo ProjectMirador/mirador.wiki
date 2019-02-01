@@ -72,9 +72,11 @@ Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would
 ## Layers
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
 
-- > Need examples where the layers are used to provide different variations of the same image (e.g., spectral imagery)
-- > Need example where multiple layers are used to fill in different parts of the canvas with different images (e.g. image reconstruction):
-* _Grandes Chroniques de France - Châteauroux BM ms. 5_ (Biblissima reconstructed manifest): https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json
+### Different variations of the same image (e.g., spectral imagery)
+- _Yale University, Osborn fa1_ (multi-spectral images on f. 53r): https://manifests.britishart.yale.edu/Osbornfa1 (Presentation 2, using oa:Choice)
+
+### Different parts of the canvas with different images (e.g. image reconstruction)
+- _Grandes Chroniques de France - Châteauroux BM ms. 5_ (Biblissima reconstructed manifest with cuttings): https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json (Presentation 2, using two image annotations on the same Canvas)
 
 ## Annotations
 Based on user feedback/requirements, we're adding quite a bit of annotation functionality to Mirador 3. To design, develop, and test this functionality we need realistic examples of manifests that contain/reference rich annotation data.
