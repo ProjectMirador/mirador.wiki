@@ -11,6 +11,8 @@ For a full list of configuration options, see the [[Complete Configuration API p
   - [Book Viewer](#book-viewer)
   - [Describing Layouts](#describing-layouts)
   - [Zen Mode](#zen-mode)
+  - [Opening the Object Listing Page Automatically](#opening-the-object-listing-page-automatically)
+  - [Browsing a Nested Collection with the Collection Tree Panel](#browsing-a-nested-collection-with-the-collection-tree-panel)
 * [Embedding](#embedding)
 * [Advanced](#advanced)
   - [Adding Buttons to the Menu Bar](#adding-buttons-to-the-menu-bar)
