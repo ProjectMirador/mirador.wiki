@@ -38,14 +38,15 @@ Can be simple canvas, single image example, but with rich, realistic manifest me
 
 ### Canvas-level metadata
 Multiple canvases, each with unique canvas-level metadata.
-- _Centaures_ (manifest as a collection of images, gathering canvases from multiple manifests and bearing additional canvas-level metadata): http://beta.biblissima.fr/iiif/manifest/ark:/43093/desc57cb76cd3739a24a9277b6669d95b5f3a590e771
+- _Centaures_ (manifest as a collection of images, gathering canvases from multiple manifests and bearing additional canvas-level metadata): http://beta.biblissima.fr/iiif/manifest/ark:/43093/desc57cb76cd3739a24a9277b6669d95b5f3a590e771 (Presentation 2)
 
 ## Table of contents and sequences
 Examples that help testing the layout and interaction of the window TOC sidebar.
 
 ### Hierarchical table of contents
 Example that contains a non-trivial table of contents, ideally one that include several levels of hierarchy.
-- > Need example
+- _Papers connected with the Principia (MS Add.3965)_ (Cambridge University Library) : https://cudl.lib.cam.ac.uk/iiif/MS-ADD-03965 (Presentation 2)
+- _MS Richardson 7. Houghton Library_ (Harvard University): https://iiif.lib.harvard.edu/manifests/drs:5981093 (Presentation 2)
 
 ### Multiple sequences
 Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
