@@ -19,6 +19,7 @@ Single canvas with one image.
 ### Manifest with multiple canvases - individuals
 One canvas, one image — but with multiple canvases ("viewingHint": “individuals"). Enable us to test canvas navigation, changing canvas labels, and window sidebar features that change based on current canvas. 
 - _National Gallery of Art Collection Highlights_: https://media.nga.gov/public/manifests/nga_highlights.json
+- _Self-Portrait Dedicated to Paul Gauguin_: https://iiif.harvardartmuseums.org/manifests/object/299843
 
 ### Manifest with multiple canvases - paged
 Multiple canvases intended to be viewed as a pages in an object, such as a book ("viewingHint": “paged). Enables us to test book view and associated features, in addition to canvas navigation, etc.
