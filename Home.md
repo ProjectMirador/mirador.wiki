@@ -5,6 +5,7 @@
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/Accessibility-Guidelines-for-Contributors)
 - [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 - [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
+- [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/Theming-Mirador)
 __________________
 # Mirador 2
 
