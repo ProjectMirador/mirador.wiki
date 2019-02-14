@@ -2,7 +2,7 @@
  - [Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/M3-Developer-Tooling-and-Workflow)
  - [Testing hints and tricks for Mirador developers](https://github.com/ProjectMirador/mirador/wiki/M3---Testing-hints-and-tricks-for-Mirador-developers)
 - [Code conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
-- [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/Accessibility-Guidelines-for-Contributors)
+- [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
 - [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 - [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/Theming-Mirador)
