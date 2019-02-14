@@ -44,7 +44,7 @@ var miradorInstance = Mirador.viewer({
   }
 });
 ```
-![screen shot 2019-02-13 at 5 00 11 pm](https://user-images.githubusercontent.com/1656824/52752659-d7a25380-2fb0-11e9-917d-6cc89c1644f5.png)
+![screen shot 2019-02-13 at 4 51 57 pm](https://user-images.githubusercontent.com/1656824/52752384-d45a9800-2faf-11e9-99e2-e608db6d747f.png)
 
 ### Configuring dynamically
 
