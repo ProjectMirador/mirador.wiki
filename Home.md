@@ -1,5 +1,5 @@
 # Mirador 3 - resources
- - [Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/Developer-Tooling-and-Workflow)
+ - [Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/M3-Developer-Tooling-and-Workflow)
  - [Testing hints and tricks for Mirador developers](https://github.com/ProjectMirador/mirador/wiki/M3---Testing-hints-and-tricks-for-Mirador-developers)
 - [Code conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/Accessibility-Guidelines-for-Contributors)
