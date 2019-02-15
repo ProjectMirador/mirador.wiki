@@ -1,7 +1,7 @@
 Mirador's user facing text is internationalized using [react-18next](https://react.i18next.com/).  There are `translation.json` files for each supported locale in the [`locales`](https://github.com/ProjectMirador/mirador/tree/master/locales) directory.
 
 ## Overriding i18n keys 
-An implementer may override text **in the same language** via the config. For example, the menu option text, "Download / export settings", can be replaced with the text "gimme". 
+An implementer may override text **in an existing, configured language** via the config. For example, the menu option text, "Download / export settings", can be replaced with the text "gimme". 
 ```
 translations: {
     en: { downloadExportWorkspace: 'gimme' }
