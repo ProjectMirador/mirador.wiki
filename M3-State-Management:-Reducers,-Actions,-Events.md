@@ -1,4 +1,4 @@
-(__Note__: The implementation of this pattern is still in progress. Please consider this document as a thing that should be achived, not a thing that is already implemented.)
+(__Note__: The implementation of this pattern is still in progress. Please consider this document as a thing that should be achived, not a thing that is completely implemented.)
 
 In Mirador 3 we use [Redux](https://redux.js.org/) as a state management library. As Redux is more a general design pattern than it is an opinionated framework, it gives you large freedom to accomplish things. But this freedom comes with a trade-off: You have to come up with your own usage patterns for Redux that fit your needs.
 
