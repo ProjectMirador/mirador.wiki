@@ -7,6 +7,7 @@
 - [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
+- [State Management: Reducers, Actions, Events](https://github.com/ProjectMirador/mirador/wiki/M3-State-Managment:-Reducers,-Actions,-Events)
 __________________
 # Mirador 2
 
