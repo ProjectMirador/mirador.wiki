@@ -135,13 +135,11 @@ const windowDefaults = {
 }
 
 export const {
-  createWindow, updateWindow,
-  deleteWindow, setWindowOrder
+  createWindow, updateWindow, deleteWindow, 
 } = createTableReducerActions(actionTypes.window, 'window', windowDefaults);
 
 export const {
-  createManifest, updateManifest,
-  deleteManifest, setManifestOrder
+  createManifest, updateManifest, deleteManifest, 
 } = createTableReducerActions(actionTypes.manifest, 'manifest');
 
 export const {
