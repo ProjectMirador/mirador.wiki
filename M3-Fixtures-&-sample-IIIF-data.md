@@ -83,6 +83,9 @@ Based on user feedback/requirements, we're adding quite a bit of layer functiona
 ## Annotations
 Based on user feedback/requirements, we're adding quite a bit of annotation functionality to Mirador 3. To design, develop, and test this functionality we need realistic examples of manifests that contain/reference rich annotation data.
 
+### Basic annotations
+- _Cambridge, Corpus Christi College, MS 002I: The Bury Bible:_ https://dms-data.stanford.edu/data/manifests/Parker/nm203xw8381/manifest.json
+
 ### Full-text annotations
 - > Need example of page-level full-text transcription
 - > Need example of page-level full-text translation
