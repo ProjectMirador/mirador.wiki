@@ -98,11 +98,13 @@ Based on user feedback/requirements, we're adding quite a bit of annotation func
 
 ### Full-text annotations
 - > Need example of page-level full-text transcription
+- SCTA, Gracilis, Commentary on the Sentences for Bristish Royal 10 I A
+https://scta.info/iiif/graciliscommentary/lon/manifest
+- SCTA, Plaoul Commentary, Reims ms. 506 https://scta.info/iiif/plaoulcommentary/reims/manifest
+- SCTA, Plaoul Commentary, Paris, Bibliothèque Nationale de France, ms. lat. 14534 https://scta.info/iiif/plaoulcommentary/svict/manifest
+- SCTA, Thomas Sutton Commentary, E-codices, Bodmer 80,  https://scta.info/iiif/nhyjhg/cod-yu78uh/manifest
+- (Search should work in the above in the above mss, though the "paging feature" in M2 is working quite right)
 
-- SCTA Gracilis Commentary on the Sentences for Bristish Royal 10 I A
-https://gist.githubusercontent.com/jeffreycwitt/df09d0653d40a385d8388d187b99bf50/raw/65a7c2f45141e8dd84c592a35f20d636850ae485/manifest-with-line-level-transcriptions-and-search.json
-
-- SCTA Plaoul Commentary Reims ms. 506 https://gist.githubusercontent.com/jeffreycwitt/8e8ad9990df868a5389b2d3094063c0f/raw/035047e9656108815acf57c58a69afa38561b7da/manifest-with-line-level-transcriptio-and-search-plaoul-reims.json
 - > Need example of page-level full-text translation
 
 ### Annotation attributes
