@@ -57,6 +57,7 @@ Example that contains a non-trivial table of contents, ideally one that include 
 - _Bodleian Library Arch. G c.7_ (First Folio of Shakespeare, Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/390fd0e8-9eae-475d-9564-ed916ab9035c.json (Presentation 2 or 3)
 - SCTA, quarrachi 1928, Summa Halensis of Alexander Hales with Detailed TOC (currently fails in Mirador 2, Maximum Call Stack Size exceded, but it validates as a 2.1 manifest) 
 https://gist.githubusercontent.com/jeffreycwitt/90b33c1c4e119e7a48b7a66ea41a48c1/raw/522b132409d6c67a78f8f26b0ceb7346a52cfe62/test-manifest-with-complicated-toc.json
+- A Newspaper with an article TOC: http://dams.llgc.org.uk/iiif/newspaper/issue/3100021/manifest.json
 
 ### Multiple sequences
 Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
@@ -66,8 +67,10 @@ Example that contains at least two defined sequences for the order of the object
 There are some tricky design challenges to enable the user to navigate between collections and the collections and objects they contain, and with the similar but different case of multipart works. We could use realistic examples of these cases.
 
 - > Need example of a manifest that represents a collection of collections
+-- Cardiganshire Great War Tribunal (Appeals) Records, an archive with collections of collections: https://damsssl.llgc.org.uk/iiif/archive/3975658/fonds.json
 - _The biological basis of medicine_ (Wellcome Library, multi-volumes work represented as a Collection with a “multi-part” viewing hint): https://wellcomelibrary.org/iiif/collection/b18031511 (Presentation 2)
 - > Need example of a collection with a “together” behavior (Presentation 3)
+- 2 level Newspaper collection, note navDate in issues. http://dams.llgc.org.uk/iiif/newspapers/3100020.json
 
 ## Workspace and window issues
 Examples that enable us to test less common workspace and window layout and display issues.
