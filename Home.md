@@ -7,7 +7,6 @@
 - [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
-- [State Management: Reducers, Actions, Events](https://github.com/ProjectMirador/mirador/wiki/M3-State-Management:-Reducers,-Actions,-Events)
 - [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/Adding-Custom-Icons)
 - [How to release a version of Mirador](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
 __________________
