@@ -6,6 +6,7 @@
 - [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 - [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
+- [UI Map](https://github.com/ProjectMirador/mirador/wiki/M3---UI-map) 
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
 - [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/Adding-Custom-Icons)
 - [How to release a version of Mirador](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
