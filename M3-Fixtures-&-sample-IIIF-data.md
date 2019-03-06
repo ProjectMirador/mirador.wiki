@@ -116,9 +116,12 @@ An example might be the Life of Buddha, where annotations drive the navigation w
 
 ## Right-to-left
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
-- Arabic: _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
+- Arabic (Princeton): _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
+- Arabic (QDL): _Kitāb al-bayṭarah كتاب البيطرة Azdī, Aḥmad ibn ʿAtīq أزدي، أحمد بن عتيق_ https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 
 ## Multilingual
 Manifests that contain multilingual metadata and labels.
-- > Need examples of multilingual metadata and labels for Presentation API v2
+- English: https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
+- Arabic: https://www.qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
+
 - > Need examples of multilingual metadata and labels for Presentation API v3
