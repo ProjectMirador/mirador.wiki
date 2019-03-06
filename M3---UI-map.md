@@ -1,5 +1,7 @@
 Outline of the main UI elements of Mirador. Images updated 3/6 to illustrate new design decisions.
 
+The expanded window size as companion windows and nav elements are added is a feature of the Elastic workspace. In the Mosaic workspace, companion windows and nav elements decrease the primary window size.
+
 ![primary window](https://user-images.githubusercontent.com/6945691/53903421-88bc6c80-3ff8-11e9-9c42-3e1da5742d45.png)
 
 ![thumbnav at bottom](https://user-images.githubusercontent.com/6945691/53903423-88bc6c80-3ff8-11e9-8983-974eec5fcc97.png)
