@@ -30,6 +30,7 @@ Multiple canvases intended to be viewed as a pages in an object, such as a book 
 ### Canvas(es) with no image (or any) resources
 To make sure we do the right thing for a manifest where this occurs.
 - _Florus dispersus_ (reconstructed manuscript, with lacunae): https://demos.biblissima.fr/iiif/metadata/florus-dispersus/manifest.json
+- _Ashmolean Arthur Evans Architectural Plans_ (no image): https://iiif.bodleian.ox.ac.uk/iiif/manifest/5a5de09d-ffc3-4d98-87ef-2618bc5dc05a.json (Presentation 2 or 3)
 
 ## Metadata
 Examples with realistic metadata (e.g., long titles and/or descriptions, multiple metadata fields) to test the layout and interaction of the window metadata side panel.
