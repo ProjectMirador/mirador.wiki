@@ -63,7 +63,9 @@ var action = miradorInstance.actions.updateConfig({
 });
 miradorInstance.store.dispatch(action);
 ```
-
+## Mirador defaults
+### Default palette
+Hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
 ### Palette to Component Mappings 
 * Application bar: primary - main
 * Workspace surface: surface - dark
