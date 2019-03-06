@@ -63,3 +63,15 @@ var action = miradorInstance.actions.updateConfig({
 });
 miradorInstance.store.dispatch(action);
 ```
+
+### Palette to Component Mappings 
+* Application bar: primary - main
+* Workspace surface: surface - dark
+* Window surface: primary - dark
+* Window top bar: primary - light
+* Thumbnail strip surface: primary - dark
+* Selection controls: secondary
+* Buttons: secondary
+* FABs: secondary
+* Chips: secondary
+* Text links: secondary
