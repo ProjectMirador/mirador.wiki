@@ -48,6 +48,8 @@ Examples that help testing the layout and interaction of the window TOC sidebar.
 Example that contains a non-trivial table of contents, ideally one that include several levels of hierarchy.
 - _Papers connected with the Principia (MS Add.3965)_ (Cambridge University Library) : https://cudl.lib.cam.ac.uk/iiif/MS-ADD-03965 (Presentation 2)
 - _MS Richardson 7. Houghton Library_ (Harvard University): https://iiif.lib.harvard.edu/manifests/drs:5981093 (Presentation 2)
+- _Christ  Church Mus 1187_ (Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/ca3dc326-4a7b-479f-a754-5aed9d2f2cb4.json
+- _Bodleian Library Arch. G c.7_ (First Folio of Shakespeare, Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/390fd0e8-9eae-475d-9564-ed916ab9035c.json
 
 ### Multiple sequences
 Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
@@ -69,7 +71,8 @@ Manifests that contain canvases with extreme or very different aspect ratios.
 
 ### Right-to-left and top-to-bottom orientation
 Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would help us design and develop to support manifests with non-LTR orientations.
-- > Need examples
+- _Bodleian Library, MS. Elliott 239_ (Persian, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/e800b13a-6699-49ae-9bc2-c9b8c35b7a25.json
+- _Bodleian Library, MS Bodley Or. 18_ (Hebrew, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/d7d50986-27dc-4d95-9515-90c7438d8327.json
 
 ## Layers
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
