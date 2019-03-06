@@ -55,6 +55,8 @@ Example that contains a non-trivial table of contents, ideally one that include 
 - _MS Richardson 7. Houghton Library_ (Harvard University): https://iiif.lib.harvard.edu/manifests/drs:5981093 (Presentation 2)
 - _Christ  Church Mus 1187_ (Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/ca3dc326-4a7b-479f-a754-5aed9d2f2cb4.json (Presentation 2 or 3)
 - _Bodleian Library Arch. G c.7_ (First Folio of Shakespeare, Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/390fd0e8-9eae-475d-9564-ed916ab9035c.json (Presentation 2 or 3)
+- SCTA, quarrachi 1928, Summa Halensis of Alexander Hales with Detailed TOC (currently fails in Mirador 2, Maximum Call Stack Size exceded, but it validates as a 2.1 manifest) 
+https://gist.githubusercontent.com/jeffreycwitt/90b33c1c4e119e7a48b7a66ea41a48c1/raw/522b132409d6c67a78f8f26b0ceb7346a52cfe62/test-manifest-with-complicated-toc.json
 
 ### Multiple sequences
 Example that contains at least two defined sequences for the order of the object views/canvases. This will help test the sidebar affordance that enables the user to choose a sequence in which to view the canvases.
