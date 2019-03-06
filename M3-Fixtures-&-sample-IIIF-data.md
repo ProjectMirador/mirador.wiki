@@ -8,6 +8,7 @@ The list below is intended to be quick reference to different types of IIIF mani
 - [Layers](#layers)
 - [Annotations](#annotations)
 - [Right-to-left](#right-to-left)
+- [Multilingual](#multilingual)
 
 ## Simple cases
 Examples that enable testing simple cases of M3 display and navigation.
@@ -115,3 +116,8 @@ An example might be the Life of Buddha, where annotations drive the navigation w
 ## Right-to-left
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
 - Arabic: _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
+
+## Multilingual
+Manifests that contain multilingual metadata and labels.
+- > Need examples of multilingual metadata and labels for Presentation API v2
+- > Need examples of multilingual metadata and labels for Presentation API v3
