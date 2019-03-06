@@ -7,6 +7,7 @@ The list below is intended to be quick reference to different types of IIIF mani
 - [Workspace and window issues](#workspace-and-window-issues)
 - [Layers](#layers)
 - [Annotations](#annotations)
+- [Right-to-left](#right-to-left)
 
 ## Simple cases
 Examples that enable testing simple cases of M3 display and navigation.
@@ -107,3 +108,7 @@ We're adding more options for the user to filter and selectively display annotat
 An example might be the Life of Buddha, where annotations drive the navigation within and across canvases
 - _Ocean liners_ (V&A/Digirati, [demo 1](https://canvas-panel.netlify.com/#/examples/fullpage?manifest=https://iiif.vam.ac.uk/collections/O1023003/manifest.json) and [demo 2](https://www.vam.ac.uk/articles/inside-an-ocean-liner-aquitania)): https://iiif.vam.ac.uk/collections/O1023003/manifest.json (Presentation 3)
 - _Holbein's Ambassadors_ (_Storiiies_ by Cogapp, [demo](http://storiiies.cogapp.com/viewer?manifest=http://storiiies.cogapp.com/holbein/manifest.json)): http://storiiies.cogapp.com/holbein/manifest.json (Presentation 2)
+
+## Right-to-left
+Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
+- Arabic: _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
