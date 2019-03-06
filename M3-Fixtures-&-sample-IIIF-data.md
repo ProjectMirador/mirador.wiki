@@ -41,6 +41,8 @@ Can be simple canvas, single image example, but with rich, realistic manifest me
 ### Canvas-level metadata
 Multiple canvases, each with unique canvas-level metadata.
 - _Centaures_ (manifest as a collection of images, gathering canvases from multiple manifests and bearing additional canvas-level metadata): http://beta.biblissima.fr/iiif/manifest/ark:/43093/desc57cb76cd3739a24a9277b6669d95b5f3a590e771 (Presentation 2)
+- _MS. Bodl. 264_ (Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/8d17bc13-14b6-4a56-b3b5-d2e1a935c60d.json
+- _MS. Laud Lat. 6_ (Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/4ce6f23f-7682-41f5-8e46-639a8ba9570f.json
 
 ## Table of contents and sequences
 Examples that help testing the layout and interaction of the window TOC sidebar.
