@@ -1,6 +1,10 @@
-Outline of the main UI elements of Mirador. 
+Outline of the main UI elements of Mirador. Images updated 3/6 to illustrate new design decisions.
 
-![](https://user-images.githubusercontent.com/6945691/53054901-cb0f7680-345a-11e9-933a-4daf478cf988.jpg)
+![primary window](https://user-images.githubusercontent.com/6945691/53903421-88bc6c80-3ff8-11e9-9c42-3e1da5742d45.png)
+
+![thumbnav at bottom](https://user-images.githubusercontent.com/6945691/53903423-88bc6c80-3ff8-11e9-8983-974eec5fcc97.png)
+
+![thumbnav at side](https://user-images.githubusercontent.com/6945691/53903424-88bc6c80-3ff8-11e9-974f-d0faabc4d454.png)
 
 1. Application bar
 2. Workspace (inside & outside viewport)
@@ -17,5 +21,8 @@ Outline of the main UI elements of Mirador.
 13. Sidebar collapse toggle
 14. Canvas
 15. Canvas navigation
-16. (and 18) Panel
-17. (and 19) Panel header
+16. Panel (companion window)
+17. Panel header
+18. Panel (companion window)
+19. Panel header
+20. Thumbnail navigation
