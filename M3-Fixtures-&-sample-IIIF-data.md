@@ -84,6 +84,7 @@ Manifests that contain canvases with extreme or very different aspect ratios.
 Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would help us design and develop to support manifests with non-LTR orientations.
 - _Bodleian Library, MS. Elliott 239_ (Persian, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/e800b13a-6699-49ae-9bc2-c9b8c35b7a25.json (Presentation 2 or 3)
 - _Bodleian Library, MS Bodley Or. 18_ (Hebrew, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/d7d50986-27dc-4d95-9515-90c7438d8327.json (Presentation 2 or 3)
+- _Vatican Library, Vat.sir.19,  Christian Palestinian Aramaic: https://digi.vatlib.it/iiif/MSS_Vat.sir.19/manifest.json
 
 ## Layers
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
@@ -131,6 +132,8 @@ An example might be the Life of Buddha, where annotations drive the navigation w
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
 - Arabic (Princeton): _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
 - Arabic (QDL): _Kitāb al-bayṭarah كتاب البيطرة Azdī, Aḥmad ibn ʿAtīq أزدي، أحمد بن عتيق_ https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
+- Hebrew (Vatican Library, BAV):  Vat.ebr.545 https://digi.vatlib.it/iiif/MSS_Vat.ebr.545/manifest.json
+- Hebrew (Vatican Library, BAV): Vat.ebr.327 https://digi.vatlib.it/iiif/MSS_Vat.ebr.327/manifest.json
 
 ## Multilingual
 Manifests that contain multilingual metadata and labels.
@@ -138,5 +141,6 @@ Manifests that contain multilingual metadata and labels.
 - Arabic: https://www.qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - German, chinese and english: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00068386/manifest
 (all eastasia books of BSB: https://ostasien.digitale-sammlungen.de/?locale=en) (Presentation 2)
+
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
