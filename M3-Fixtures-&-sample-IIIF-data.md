@@ -79,7 +79,6 @@ Examples that enable us to test less common workspace and window layout and disp
 ### Extreme aspect ratios
 Manifests that contain canvases with extreme or very different aspect ratios.
 - _Urashima : ge (manque jô)_ (Gallica): https://gallica.bnf.fr/iiif/ark:/12148/btv1b10022508f/manifest.json
-- _Panorama of London_ (Bodleian Libraries): https://iiif.bodleian.ox.ac.uk/iiif/manifest/819148d3-c292-4ba8-ab1f-52f696ee10fa.json (Presentation 2 or 3)
 
 ### Right-to-left and top-to-bottom orientation
 Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would help us design and develop to support manifests with non-LTR orientations.
@@ -142,7 +141,7 @@ Manifests that contain multilingual metadata and labels.
 - Arabic: https://www.qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - German, chinese and english: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00068386/manifest
 (all eastasia books of BSB: https://ostasien.digitale-sammlungen.de/?locale=en) (Presentation 2)
-- English and Hebrew (Vatican Library) Vat.gr.441: https://digi.vatlib.it/iiif/MSS_Vat.ebr.441/manifest.json
+- English and Hebrew (Vatican Library) Vat.gr.441: https://digi.vatlib.it/iiif/MSS_Vat.ebr.441/manifest.json (structural metadata)
 
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
