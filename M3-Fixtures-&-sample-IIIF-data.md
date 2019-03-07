@@ -135,5 +135,7 @@ Examples of manifests for objects that should be read right-to-left (e.g., Japan
 Manifests that contain multilingual metadata and labels.
 - English: https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - Arabic: https://www.qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
+- German, chinese and english: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00068386/manifest
+(all eastasia books of BSB: https://ostasien.digitale-sammlungen.de/?locale=en) (Presentation 2)
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
