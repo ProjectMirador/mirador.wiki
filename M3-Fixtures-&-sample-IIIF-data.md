@@ -132,8 +132,8 @@ An example might be the Life of Buddha, where annotations drive the navigation w
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
 - Arabic (Princeton): _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
 - Arabic (QDL): _Kitāb al-bayṭarah كتاب البيطرة Azdī, Aḥmad ibn ʿAtīq أزدي، أحمد بن عتيق_ https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
-- Hebrew (Vatican Library, BAV):  Vat.ebr.545 https://digi.vatlib.it/iiif/MSS_Vat.ebr.545/manifest.json
-- Hebrew (Vatican Library, BAV): Vat.ebr.327 https://digi.vatlib.it/iiif/MSS_Vat.ebr.327/manifest.json
+- Hebrew (Vatican Library):  Vat.ebr.545 https://digi.vatlib.it/iiif/MSS_Vat.ebr.545/manifest.json
+- Hebrew (Vatican Library): Vat.ebr.327 https://digi.vatlib.it/iiif/MSS_Vat.ebr.327/manifest.json
 
 ## Multilingual
 Manifests that contain multilingual metadata and labels.
@@ -141,6 +141,7 @@ Manifests that contain multilingual metadata and labels.
 - Arabic: https://www.qdl.qa/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - German, chinese and english: https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00068386/manifest
 (all eastasia books of BSB: https://ostasien.digitale-sammlungen.de/?locale=en) (Presentation 2)
+- English and Hebrew (Vatican Library) Vat.gr.441: https://digi.vatlib.it/iiif/MSS_Vat.ebr.441/manifest.json
 
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
