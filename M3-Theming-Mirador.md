@@ -29,7 +29,13 @@ This will use the MaterialUI "dark" palette.
 
 The structure of theme is defined by MaterialUI here: https://material-ui.com/customization/default-theme/
 
-You can override any of these keys/values with your own.
+You can override any of these keys/values with your own. For example, you can override color which is used on various UI elements (buttons, selection controls, etc.) by defining a new set of `secondary` colors. 
+
+Plug your `main` color into [Material Design's color tool](https://material.io/tools/color/) to derive `light` and `dark` colors.
+
+![hover-button](https://user-images.githubusercontent.com/5402927/54000257-9f97b780-40fb-11e9-83ad-b82afd45ee1a.gif)
+
+![screen shot 2019-02-13 at 4 51 57 pm](https://user-images.githubusercontent.com/1656824/52752384-d45a9800-2faf-11e9-99e2-e608db6d747f.png)
 
 ```javascript
 var miradorInstance = Mirador.viewer({
@@ -37,29 +43,32 @@ var miradorInstance = Mirador.viewer({
   theme: {
     palette: {
       type: 'dark',
-      primary: {
-        main: '#8c1515'
-      }
-    }
-  }
+      secondary: {
+        light: '#c2493c',
+        main: '#8c1515',
+        dark: '#590000',
+      },
+    },
+  },
 });
 ```
-![screen shot 2019-02-13 at 4 51 57 pm](https://user-images.githubusercontent.com/1656824/52752384-d45a9800-2faf-11e9-99e2-e608db6d747f.png)
+
 
 ### Configuring dynamically
 
-You can also dynamically configure a Mirador instance.
+You can also dynamically configure a Mirador instance. For example, you can paste the following into the browser console and view changes lives.
 
 ```javascript
 var action = miradorInstance.actions.updateConfig({
   theme: {
     palette: {
-      type: 'dark',
-      primary: {
-        main: '#8c1515'
-      }
-    }
-  }
+      secondary: {
+        light: '#c2493c',
+        main: '#8c1515',
+        dark: '#590000',
+      },
+    },
+  },
 });
 miradorInstance.store.dispatch(action);
 ```
