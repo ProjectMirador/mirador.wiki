@@ -8,7 +8,7 @@
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
 - [UI Map](https://github.com/ProjectMirador/mirador/wiki/M3---UI-map) 
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
-- [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/Adding-Custom-Icons)
+- [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
 - [How to release a version of Mirador](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
 __________________
 # Mirador 2
