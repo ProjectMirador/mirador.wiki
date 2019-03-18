@@ -9,6 +9,7 @@ The list below is intended to be quick reference to different types of IIIF mani
 - [Annotations](#annotations)
 - [Right-to-left](#right-to-left)
 - [Multilingual](#multilingual)
+- [Auth](#auth)
 
 ## Simple cases
 Examples that enable testing simple cases of M3 display and navigation.
@@ -152,3 +153,7 @@ Manifests that contain multilingual metadata and labels.
 
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
+
+## Auth 
+- https://github.com/UniversalViewer/examples/blob/8a867926165f3983e9f3af5380df751745296d41/manifests.json#L826-L861
+- https://purl.stanford.edu/ds199xg9454/iiif/manifest	
