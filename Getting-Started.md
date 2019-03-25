@@ -8,4 +8,4 @@ Mirador uses [node.js](http://nodejs.org/) and a build system to assemble, test,
 
 A good practice is to clone the project into a directory that is being served by a running http server such as apache or nginx. However, if you would like to test and develop without using an external server, you may run `grunt serve`.
 
-Either visit the root folder of the project on your local server, or, if you are using `grunt server`, see the example working at `localhost:8000`.
+Either visit the root folder of the project on your local server, or, if you are using `grunt serve`, see the example working at `localhost:8000`.
