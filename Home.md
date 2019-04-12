@@ -12,6 +12,7 @@
 - [How to release a version of Mirador](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
 - [Developer Gotchas](https://github.com/ProjectMirador/mirador/wiki/M3---Developer-Gotchas)
 - [Mirador 3 Plugins](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins)
+- [Embedding Mirador in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
 __________________
 # Mirador 2
 
