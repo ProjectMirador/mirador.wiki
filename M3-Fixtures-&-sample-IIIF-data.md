@@ -74,6 +74,9 @@ There are some tricky design challenges to enable the user to navigate between c
 - > Need example of a collection with a “together” behavior (Presentation 3)
 - 2 level Newspaper collection, note navDate in issues. http://dams.llgc.org.uk/iiif/newspapers/3100020.json
 
+### startCanvas / start
+- British Library, Three Years in Cachar. With a short account of the Manipur massacre, a manifest that doesn't start on the first canvas: https://api.bl.uk/metadata/iiif/ark:/81055/vdc_000000035B1A/manifest.json
+
 ## Workspace and window issues
 Examples that enable us to test less common workspace and window layout and display issues.
 
@@ -137,7 +140,7 @@ V3 lists: https://d.lib.ncsu.edu/collections/catalog/nubian-message-2003-04-01/m
 
 ## Right-to-left
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
-- Arabic (Princeton): _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
+- Arabic (Princeton): _Kitāb Kimāmat al-zahr wa-ṣudfat al-durar fī sharḥ qaṣīdat al-Bassāmah al-mulaqqabah bi-aṭwāq al-ḥamāmah_ https://figgy.princeton.edu/concern/scanned_resources/ce241ab8-d0ac-42c7-be8f-6b26a9251fd5/manifest
 - Arabic (QDL): _Kitāb al-bayṭarah كتاب البيطرة Azdī, Aḥmad ibn ʿAtīq أزدي، أحمد بن عتيق_ https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - Hebrew (Vatican Library):  Vat.ebr.545 https://digi.vatlib.it/iiif/MSS_Vat.ebr.545/manifest.json
 - Hebrew (Vatican Library): Vat.ebr.327 https://digi.vatlib.it/iiif/MSS_Vat.ebr.327/manifest.json
