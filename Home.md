@@ -13,6 +13,7 @@
 - [Developer Gotchas](https://github.com/ProjectMirador/mirador/wiki/M3---Developer-Gotchas)
 - [Mirador 3 Plugins](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins)
 - [Embedding Mirador in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
+- [Mirador 3 FAQ](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
 __________________
 # Mirador 2
 
