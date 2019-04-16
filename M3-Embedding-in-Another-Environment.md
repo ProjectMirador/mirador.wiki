@@ -49,3 +49,10 @@ class Mirador extends React.Component {
 }
 ```
 The above snippet just shows that you need to pass a redux store with some initialization to the Mirador `App` container. You may want to keep the store in a place where it won't get re-created each time the parent component re-renders itself.
+
+### Notes
+
+## Styling Issues
+
+### Positioning Mirador
+Currently when Mirador is instantiated its root element is a `<div class="fullscreen">` with a default (static) positioning. Since, however, its child `<main>` uses `position: absolute`, you need to change the `position` setting of the parent to `relative` for the child to occupy the proper space within the parent. You should also make sure the height of all its ancestors are set appropriately to reserve the viewable area. For example, you may have to set `height: 100%` for elements from `<html>` all the way down to the Mirador's root element.
