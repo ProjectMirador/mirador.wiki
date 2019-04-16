@@ -48,4 +48,4 @@ class Mirador extends React.Component {
   }
 }
 ```
-The above snippet just shows that you need to pass a redux store with some initialization to the Mirador `App` container. Depending on your need you may want to keep the store in a place where it won't get re-created each time the parent component re-renders itself.
+The above snippet just shows that you need to pass a redux store with some initialization to the Mirador `App` container. You may want to keep the store in a place where it won't get re-created each time the parent component re-renders itself.
