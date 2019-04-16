@@ -9,6 +9,31 @@
 
 ## In an HTML document with JavaScript
 
+With the UMD version of Mirador, the global name `Mirador` or `window.Mirador` is exposed for you to use -- see `webpack.config.js` and `src/index.js`.
+
+```html
+<!-- Container element of Mirador whose id should be passed to the instantiating call as "id" -->
+<div id="my-mirador"/> 
+
+<script type="text/javascript>
+var mirador = Mirador.viewer({
+  "id": "my-mirador",
+  "manifests": {
+    "https://iiif.lib.harvard.edu/manifests/drs:48309543": {
+      "provider": "Harvard University"
+    }
+  },
+  "windows": [
+    {
+      "loadedManifest": "https://iiif.lib.harvard.edu/manifests/drs:48309543",
+      "canvasIndex": 2,
+      "thumbnailNavigationPosition: 'far-bottom'
+    }
+  ]
+});
+</script>
+```
+
 ## As a child component of a React App
 
 You can import Mirador components directly from the source. For example, install the npm package
