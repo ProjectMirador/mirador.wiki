@@ -51,6 +51,11 @@ class Mirador extends React.Component {
 The above snippet just shows that you need to pass a redux store with some initialization to the Mirador `App` container. You may want to keep the store in a place where it won't get re-created each time the parent component re-renders itself.
 
 ### Notes
+* Using a different version of `react-redux` in the parent application than the one used by Mirador can lead to problems. For example, you could get an error that looks like
+  ```
+  Invariant Violation: Could not find "store" in either the context or props of "Connect(...)". Either wrap 
+  the root component in a <Provider>, or explicitly pass "store" as a prop to "Connect(...)".
+  ```
 
 ## Styling Issues
 
