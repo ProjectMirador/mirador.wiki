@@ -15,6 +15,7 @@
 - [Embedding Mirador in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
 - [Configuration Recipes](https://github.com/ProjectMirador/mirador/wiki/M3-Configuration-Recipes)
 - [Mirador 3 FAQ](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
+- [Performance and Profiling](https://github.com/ProjectMirador/mirador/wiki/M3---Performance-and-Profiling)
 __________________
 # Mirador 2
 
