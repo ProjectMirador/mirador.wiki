@@ -10,8 +10,11 @@ Sample setting bundles for implementers. See options in [config/settings.js](htt
   },
   window: {
     allowClose: false,
+	defaultSideBarPanel: 'attribution',
+	sideBarOpenByDefault: true,
   },
   workspace: {
+	showZoomControls: true,
     type: 'mosaic', // Which workspace type to load by default. Other possible values are "elastic"
   },
   workspaceControlPanel: {
