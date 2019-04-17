@@ -1,6 +1,6 @@
 Sample setting bundles for implementers. See options in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
 
-## Single-item view (Work-in-progress, See: [#2378](https://github.com/ProjectMirador/mirador/issues/2378))
+## Single-item view
 ```javascript
 {
   language: 'en', // Set default language display here
