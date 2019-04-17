@@ -3,7 +3,7 @@ Sample setting bundles for implementers. See options in [config/settings.js](htt
 ## Single-item view
 ```javascript
 {
-  language: 'en', // Set default language display here
+  language: 'en', // Set default language display here. For more info about adding languages to Mirador, see: https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n) 
   availableLanguages: { // All the languages available in the language switcher
     de: 'Deutsch',
     en: 'English',
