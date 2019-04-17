@@ -12,6 +12,8 @@
 With the UMD version of Mirador, the global name `Mirador` or `window.Mirador` is exposed for you to use -- see `webpack.config.js` and `src/index.js`.
 
 ```html
+<!-- By default uses Roboto font. Be sure to load this or change the font -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500">
 <!-- Container element of Mirador whose id should be passed to the instantiating call as "id" -->
 <div id="my-mirador"/> 
 
