@@ -74,15 +74,25 @@ miradorInstance.store.dispatch(action);
 ```
 ## Mirador defaults
 ### Default palette
-Hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
+The most up-to-date hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
 ### Palette to Component Mappings 
-* Application bar: primary - main
-* Workspace surface: surface - dark
-* Window surface: primary - dark
-* Window top bar: primary - light
-* Thumbnail strip surface: primary - dark
-* Selection controls: secondary
-* Buttons: secondary
-* FABs: secondary
-* Chips: secondary
-* Text links: secondary
+#### Primary
+* Workspace application bar
+* Window top bar - currently focused window
+* Thumbnail strip - current canvas
+* Buttons
+* Sidebar icons and active indicator
+* FABs (e.g. Add resource button)
+
+#### Secondary 
+* Selection controls (toggles)
+* Window options icons
+
+#### Shades - Main 
+* Window top bar - background
+
+#### Shades - Light
+* Hover
+
+#### Shades - Dark
+* Active item
