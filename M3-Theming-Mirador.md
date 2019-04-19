@@ -16,16 +16,11 @@ To get started theming Mirador, pass in a theme configuration through the config
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
-  theme: {
-    palette: {
-      type: 'dark'
-    }
-  }
+  selectedTheme: type: 'dark'
 });
 ```
-This will use the MaterialUI "dark" palette.
+This will change Mirador's default theme to the "dark" theme. 
 ![screen shot 2019-02-13 at 4 52 16 pm](https://user-images.githubusercontent.com/1656824/52752383-d3c20180-2faf-11e9-80ca-3111b563bde5.png)
-
 
 The structure of theme is defined by MaterialUI here: https://material-ui.com/customization/default-theme/
 
