@@ -1,75 +1,101 @@
 _Note: This applies to Mirador 3.x_
 
-Mirador uses [MaterialUI](http://material-ui.com) under the hood for most of its UI components. This allows you as an adopter to easily update the theme without having to rebuild the software.
+Mirador uses [MaterialUI](http://material-ui.com) under the hood for most of its UI components. This allows you as an adopter to easily update the theme without having to rebuild the software. The Mirador theme is based on MaterialUI's [default theme](https://material-ui.com/customization/default-theme/) and merges it with any configuration that you give.
 
-The Mirador theme is based on MaterialUI's [default theme](https://material-ui.com/customization/default-theme/) and merges it with any configuration that you give 
+We have provided some simple theming examples below. For more advanced theming, you may need to dig into the Material UI docs. See the resources at the bottom of this wiki page.
 
-While there is a lot of information within the MaterialUI docs, you may not need it all to get started. If you want, you can read more about how MaterialUI does theming here: https://material-ui.com/customization/themes/.
+## Light / Dark theme
+Mirador ships with a light theme and a dark theme which users can change via the UI. 
+![default-light-theme](https://user-images.githubusercontent.com/5402927/56446133-ba8e4780-62b5-11e9-8918-e87f891e462c.png)![default-dark-theme](https://user-images.githubusercontent.com/5402927/56446132-ba8e4780-62b5-11e9-857e-3fae0c514679.png)
 
-### Easy start
-
-Taking the default as a starting point
-![screen shot 2019-02-13 at 4 52 26 pm](https://user-images.githubusercontent.com/1656824/52752382-d3c20180-2faf-11e9-8ecf-7e61ae705cdb.png)
-
-To get started theming Mirador, pass in a theme configuration through the config/settings.
-
+To use the dark theme by default, add the following to your settings:
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
   selectedTheme: type: 'dark'
 });
 ```
-This will change Mirador's default theme to the "dark" theme. 
-![screen shot 2019-02-13 at 4 52 16 pm](https://user-images.githubusercontent.com/1656824/52752383-d3c20180-2faf-11e9-80ca-3111b563bde5.png)
 
-The structure of theme is defined by MaterialUI here: https://material-ui.com/customization/default-theme/
+Try this out in your browser by pasting the following into your console:
+```javascript
+var action = miradorInstance.actions.updateConfig({
+  selectedTheme: 'dark',
+});
+miradorInstance.store.dispatch(action);
+```
 
-You can override any of these keys/values with your own. For example, you can override color which is used on various UI elements (buttons, selection controls, etc.) by defining a new set of `secondary` colors. 
+## Example: Changing primary / secondary colors
 
-Plug your `main` color into [Material Design's color tool](https://material.io/tools/color/) to derive `light` and `dark` colors.
+Primary and secondary colors are used to emphasize various interface elements in Mirador 3. You may want to update primary and/or secondary colors to match your institution's branding. 
 
-![hover-button](https://user-images.githubusercontent.com/5402927/54000257-9f97b780-40fb-11e9-83ad-b82afd45ee1a.gif)
+In this example, the primary color has been changed to a shade of purple. 
+![changed-primary-color](https://user-images.githubusercontent.com/5402927/56446558-240f5580-62b8-11e9-8591-785b37c40766.png)
 
-![screen shot 2019-02-13 at 4 51 57 pm](https://user-images.githubusercontent.com/1656824/52752384-d45a9800-2faf-11e9-99e2-e608db6d747f.png)
-
+Add the following to your settings:
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
   theme: {
     palette: {
-      type: 'dark',
-      secondary: {
-        light: '#c2493c',
-        main: '#8c1515',
-        dark: '#590000',
+      primary: {
+		main: '#ba55d3',
       },
     },
   },
 });
 ```
-
-
-### Configuring dynamically
-
-You can also dynamically configure a Mirador instance. For example, you can paste the following into the browser console and view changes lives.
+OR try it out in your browser by pasting the following into your console:
 
 ```javascript
 var action = miradorInstance.actions.updateConfig({
   theme: {
     palette: {
-      secondary: {
-        light: '#c2493c',
-        main: '#8c1515',
-        dark: '#590000',
+      primary: {
+        main: '#ba55d3',
       },
     },
   },
 });
 miradorInstance.store.dispatch(action);
 ```
+In the example below, both the primary and secondary colors have been changed
+![changed-secondary-color](https://user-images.githubusercontent.com/5402927/56446673-d8a97700-62b8-11e9-966a-e5832854e1e9.png)
+
+Add the following to your settings:
+```javascript
+var miradorInstance = Mirador.viewer({
+  id: 'mirador',
+  theme: {
+    palette: {
+      primary: {
+        main: '#ba55d3',
+      },
+      secondary: {
+        main: '#00ff7f',
+      },
+    },
+  },
+});
+```
+OR try it out in your browser by pasting the following into your console:
+
+```javascript
+var action = miradorInstance.actions.updateConfig({
+  theme: {
+    palette: {
+      primary: {
+        main: '#ba55d3',
+      },
+    },
+  },
+});
+miradorInstance.store.dispatch(action);
+```
+
 ## Mirador defaults
 ### Default palette
 The most up-to-date hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
+
 ### Palette to Component Mappings 
 #### Primary
 * Workspace application bar
@@ -91,3 +117,8 @@ The most up-to-date hex values for the default Mirador palette can be found unde
 
 #### Shades - Dark
 * Active item
+
+## Advanced Theming Resources
+- [Material UI: Themes ](https://material-ui.com/customization/themes/)
+- [Material UI: Interactive default theme](https://material-ui.com/customization/default-theme/)
+- [Material Design's color tool](https://material.io/tools/color/) 
