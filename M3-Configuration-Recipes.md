@@ -1,6 +1,7 @@
 Sample setting bundles for implementers. See options in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
 
 ## Single-item view
+View a single item and restrict user's ability to tinker with Workspace settings.
 ```javascript
 {
   // For more info about adding and configuring languages in Mirador, see: 
