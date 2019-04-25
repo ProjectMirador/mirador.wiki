@@ -26,4 +26,6 @@ Sample setting bundles for implementers. See options in [config/settings.js](htt
 ```
 ## Gallery viewer
 
+## Museum mode
+
 ## Researcher Workspace
