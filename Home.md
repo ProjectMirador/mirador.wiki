@@ -1,21 +1,26 @@
-# Mirador 3 - resources
- - [Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/M3-Developer-Tooling-and-Workflow)
- - [Hints for unist testing react components in Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Hints-for-unit-testing-react-components-in-Mirador-3)
-- [Code conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
-- [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
-- [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
-- [Fixtures and sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
-- [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
-- [UI Map](https://github.com/ProjectMirador/mirador/wiki/M3---UI-map) 
-- [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
-- [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
-- [How to release a version of Mirador](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
-- [Developer Gotchas](https://github.com/ProjectMirador/mirador/wiki/M3---Developer-Gotchas)
-- [Mirador 3 Plugins](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins)
-- [Embedding Mirador in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
-- [Configuration Recipes](https://github.com/ProjectMirador/mirador/wiki/M3-Configuration-Recipes)
-- [Mirador 3 FAQ](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
-- [Performance and Profiling](https://github.com/ProjectMirador/mirador/wiki/M3---Performance-and-Profiling)
+# Mirador 3 (alpha)
+
+[Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
+[Latest alpha package](https://www.npmjs.com/package/mirador/v/3.0.0-alpha.6)
+
+[Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
+[Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
+[Code Conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
+[Configuration Recipes](https://github.com/ProjectMirador/mirador/wiki/M3-Configuration-Recipes)
+[Developer Gotchas](https://github.com/ProjectMirador/mirador/wiki/M3---Developer-Gotchas)
+[Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/M3-Developer-Tooling-and-Workflow)
+[Embedding in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
+[Fixtures & sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
+[Frequently Asked Questions](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
+[Hints for unit testing react components in Mirador 3](https://github.com/ProjectMirador/mirador/wiki/M3-Hints-for-unit-testing-react-components-in-Mirador-3
+[Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
+[Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
+[Performance and Profiling](https://github.com/ProjectMirador/mirador/wiki/M3---Performance-and-Profiling)
+[Plugins](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins)
+[State Management: Reducers, Actions, Events](https://github.com/ProjectMirador/mirador/wiki/M3-State-Management:-Reducers,-Actions,-Events)
+[Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
+[UI map](https://github.com/ProjectMirador/mirador/wiki/M3---UI-map)
+
 __________________
 # Mirador 2
 
