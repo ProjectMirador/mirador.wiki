@@ -1,7 +1,7 @@
 # Mirador 3 (alpha)
 
-[Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
-[Latest alpha package](https://www.npmjs.com/package/mirador/v/3.0.0-alpha.6)
+- [Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
+- [Latest alpha package](https://www.npmjs.com/package/mirador/v/3.0.0-alpha.6)
 
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
 - [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
