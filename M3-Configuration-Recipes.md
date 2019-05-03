@@ -26,6 +26,27 @@ View a single item and restrict user's ability to tinker with Workspace settings
 }
 ```
 ## Gallery viewer
+Instantiate with a single manifest that has multiple canvases.
+```javascript
+{
+  window: {
+    allowClose: false,
+    allowMaximize: false,
+    defaultSideBarPanel: 'info',
+    defaultView: 'gallery',
+    sideBarOpenByDefault: true,
+  },
+  thumbnailNavigation: {
+    defaultPosition: 'off',
+  },
+  workspace: {
+    type: 'mosaic', // Which workspace type to load by default. Other possible values are "elastic"
+  },
+  workspaceControlPanel: {
+    enabled: false,
+  },
+}
+```
 
 ## Museum mode
 
