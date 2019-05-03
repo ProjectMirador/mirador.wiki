@@ -27,6 +27,7 @@ View a single item and restrict user's ability to tinker with Workspace settings
 ```
 ## Gallery viewer
 Instantiate with a single manifest that has multiple canvases.
+[Demo: Codepen](https://codepen.io/cazilla11/pen/jRgxqe)
 ```javascript
 {
   window: {
