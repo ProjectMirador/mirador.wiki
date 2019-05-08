@@ -133,10 +133,11 @@ An example might be the Life of Buddha, where annotations drive the navigation w
 - _Holbein's Ambassadors_ (_Storiiies_ by Cogapp, [demo](http://storiiies.cogapp.com/viewer?manifest=http://storiiies.cogapp.com/holbein/manifest.json)): http://storiiies.cogapp.com/holbein/manifest.json (Presentation 2)
 - _Medieval Arab Horsemanship_ (_Storiiies_ by Cogapp, [demo](http://storiiies.cogapp.com/viewer?manifest=http://storiiies.cogapp.com/qdl/manifest.json)): http://storiiies.cogapp.com/qdl/manifest.json (Presentation 2, multi-canvas)
 
-## v3
-Embedded annotation content: https://iiif.vam.ac.uk/collections/O1023003/manifest.json
+### Embedded annotation content
+- https://iiif.vam.ac.uk/collections/O1023003/manifest.json (Presentation 3)
 
-V3 lists: https://d.lib.ncsu.edu/collections/catalog/nubian-message-2003-04-01/manifest?v3=true
+### Multiple annotation lists per canvas 
+- https://d.lib.ncsu.edu/collections/catalog/nubian-message-2003-04-01/manifest?v3=true (Presentation 3)
 
 ## Right-to-left
 Examples of manifests for objects that should be read right-to-left (e.g., Japanese, Arabic, Hebrew). 
