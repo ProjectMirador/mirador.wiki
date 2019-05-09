@@ -14,6 +14,7 @@
 - [Embedding in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
 - [Fixtures & sample IIIF data](https://github.com/ProjectMirador/mirador/wiki/M3-Fixtures-&-sample-IIIF-data)
 - [Hints for unit testing react components in Mirador 3](https://github.com/ProjectMirador/mirador/wiki/M3-Hints-for-unit-testing-react-components-in-Mirador-3)
+- [How to release a version](https://github.com/ProjectMirador/mirador/wiki/How-to-release-a-version-of-Mirador)
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
 - [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 - [Performance and Profiling](https://github.com/ProjectMirador/mirador/wiki/M3---Performance-and-Profiling)
