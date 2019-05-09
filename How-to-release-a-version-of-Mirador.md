@@ -33,6 +33,13 @@ $ npm run test
       ![screen shot 2019-03-06 at 7 16 53 am](https://user-images.githubusercontent.com/1656824/53887610-e1334000-3fdf-11e9-943c-b9f1fc2ea2f5.png)
 
 1. Release the npm package 
+
+    **Note:** if you are shipping an alpha or beta version, add the appropriate argument
+     ```bash
+     npm publish --tag alpha
+     ```
+
+    If you are shipping a regular version of Mirador, use the following:
       ```bash
       $ npm publish
       ```
