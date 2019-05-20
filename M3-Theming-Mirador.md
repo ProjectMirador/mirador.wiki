@@ -12,10 +12,10 @@ To use the dark theme by default, add the following to your settings:
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
-  selectedTheme: type: 'dark'
+  selectedTheme: 'dark'
 });
 ```
-
+OR:
 Try this out in your browser by pasting the following into your console:
 ```javascript
 var action = miradorInstance.actions.updateConfig({
