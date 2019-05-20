@@ -28,17 +28,21 @@ miradorInstance.store.dispatch(action);
 
 Primary and secondary colors are used to emphasize various interface elements in Mirador 3. You may want to update primary and/or secondary colors to match your institution's branding. 
 
-In this example, the primary color has been changed to a shade of purple. 
+### Set primary color in light theme
+In this example, the primary color in the light theme has been changed to a shade of purple. 
 ![changed-primary-color](https://user-images.githubusercontent.com/5402927/56446558-240f5580-62b8-11e9-8591-785b37c40766.png)
 
 Add the following to your settings:
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
-  theme: {
-    palette: {
-      primary: {
-		main: '#ba55d3',
+  themes: {
+    light: {
+      palette: {
+        type: 'light',
+        primary: {
+          main: '#ba55d3',
+        },
       },
     },
   },
@@ -48,30 +52,91 @@ OR try it out in your browser by pasting the following into your console:
 
 ```javascript
 var action = miradorInstance.actions.updateConfig({
-  theme: {
-    palette: {
-      primary: {
-        main: '#ba55d3',
+  themes: {
+    light: {
+      palette: {
+        type: 'light',
+        primary: {
+          main: '#ba55d3',
+        },
       },
     },
   },
 });
 miradorInstance.store.dispatch(action);
 ```
-In the example below, both the primary and secondary colors have been changed
+
+### Set primary color in light theme AND dark theme
+To use the same primary color in dark mode, you will need to override the primary color like so:
+![dark-theme-with-primary-color-override](https://user-images.githubusercontent.com/5402927/58046090-323fd400-7af9-11e9-9ba8-c99b0b530368.png)
+
+Add the following to your settings:
+```javascript
+var miradorInstance = Mirador.viewer({
+  id: 'mirador',
+  themes: {
+    dark: {
+      palette: {
+        type: 'dark',
+        primary: {
+          main: '#ba55d3',
+        },
+      },
+    },
+    light: {
+      palette: {
+        type: 'light',
+        primary: {
+          main: '#ba55d3',
+        },
+      },
+    },
+  },
+});
+```
+OR try it out in your browser by pasting the following into your console:
+
+```javascript
+var action = miradorInstance.actions.updateConfig({
+  themes: {
+    dark: {
+      palette: {
+        type: 'dark',
+        primary: {
+          main: '#ba55d3',
+        },
+      },
+    },
+    light: {
+      palette: {
+        type: 'light',
+        primary: {
+          main: '#ba55d3',
+        },
+      },
+    },
+  },
+});
+miradorInstance.store.dispatch(action);
+```
+
+### Override primary color and secondary color
+In the example below, both the primary and secondary colors have been changed.
 ![changed-secondary-color](https://user-images.githubusercontent.com/5402927/56446673-d8a97700-62b8-11e9-966a-e5832854e1e9.png)
 
 Add the following to your settings:
 ```javascript
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
-  theme: {
-    palette: {
-      primary: {
-        main: '#ba55d3',
-      },
-      secondary: {
-        main: '#00ff7f',
+  themes: {
+    light: {
+      palette: {
+        primary: {
+          main: '#ba55d3',
+        },
+        secondary: {
+          main: '#00ff7f',
+        },
       },
     },
   },
@@ -81,17 +146,21 @@ OR try it out in your browser by pasting the following into your console:
 
 ```javascript
 var action = miradorInstance.actions.updateConfig({
-  theme: {
-    palette: {
-      primary: {
-        main: '#ba55d3',
+  themes: {
+    light: {
+      palette: {
+        primary: {
+          main: '#ba55d3',
+        },
+        secondary: {
+          main: '#00ff7f',
+        },
       },
     },
   },
 });
 miradorInstance.store.dispatch(action);
 ```
-
 ## Mirador defaults
 ### Default palette
 The most up-to-date hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
