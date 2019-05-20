@@ -161,6 +161,22 @@ var action = miradorInstance.actions.updateConfig({
 });
 miradorInstance.store.dispatch(action);
 ```
+## Creating a theme
+In addition to the default `light` and `dark` themes, Mirador allows you to define more themes via your settings. 
+1. Under `themes`, add a key that you would like to use as your theme name. 
+1. Choose whether the theme will use light or dark defaults.
+1. Add palette and other theme adjustments similar to the example above.
+1. In the application bar, open the workspace settings. Under `Change theme` you should see your new theme registered in the menu.
+
+Play with the theming example below:
+
+https://codepen.io/cazilla11/pen/mYBqxB
+
+![theme selection UI with new theme added](https://user-images.githubusercontent.com/5402927/58052051-a7ff6c00-7b08-11e9-8d6a-e73aba6a19d1.png)
+
+![atrocious-theme](https://user-images.githubusercontent.com/5402927/58051717-cd3faa80-7b07-11e9-8ba6-909b33e9c18e.png)
+
+
 ## Mirador defaults
 ### Default palette
 The most up-to-date hex values for the default Mirador palette can be found under `theme` in [config/settings.js](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
