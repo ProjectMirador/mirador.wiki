@@ -38,18 +38,49 @@ var mirador = Mirador.viewer({
 
 ## As a child component of a React App
 
-You can import Mirador components directly from the source. For example, install the npm package
+Install Mirador from NPM:
+
 ```
-npm install mirador@3.0.0-alpha.2
+npm install mirador@3.0.0-alpha.7
 ```
-and access the code under `node_modules/mirador/dist/es`:
+
+Then you have two options to embed Mirador in a React app.
+
+### Approach 1: Build a wrapper around the init function of Mirador
+
+Codesandbox: https://codesandbox.io/s/react-example-0uwig
+
 ```javascript
-import React from 'react'
+import React, { Component } from "react";
+import mirador from "mirador";
+
+class Mirador extends Component {
+  componentDidMount() {
+    const { config, plugins } = this.props;
+    mirador.viewer(config, plugins);
+  }
+
+  render() {
+    const { config } = this.props;
+    return <div id={config.id} />;
+  }
+}
+```
+
+### Approach 2: Import and assemble Mirador components directly
+
+Codesandox: https://codesandbox.io/s/react-example-jmkpc
+
+```javascript
+import React from 'react';
 import { Provider } from 'react-redux'
+import PluginProvider from 'mirador/dist/es/src/extend/PluginProvider';
 import MiradorApp from 'mirador/dist/es/src/containers/App'
 import createStore from 'mirador/dist/es/src/state/createStore'
+import createRootReducer from 'mirador/dist/es/src/state/reducers/rootReducer';
 import settings from 'mirador/dist/es/src/config/settings'
 import * as actions from 'mirador/dist/es/src/state/actions'
+
 
 class Mirador extends React.Component {
   constructor(props) {
@@ -59,7 +90,6 @@ class Mirador extends React.Component {
 
   componentWillMount() {
     const store = createStore()
-    settings.id = 'my-mirador'
     settings.theme.palette.type = 'dark'
     store.dispatch(actions.setConfig(settings))
     store.dispatch(actions.setWorkspaceAddVisibility(true))
@@ -69,12 +99,15 @@ class Mirador extends React.Component {
   render() {
     return (
       <Provider store={this.state.store}>
-        <MiradorApp/>
+        <PluginProvider plugins={[]} createRootReducer={createRootReducer}>
+          <MiradorApp/>
+        </PluginProvider>
       </Provider>
     )
   }
 }
 ```
+
 The above snippet just shows that you need to pass a redux store with some initialization to the Mirador `App` container. You may want to keep the store in a place where it won't get re-created each time the parent component re-renders itself.
 
 ### Notes
