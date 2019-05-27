@@ -10,7 +10,7 @@ You can use any annotation database to store/retrieve annotations for Mirador.  
 * Triannon
 
 ## Enabling Mirador to Communicate With a Backend  
-If you are using an annotation database that does not already have an available adaptor module, you will need to write an adaptor by extending [endpoint.js](https://github.com/IIIF/mirador/blob/master/js/src/annotations/endpoint.js).  Mirador requires all annotations to use the [Open Annotation Data Model](http://www.openannotation.org/spec/core/).  If your database does not use this model, your adaptor will need to handle converting between OA and the database format.
+If you are using an annotation database that does not already have an available adaptor module, you will need to write an adaptor by extending [endpoint.js](https://github.com/ProjectMirador/mirador/blob/release-2.x/js/src/annotations/endpoint.js).  Mirador requires all annotations to use the [Open Annotation Data Model](http://www.openannotation.org/spec/core/).  If your database does not use this model, your adaptor will need to handle converting between OA and the database format.
 ### Required Adaptor Properties
 * `annotationsList` - a current list of open annotations
 * `dfd` - a Deferred object that is resolved when searches are complete
