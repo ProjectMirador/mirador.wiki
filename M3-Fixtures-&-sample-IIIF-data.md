@@ -105,6 +105,8 @@ Based on user feedback/requirements, we're adding quite a bit of annotation func
 
 ### Basic annotations
 - _Cambridge, Corpus Christi College, MS 002I: The Bury Bible:_ https://dms-data.stanford.edu/data/manifests/Parker/nm203xw8381/manifest.json
+- _Bodleian Libraries, What's the Score collection_: https://iiif.bodleian.ox.ac.uk/iiif/manifest/79a953b7-40db-4ca0-a781-0f1f5df1b2a6.json
+-- Annotations available as IIIF Prezi v2 and v3: https://iiif.bodleian.ox.ac.uk/iiif/annotation/27788670-13a5-426b-a1ad-f21d8f2a5e40.json (Pass `Accept: application/ld+json;profile=http://iiif.io/api/presentation/3/context.json` to retrieve manifests and annotation in IIIF v3.0)
 
 ### Full-text annotations
 - > Need example of page-level full-text transcription
