@@ -23,3 +23,30 @@ Creating a react-component project...
 ✔ Installing react and react-dom
 ✔ Initing Git repo
 ```
+
+Add mirador as a dev dependency
+
+```sh
+$ npm i --save-dev mirador@alpha
+```
+
+Make sure that `mirador`, `react` and `react-dom` are peer dependencies.
+
+```diff
+  "peerDependencies": {
++    "mirador": "^3.0.0-alpha.7",
+-    "react": "16.x"
++    "react": "16.x",
++    "react-dom": "16.x"
+  },
+  "devDependencies": {
++    "mirador": "^3.0.0-alpha.7",
+    "nwb": "0.23.x",
+
+```
+
+Install dependencies
+
+```sh
+$ npm install
+```
