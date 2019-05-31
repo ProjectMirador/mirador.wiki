@@ -9,6 +9,7 @@
 - [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
 - [Code Conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
 - [Configuration Recipes](https://github.com/ProjectMirador/mirador/wiki/M3-Configuration-Recipes)
+- [Creating a Mirador 3 Plugin](https://github.com/ProjectMirador/mirador/wiki/M3---Creating-a-Mirador-plugin)
 - [Developer Gotchas](https://github.com/ProjectMirador/mirador/wiki/M3---Developer-Gotchas)
 - [Developer Tooling and Workflow](https://github.com/ProjectMirador/mirador/wiki/M3-Developer-Tooling-and-Workflow)
 - [Embedding in Another Environment](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment)
