@@ -5,11 +5,11 @@ $ npm i -g nwb
 ```
 
 ```bash
-$ nwb new react-component mirador-share-plugin
+$ nwb new react-component mirador-demo-plugin
 Creating a react-component project...
 ? Do you want to create an ES modules build for use by compatible bundlers? Yes
 ? Do you want to create a UMD build for global usage via <script> tag? Yes
-? Which global variable should the UMD build set? MiradorShare
+? Which global variable should the UMD build set? MiradorDemo
   create .gitignore
   create .travis.yml
   create CONTRIBUTING.md
@@ -50,3 +50,18 @@ Install dependencies
 ```sh
 $ npm install
 ```
+
+## Plugin Conventions
+Mirador plugins have a convention ... add more text here.
+
+Three properties are required: `name`, `target`, and `mode`.
+
+```javascript
+{
+  name: 'Demo',
+  target: 'WindowTopMenu',
+  mode: 'add',
+}
+```
+
+You can also pass additional properties `mapStateToProps` and `mapDispatchToProps` which take a function as a value and work similarly to their counterparts in redux and Mirador.
