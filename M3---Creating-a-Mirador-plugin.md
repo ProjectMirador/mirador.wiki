@@ -65,3 +65,12 @@ Three properties are required: `name`, `target`, and `mode`.
 ```
 
 You can also pass additional properties `mapStateToProps` and `mapDispatchToProps` which take a function as a value and work similarly to their counterparts in redux and Mirador.
+
+### Add plugins
+Add plugins are only supported for a predefined set of components.
+ - `Window`
+ - `BackgroundPluginArea`
+ - `WindowTopMenu`
+ - `WorkspaceControlPanelButtons`
+ - `WorkspaceMenu`
+ - `WorkspaceOptionsMenu`
