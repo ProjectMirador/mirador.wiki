@@ -1,7 +1,6 @@
 # Mirador 3 (alpha)
 ## Resources
 - [Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
-- [Latest alpha package](https://www.npmjs.com/package/mirador/v/3.0.0-alpha.6)
 - [Frequently Asked Questions](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
 
 ## Documentation
