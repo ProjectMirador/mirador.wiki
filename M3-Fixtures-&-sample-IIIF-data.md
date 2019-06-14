@@ -10,6 +10,7 @@ The list below is intended to be quick reference to different types of IIIF mani
 - [Right-to-left](#right-to-left)
 - [Multilingual](#multilingual)
 - [Auth](#auth)
+- [Search](#search)
 
 ## Simple cases
 Examples that enable testing simple cases of M3 display and navigation.
@@ -163,3 +164,10 @@ Manifests that contain multilingual metadata and labels.
 ## Auth 
 - https://github.com/UniversalViewer/examples/blob/8a867926165f3983e9f3af5380df751745296d41/manifests.json#L826-L861
 - https://purl.stanford.edu/ds199xg9454/iiif/manifest	
+
+## Search
+### v0
+ - https://data.ucd.ie/api/img/manifests/ucdlib:48155
+ - https://purl.stanford.edu/fg165hz3589/iiif/manifest
+ - http://wellcomelibrary.org/iiif/b18035723/manifest
+### v1
