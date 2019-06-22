@@ -59,7 +59,7 @@ Three properties are required: `name`, `target`, and `mode`.
 ```javascript
 {
   name: 'Demo',
-  target: 'WindowTopMenu',
+  target: 'WindowTopBarPluginMenu',
   mode: 'add',
 }
 ```
@@ -70,7 +70,7 @@ You can also pass additional properties `mapStateToProps` and `mapDispatchToProp
 Add plugins are only supported for a predefined set of components.
  - `Window`
  - `BackgroundPluginArea`
- - `WindowTopMenu`
+ - `WindowTopBarPluginMenu `
  - `WorkspaceControlPanelButtons`
  - `WorkspaceMenu`
  - `WorkspaceOptionsMenu`
