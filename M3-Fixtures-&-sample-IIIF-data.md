@@ -110,12 +110,13 @@ Based on user feedback/requirements, we're adding quite a bit of annotation func
 -- Annotations available as IIIF Prezi v2 and v3: https://iiif.bodleian.ox.ac.uk/iiif/annotation/27788670-13a5-426b-a1ad-f21d8f2a5e40.json (Pass `Accept: application/ld+json;profile=http://iiif.io/api/presentation/3/context.json` to retrieve manifests and annotation in IIIF v3.0)
 
 ### Full-text annotations
-- > Need example of page-level full-text transcription
 - SCTA, Gracilis, Commentary on the Sentences for Bristish Royal 10 I A
 https://scta.info/iiif/graciliscommentary/lon/manifest
 - SCTA, Plaoul Commentary, Reims ms. 506 https://scta.info/iiif/plaoulcommentary/reims/manifest
 - SCTA, Plaoul Commentary, Paris, Bibliothèque Nationale de France, ms. lat. 14534 https://scta.info/iiif/plaoulcommentary/svict/manifest
 - SCTA, Thomas Sutton Commentary, E-codices, Bodmer 80,  https://scta.info/iiif/nhyjhg/cod-yu78uh/manifest
+- example of page-level full-text transcription: Europeana Newspapers, National Library of Finland, Uusi Aura, nr: 274A - 1909-11-26  https://iiif.europeana.eu/presentation/9200301/BibliographicResource_3000126341277/manifest . View in Leaflet here: https://www.europeana.eu/portal/en/record/9200301/BibliographicResource_3000126341277.html 
+- more examples of full-text transcriptions: https://www.europeana.eu/portal/en/collections/newspapers?q=
 - (Search should work in the above in the above mss, though the "paging feature" in M2 is working quite right)
 
 - > Need example of page-level full-text translation
