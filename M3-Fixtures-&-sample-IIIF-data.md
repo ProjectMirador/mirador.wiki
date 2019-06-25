@@ -121,6 +121,9 @@ https://scta.info/iiif/graciliscommentary/lon/manifest
 
 - > Need example of page-level full-text translation
 
+### Annotation selectors
+- SVG: Bodleian Library MS. Arab c. 90, https://iiif.bodleian.ox.ac.uk/iiif/manifest/748a9d50-5a3a-440e-ab9d-567dd68b6abb.json (also available in v3; see note on Whats The Score above)
+
 ### Annotation attributes
 We're adding more options for the user to filter and selectively display annotations. Many of these options are based on annotation attributes, such as motivation, tags, author, etc. 
 - > Need example of annotations with attributes at the canvas level
