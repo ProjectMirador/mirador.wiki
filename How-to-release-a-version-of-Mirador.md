@@ -4,7 +4,7 @@ Before releasing, ensure that you're on the `master` branch. Run all tests and e
 $ npm run test
 ```
 
-1. Update the version number in `./package.json`. Note: Mirador uses [Semantic Versioning](https://semver.org/) to determine version numbers. This should be done as a pull request to allow for community review of the proposed next version number.
+1. Update the version number in `./package.json`. Note: Mirador uses [Semantic Versioning](https://semver.org/) to determine version numbers, commit the change, and push it up as a branch. Then, make a pull request for the change to allow for community review of the proposed next version number.
    ```json
    {
      "name": "mirador",
