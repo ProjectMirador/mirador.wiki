@@ -29,7 +29,7 @@ var mirador = Mirador.viewer({
     {
       "loadedManifest": "https://iiif.lib.harvard.edu/manifests/drs:48309543",
       "canvasIndex": 2,
-      "thumbnailNavigationPosition: 'far-bottom'
+      "thumbnailNavigationPosition": 'far-bottom'
     }
   ]
 });
