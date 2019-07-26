@@ -154,6 +154,7 @@ Examples of manifests for objects that should be read right-to-left (e.g., Japan
 - Arabic (QDL): _Kitāb al-bayṭarah كتاب البيطرة Azdī, Aḥmad ibn ʿAtīq أزدي، أحمد بن عتيق_ https://www.qdl.qa/en/iiif/81055/vdc_100022599336.0x000001/manifest (Presentation 2)
 - Hebrew (Vatican Library):  Vat.ebr.545 https://digi.vatlib.it/iiif/MSS_Vat.ebr.545/manifest.json
 - Hebrew (Vatican Library): Vat.ebr.327 https://digi.vatlib.it/iiif/MSS_Vat.ebr.327/manifest.json
+- Japanese: Manga example: https://candra.dhii.jp/iiif/blackjacky/b001/manifest.json
 
 ## Multilingual
 Manifests that contain multilingual metadata and labels.
