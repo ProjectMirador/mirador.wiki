@@ -91,6 +91,7 @@ Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would
 - _Bodleian Library, MS. Elliott 239_ (Persian, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/e800b13a-6699-49ae-9bc2-c9b8c35b7a25.json (Presentation 2 or 3)
 - _Bodleian Library, MS Bodley Or. 18_ (Hebrew, right-to-left): https://iiif.bodleian.ox.ac.uk/iiif/manifest/d7d50986-27dc-4d95-9515-90c7438d8327.json (Presentation 2 or 3)
 - _Vatican Library, Vat.sir.19,  Christian Palestinian Aramaic: https://digi.vatlib.it/iiif/MSS_Vat.sir.19/manifest.json
+- https://candra.dhii.jp/iiif/blackjacky/b001/manifest.json
 
 ## Layers
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
