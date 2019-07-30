@@ -94,7 +94,8 @@ In order to initialize Mirador, it needs to be attached to an existing HTML div 
 </body>
 </html>
 ```
-Changing the height and width of Mirador's root element allows you place it in an HTML page with other content.
+Changing the height and width of Mirador's root element allows you to place it in an HTML page with other content.
+In this case you should also set the root element's `position: relative`, or it may appear that Mirador ignores its bounds.
 ##### Manifests
 
 There are a couple of different ways you can add manifests to your Mirador instance. 
