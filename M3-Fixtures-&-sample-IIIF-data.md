@@ -178,4 +178,5 @@ Manifests that contain multilingual metadata and labels.
  - https://data.ucd.ie/api/img/manifests/ucdlib:48155
  - https://purl.stanford.edu/fg165hz3589/iiif/manifest
  - http://wellcomelibrary.org/iiif/b18035723/manifest
+ - https://api.bl.uk/metadata/iiif/ark:/81055/vdc_00000004216E/manifest.json
 ### v1
