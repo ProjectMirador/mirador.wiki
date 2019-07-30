@@ -104,6 +104,9 @@ Based on user feedback/requirements, we're adding quite a bit of layer functiona
 ### Different parts of the canvas with different images (e.g. image reconstruction)
 - _Grandes Chroniques de France - Châteauroux BM ms. 5_ (Biblissima reconstructed manifest with cuttings): https://iiif.biblissima.fr/chateauroux/B360446201_MS0005/manifest.json (Presentation 2, using two image annotations on the same Canvas)
 
+### Different images stitched into a single large canvas (with two image options per section)
+- _Diego Rivera Mural_: https://dms-data.stanford.edu/data/manifests/test/rivera/manifest2.json (Presentation 2, using ten image annotations on the same Canvas)
+
 ## Annotations
 Based on user feedback/requirements, we're adding quite a bit of annotation functionality to Mirador 3. To design, develop, and test this functionality we need realistic examples of manifests that contain/reference rich annotation data.
 
