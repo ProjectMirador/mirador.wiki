@@ -41,11 +41,11 @@ Defaults are in _italics_.
 * **fullScreen**: [_true_, false] whether or not to make the full screen button visible to user
 * **displayLayout**: [_true_, false], whether or not to display all slot layout options, removing individual menu options is separate (see **layoutOptions**)
 * **layoutOptions**: control individual menu items in layout menu. if **displayLayout** is false, these options won't be applied
-       * **layoutOptions.newObject**: [_true_, false]
-       * **layoutOptions.close**: [_true_, false]
-       * **layoutOptions.slotRight**: [_true_, false]
-       * **layoutOptions.slotLeft**: [_true_, false]
-       * **layoutOptions.slotAbove**: [_true_, false]
-       * **layoutOptions.slotBelow**: [_true_, false]
+  * **layoutOptions.newObject**: [_true_, false]
+  * **layoutOptions.close**: [_true_, false]
+  * **layoutOptions.slotRight**: [_true_, false]
+  * **layoutOptions.slotLeft**: [_true_, false]
+  * **layoutOptions.slotAbove**: [_true_, false]
+  * **layoutOptions.slotBelow**: [_true_, false]
 * **windowOptions**: [data specific to the view type, such as OSD bounds and zoom level - automatically gets set and saved by SaveController]
 * **id**: [unique window ID - set by application and automatically gets set and saved by SaveController]
