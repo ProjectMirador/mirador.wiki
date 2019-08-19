@@ -1,5 +1,8 @@
 # Mirador 3 Frequently Asked Questions
 
+### Q: When will a beta version of Mirador 3 be released? 
+There is no currently scheduled release date. You can track current progress towards a beta release in the [3.0 milestone](https://github.com/ProjectMirador/mirador/milestone/31). 
+
 ### Q: How do I install Mirador?
 You can install Mirador a few different ways.
 
