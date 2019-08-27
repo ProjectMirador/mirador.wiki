@@ -7,7 +7,12 @@ The Mirador 3 plugin system is in active development. We invite the community to
 
 See the [mirador-plugin-demos](https://github.com/ProjectMirador/mirador-plugin-demos) repo for implementation examples. 
 
+## Integration
+Here is an example of integrating Mirador plugins into an existing site: https://github.com/sul-dlss/sul-embed/blob/master/app/assets/javascripts/modules/m3_viewer.js#L97-L103
+
 ## In Progress 
+ - [mirador-dl-plugin](https://github.com/ProjectMirador/mirador-dl-plugin) - Mirador download plugin [Demo](https://mirador-download-plugin.netlify.com/)
+ - [mirador-share-plugin](https://github.com/ProjectMirador/mirador-share-plugin) - Mirador share plugin [Demo](https://mirador-share-plugin.netlify.com/)
  - [mirador-image-tools](https://github.com/ProjectMirador/mirador-image-tools) - Mirador image tools [Demo](https://mirador-image-tools.netlify.com/)
  - [mirador-plugin-demos](https://github.com/ProjectMirador/mirador-plugin-demos) - Demos and proof of concept work on Mirador 3 plugins
  - [catchpy-mirador-plugin](https://github.com/HarvardX/catchpy-mirador-plugin) - Mirador 3 plugin that hooks up an external annotation source (HarvardX Captchy system)
