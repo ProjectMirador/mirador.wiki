@@ -72,11 +72,16 @@ There are some tricky design challenges to enable the user to navigate between c
 - > Need example of a manifest that represents a collection of collections
 -- Cardiganshire Great War Tribunal (Appeals) Records, an archive with collections of collections: https://damsssl.llgc.org.uk/iiif/archive/3975658/fonds.json
 - _The biological basis of medicine_ (Wellcome Library, multi-volumes work represented as a Collection with a “multi-part” viewing hint): https://wellcomelibrary.org/iiif/collection/b18031511 (Presentation 2)
+- _Historical sketches of the paper currency of the American colonies_ (Princeton University Library, multi-volume): https://figgy.princeton.edu/concern/scanned_resources/4802a8cb-70a0-4021-81e4-1d6a10b83249/manifest (Presentation 2)
 - > Need example of a collection with a “together” behavior (Presentation 3)
 - 2 level Newspaper collection, note navDate in issues. http://dams.llgc.org.uk/iiif/newspapers/3100020.json
 
 ### startCanvas / start
 - British Library, Three Years in Cachar. With a short account of the Manipur massacre, a manifest that doesn't start on the first canvas: https://api.bl.uk/metadata/iiif/ark:/81055/vdc_000000035B1A/manifest.json
+
+### viewingDirection right-to-left
+- Princeton University Library, Huang hua ji. Large multi-part work that contains 12 volumes: 
+https://figgy.princeton.edu/concern/scanned_resources/bcadc248-b182-499b-8337-0c9d56657598/manifest (Presentation 2)
 
 ## Workspace and window issues
 Examples that enable us to test less common workspace and window layout and display issues.
