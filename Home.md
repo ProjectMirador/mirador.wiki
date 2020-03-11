@@ -6,6 +6,7 @@
 ## Documentation
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
 - [Adding Custom Icons](https://github.com/ProjectMirador/mirador/wiki/M3-Adding-Custom-Icons)
+- [Annotation Compatibility Support](https://github.com/ProjectMirador/mirador/wiki/Annotation-compatibility-support)
 - [Code Conventions](https://github.com/ProjectMirador/mirador/wiki/M3-Code-Conventions)
 - [Configuration Recipes](https://github.com/ProjectMirador/mirador/wiki/M3-Configuration-Recipes)
 - [Creating a Mirador 3 Plugin](https://github.com/ProjectMirador/mirador/wiki/M3---Creating-a-Mirador-plugin)
