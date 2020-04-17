@@ -35,6 +35,10 @@ To make sure we do the right thing for a manifest where this occurs.
 - _Florus dispersus_ (reconstructed manuscript, with lacunae): https://demos.biblissima.fr/iiif/metadata/florus-dispersus/manifest.json
 - _Ashmolean Arthur Evans Architectural Plans_ (no image): https://iiif.bodleian.ox.ac.uk/iiif/manifest/5a5de09d-ffc3-4d98-87ef-2618bc5dc05a.json (Presentation 2 or 3)
 
+### Level 0
+ - V3 level 0 https://preview.iiif.io/cookbook/master/recipe/0001-mvm-image/manifest.json
+ - V2 level 0 https://iiif.io/api/presentation/2.1/example/fixtures/1/manifest.json
+
 ## Metadata
 Examples with realistic metadata (e.g., long titles and/or descriptions, multiple metadata fields) to test the layout and interaction of the window metadata side panel.
 
