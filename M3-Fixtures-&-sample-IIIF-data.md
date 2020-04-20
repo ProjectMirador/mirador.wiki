@@ -178,7 +178,7 @@ Manifests that contain multilingual metadata and labels.
 (all eastasia books of BSB: https://ostasien.digitale-sammlungen.de/?locale=en) (Presentation 2)
 - English and Hebrew (Vatican Library) Vat.gr.441: https://digi.vatlib.it/iiif/MSS_Vat.ebr.441/manifest.json (structural metadata)
 - German and English https://iiif.hab.de/object/mss_272-helmst/manifest.json
-
+- English and Arabic (in Arabic and Latin script - Bodleian MS. Arab. c. 90: https://iiif.bodleian.ox.ac.uk/iiif/manifest/748a9d50-5a3a-440e-ab9d-567dd68b6abb.json
 
 - > Need examples of multilingual metadata and labels for Presentation API v3
 
