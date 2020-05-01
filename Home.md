@@ -1,4 +1,5 @@
-# Mirador 3 (alpha)
+# Mirador 3 Documentation
+
 ## Resources
 - [Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
 - [Frequently Asked Questions](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
