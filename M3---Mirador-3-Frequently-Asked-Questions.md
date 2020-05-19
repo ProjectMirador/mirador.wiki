@@ -29,4 +29,42 @@ $ yarn add mirador
 Installing through a package manager can give you more flexibility for customization.
 
 ### Q: Where can I find a list of available plugins? How do I build a plugin?
-See the [M3 Plugins wiki page](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins). 
+See the [M3 Plugins wiki page](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins).
+
+### Q: How can I control the starting position and order of windows in Mirador 3?
+To do this, you will need to specify unique identifiers for your starting windows, and a workspace layout.
+Layout here is a binary tree structure that can be used to define the window layout. 
+See: https://codesandbox.io/s/mirador-with-mosaic-workspace-configured-54jtk
+```javascript
+import Mirador from "mirador";
+
+Mirador.viewer({
+  id: "app",
+  windows: [
+    {
+      id: "a",
+      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
+    },
+    {
+      id: "b",
+      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
+    },
+    {
+      id: "c",
+      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
+    }
+  ],
+  workspace: {
+    layout: {
+      direction: "row",
+      first: "a",
+      second: {
+        first: "b",
+        second: "c",
+        direction: "row"
+      },
+      splitPercentage: 33.33
+    }
+  }
+});
+```
