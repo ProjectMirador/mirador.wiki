@@ -35,39 +35,72 @@ See the [M3 Plugins wiki page](https://github.com/ProjectMirador/mirador/wiki/M3
 To do this, you will need to specify unique identifiers for your starting windows, and a workspace layout.
 Layout here is a binary tree structure that can be used to define the window layout. 
 See: https://codesandbox.io/s/mirador-with-mosaic-workspace-configured-54jtk
-```javascript
-import Mirador from "mirador";
+<details>
+  <summary>Example</summary>
 
-Mirador.viewer({
-  id: "app",
-  windows: [
-    {
-      id: "a",
-      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
-    },
-    {
-      id: "b",
-      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
-    },
-    {
-      id: "c",
-      manifestId: "https://manifests.britishart.yale.edu/Osbornfa1"
-    }
-  ],
-  workspace: {
-    layout: {
-      direction: "row",
-      first: "a",
-      second: {
-        first: "b",
-        second: "c",
-        direction: "row"
+  ```javascript
+  import Mirador from "mirador";
+  
+  Mirador.viewer({
+    id: "app",
+    windows: [
+      {
+        id: "a",
+        manifestId:
+          "https://media.ng-london.org.uk/iiif/000-04SP-0000/manifest.json"
       },
-      splitPercentage: 33.33
+      {
+        id: "b",
+        manifestId:
+          "https://media.ng-london.org.uk/iiif/000-0176-0000/manifest.json"
+      },
+      {
+        id: "c",
+        manifestId:
+          "https://media.ng-london.org.uk/iiif/000-03UK-0000/manifest.json"
+      },
+      {
+        id: "d",
+        manifestId:
+          "https://media.ng-london.org.uk/iiif/000-0BW4-0000/manifest.json"
+      },
+      {
+        id: "e",
+        manifestId: "https://manifests.britishart.yale.edu/manifest/54347"
+      },
+      {
+        id: "f",
+        manifestId:
+          "https://media.ng-london.org.uk/iiif/000-05LR-0000/manifest.json"
+      }
+    ],
+    workspace: {
+      layout: {
+        direction: "row",
+        first: {
+          first: "a",
+          second: "d",
+          direction: "column"
+        },
+        second: {
+          first: {
+            first: "b",
+            second: "e",
+            direction: "column"
+          },
+          second: {
+            first: "c",
+            second: "f",
+            direction: "column"
+          },
+          direction: "row"
+        },
+        splitPercentage: 33.33
+      }
     }
-  }
-});
-```
+  });
+  ```
+</details>
 
 ### Q: How can I enable "Book" view for manifests that are not specified as paged?
 Configure the Mirador `window` settings to remove the `behaviors` for the view type "Book".
