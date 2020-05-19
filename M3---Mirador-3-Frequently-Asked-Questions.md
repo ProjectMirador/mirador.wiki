@@ -68,3 +68,8 @@ Mirador.viewer({
   }
 });
 ```
+
+### Q: How can I enable "Book" view for manifests that are not specified as paged?
+Configure the Mirador `window` settings to remove the `behaviors` for the view type "Book".
+
+See https://codesandbox.io/s/mirador-with-unrestricted-view-types-my9q8?file=/src/index.js:74-218
