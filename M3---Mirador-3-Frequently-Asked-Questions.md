@@ -28,8 +28,29 @@ $ yarn add mirador
 
 Installing through a package manager can give you more flexibility for customization.
 
+### Q: Where can I find all of the available configuration options?
+They are conveniently located in one file. See: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js
+
 ### Q: Where can I find a list of available plugins? How do I build a plugin?
 See the [M3 Plugins wiki page](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins).
+
+### Q: How do I enable the elastic workspace by default?
+You can setup your Mirador instance to use this by default in the config: https://codesandbox.io/s/mirador-elastic-workspace-qgcq0
+
+```javascript
+Mirador.viewer({
+  id: "app",
+  windows: [
+    {
+      manifestId:
+        "https://iiif.bodleian.ox.ac.uk/iiif/manifest/e32a277e-91e2-4a6d-8ba6-cc4bad230410.json"
+    }
+  ],
+  workspace: {
+    type: "elastic"
+  }
+});
+```
 
 ### Q: How can I control the starting position and order of windows in Mirador 3?
 To do this, you will need to specify unique identifiers for your starting windows, and a workspace layout.
