@@ -1,5 +1,26 @@
 # Mirador 3 Plugins
 
+## What is a plugin?
+A Mirador plugin is a configured enhancement to the Mirador codebase, taking the form of:
+
+```javascript
+const plugin = {
+  target: 'WorkspaceControlPanelButtons',
+  mode: 'wrap',
+  component: PluginComponent,
+  mapStateToProps: mapStateToProps,
+  mapDispatchToProps: mapDispatchToProps,
+  reducers: {
+    pluginState: pluginStateReducer,
+  },
+};
+```
+
+This form enables a plugin to do the following:
+1. Target an existing Mirador component
+1. Either `wrap` or `add` itself to that component. Note: `add` is only available on certain components
+1. Tap in to the Mirador state using `mapStateToProps`, `mapDispatchToProps`, and provide custom `reducers`.
+
 The Mirador 3 plugin system is in active development. We invite the community to share their experiments and contributions in several areas:
 - Add your example the [In Progress](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins#in-progress) list below
 - Share your plugin at Mirador Community Call
