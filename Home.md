@@ -20,7 +20,7 @@
 - [Internationalization (i18n)](https://github.com/ProjectMirador/mirador/wiki/M3-Internationalization-(i18n))
 - [Keep store connected components in separate files](https://github.com/ProjectMirador/mirador/wiki/M3-Keep-store-connected-components-in-separate-files)
 - [Performance and Profiling](https://github.com/ProjectMirador/mirador/wiki/M3---Performance-and-Profiling)
-- [Plugins](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins)
+- [Plugins](https://github.com/ProjectMirador/mirador/wiki/Mirador-3-plugins)
 - [State Management: Reducers, Actions, Events](https://github.com/ProjectMirador/mirador/wiki/M3-State-Management:-Reducers,-Actions,-Events)
 - [Theming Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Theming-Mirador)
 - [UI map](https://github.com/ProjectMirador/mirador/wiki/M3---UI-map)
