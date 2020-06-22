@@ -13,6 +13,7 @@ const plugin = {
   reducers: {
     pluginState: pluginStateReducer,
   },
+  value: 'Button thing', # Only available in a WindowSideBarButtons add plugin
 };
 ```
 
