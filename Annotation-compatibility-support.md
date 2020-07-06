@@ -1,4 +1,4 @@
-### Annotation compatibility support in Mirador 3
+### Annotation display compatibility support in Mirador 3
 
 M3 Supported Type | M3 Class | IIIF Pres v2.x | IIIF Pres v3.x | Supported Selectors
 --- | --- | --- | --- | ---
@@ -6,3 +6,6 @@ M3 Supported Type | M3 Class | IIIF Pres v2.x | IIIF Pres v3.x | Supported Selec
 [Open Annotation - Annotation](http://openannotation.org/spec/core/core.html) | `AnnotationResource` | ✅  | | `SvgSelector`, `FragmentSelector`
 [IIIF - AnnotationPage](https://iiif.io/api/presentation/3.0/#55-annotation-page) | `AnnotationPage` | | ✅ 
 [Web Annotation - Annotation](https://www.w3.org/TR/annotation-model/#annotations) | `AnnotationItem` | | ✅ | `FragmentSelector`
+
+### Annotation Creation
+Annotation creation is not included with the default build. Annotation creation tools can be added via plugin. See [projectmirador/mirador-annotations](https://github.com/ProjectMirador/mirador-annotations) for more information and configuration examples.
