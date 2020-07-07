@@ -8,11 +8,13 @@ const plugin = {
   target: 'WorkspaceControlPanelButtons',
   mode: 'wrap',
   component: PluginComponent,
+  connectOptions: additionalOptionsToPassToReduxConnect,
   mapStateToProps: mapStateToProps,
   mapDispatchToProps: mapDispatchToProps,
   reducers: {
     pluginState: pluginStateReducer,
   },
+  saga: saga,
   value: 'Button thing', # Only available in a WindowSideBarButtons add plugin
 };
 ```
@@ -20,7 +22,8 @@ const plugin = {
 This form enables a plugin to do the following:
 1. Target an existing Mirador component
 1. Either `wrap` or `add` itself to that component. Note: `add` is only available on certain components
-1. Tap in to the Mirador state using `mapStateToProps`, `mapDispatchToProps`, and provide custom `reducers`.
+1. Connect to the Mirador state using `mapStateToProps`, `mapDispatchToProps`, and `connectOptions` (see [Redux#connect](https://react-redux.js.org/api/connect))
+1. provide custom `reducers` and a root `saga` for manipulating state.
 
 The Mirador 3 plugin system is in active development. We invite the community to share their experiments and contributions in several areas:
 - Add your example the [In Progress](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-plugins#in-progress) list below
