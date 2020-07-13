@@ -127,3 +127,19 @@ See: https://codesandbox.io/s/mirador-with-mosaic-workspace-configured-54jtk
 Configure the Mirador `window` settings to remove the `behaviors` for the view type "Book".
 
 See https://codesandbox.io/s/mirador-with-unrestricted-view-types-my9q8?file=/src/index.js:74-218
+
+### Q: Is it possible to show search results directly, without the user typing in the search term?
+Yes, initialize a `window` or a `window` config object with the `defaultSearchQuery`.
+
+```javascript
+var miradorInstance = Mirador.viewer({
+  id: 'mirador',
+  windows: [{
+    loadedManifest: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest',
+    defaultSearchQuery: 'NSF'
+  }],
+})
+```
+An example is here: https://github.com/ProjectMirador/mirador/blob/8318004b3e45a6b0a3e72eb83378b3dc6c259727/__tests__/integration/mirador/contentsearch.html#L18
+
+```
