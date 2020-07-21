@@ -21,7 +21,7 @@ Requires more dependencies:
 Using [npm](https://npmjs.com) or [yarn](https://yarnpkg.com/).
 
 ```sh
-$ npm install --save mirador@alpha
+$ npm install --save mirador@rc
 # or
 $ yarn add mirador
 ```
