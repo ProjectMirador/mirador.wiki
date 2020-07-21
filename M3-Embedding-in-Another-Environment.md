@@ -41,7 +41,7 @@ var mirador = Mirador.viewer({
 Install Mirador from NPM:
 
 ```
-npm install mirador@alpha
+npm install mirador@rc
 ```
 
 Then you have two options to embed Mirador in a React app.
