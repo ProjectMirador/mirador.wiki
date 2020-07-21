@@ -11,7 +11,7 @@ The easiest way:
 Add the Mirador umd build to your page.
 
 ```html
-<script src="https://unpkg.com/mirador@beta/dist/mirador.min.js"></script>
+<script src="https://unpkg.com/mirador@rc/dist/mirador.min.js"></script>
 ```
 
 See [Embedding Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment#in-an-html-document-with-javascript) for more about how to use this.
