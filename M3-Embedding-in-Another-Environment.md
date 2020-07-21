@@ -36,6 +36,9 @@ var mirador = Mirador.viewer({
 </script>
 ```
 
+## Using Mirador with a plugin
+Mirador users wanting to plugins should setup a Webpack or Parcel build and install the mirador and mirador plugin dependencies separately. Examples of basic examples are available here: [https://github.com/projectmirador/mirador-integration](https://github.com/projectmirador/mirador-integration)
+
 ## As a child component of a React App
 
 Install Mirador from NPM:
