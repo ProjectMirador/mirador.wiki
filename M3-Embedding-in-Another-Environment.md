@@ -17,7 +17,7 @@ With the UMD version of Mirador, the global name `Mirador` or `window.Mirador` i
 <!-- Container element of Mirador whose id should be passed to the instantiating call as "id" -->
 <div id="my-mirador"/> 
 
-<script type="text/javascript>
+<script type="text/javascript">
 var mirador = Mirador.viewer({
   "id": "my-mirador",
   "manifests": {
