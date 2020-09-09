@@ -142,4 +142,21 @@ var miradorInstance = Mirador.viewer({
 ```
 An example is here: https://github.com/ProjectMirador/mirador/blob/8318004b3e45a6b0a3e72eb83378b3dc6c259727/__tests__/integration/mirador/contentsearch.html#L18
 
+
+### Q: How do I programmatically set the canvas?
+
+This can be done using Mirador's state API. A list of all of the actions are available here: https://github.com/ProjectMirador/mirador/blob/master/src/state/actions/action-types.js and this uses [redux actions](https://redux.js.org/basics/actions/).
+
+```javascript
+var miradorInstance = Mirador.viewer({
+  id: 'mirador',
+  windows: [{
+    id: 'known-window-id',
+    loadedManifest: 'https://iiif.harvardartmuseums.org/manifests/object/299843',
+  }],
+});
+// We create the action first. Note we are using a specified `windowId` here. This could be accessed from the store instead of specifying upfront.
+var action = Mirador.actions.setCanvas('known-window-id', 'https://iiif.harvardartmuseums.org/manifests/object/299843/canvas/canvas-43182083')
+// Now we can dispatch it.
+miradorInstance.store.dispatch(action);
 ```
