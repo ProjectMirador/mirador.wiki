@@ -43,3 +43,4 @@ Here is an example of integrating Mirador plugins into an existing site: https:/
  - [catchpy-mirador-plugin](https://github.com/HarvardX/catchpy-mirador-plugin) - Mirador 3 plugin that hooks up an external annotation source (HarvardX Captchy system)
  - [mirador-annotot-plugin](https://github.com/ProjectMirador/mirador-annotot-endpoint-plugin) - Mirador 3 plugin that hooks up an external [annotot](https://github.com/mejackreed/annotot) endpoint
  - [mirador-annotations](https://github.com/projectmirador/mirador-annotations) - Annotation creation and editing plugin for Mirador 3 [Demo](https://mirador-annotations.netlify.app/)
+ - [mirador-textoverlay](https://github.com/dbmdz/mirador-textoverlay) - A Mirador 3 plugin to display a selectable text overlay based on OCR or transcriptions [Demo](https://mirador-textoverlay.netlify.com/)
