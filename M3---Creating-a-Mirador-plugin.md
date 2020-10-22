@@ -34,13 +34,13 @@ Make sure that `mirador`, `react` and `react-dom` are peer dependencies.
 
 ```diff
   "peerDependencies": {
-+    "mirador": "^3.0.0-alpha.7",
++    "mirador": "^3.0.0-rc.7",
 -    "react": "16.x"
 +    "react": "16.x",
 +    "react-dom": "16.x"
   },
   "devDependencies": {
-+    "mirador": "^3.0.0-alpha.7",
++    "mirador": "^3.0.0-rc.7",
     "nwb": "0.23.x",
 
 ```
