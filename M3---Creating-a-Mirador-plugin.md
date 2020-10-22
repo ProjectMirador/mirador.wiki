@@ -66,6 +66,10 @@ Three properties are required: `name`, `target`, and `mode`.
 
 You can also pass additional properties `mapStateToProps` and `mapDispatchToProps` which take a function as a value and work similarly to their counterparts in redux and Mirador.
 
+### Default exports
+To enable robust functionality, packages may contain multiple plugins that act in concert together.  We encourage plugin publishers to publish individual plugins in a package as exports. However, we also recommend publishing the default export as an array of the plugins that are used together. This way they can be more easily imported and used by Mirador users.
+
+
 ### Add plugins
 Add plugins are only supported for a predefined set of components.
  - `Window`
