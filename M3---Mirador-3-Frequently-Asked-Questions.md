@@ -160,3 +160,8 @@ var action = Mirador.actions.setCanvas('known-window-id', 'https://iiif.harvarda
 // Now we can dispatch it.
 miradorInstance.store.dispatch(action);
 ```
+
+### Q: Mirador is not displaying some of the HTML or attributes from my annotations. How can I get this to display?
+Mirador sanitizes the HTML per the IIIF specification. However this is configurable in the settings by changing this setting value: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js#L234
+
+Acceptable sanitation values are in this file: https://github.com/ProjectMirador/mirador/blob/master/src/lib/htmlRules.js
