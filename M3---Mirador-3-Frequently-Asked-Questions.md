@@ -165,3 +165,14 @@ miradorInstance.store.dispatch(action);
 Mirador sanitizes the HTML per the IIIF specification. However this is configurable in the settings by changing this setting value: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js#L234
 
 Acceptable sanitation values are in this file: https://github.com/ProjectMirador/mirador/blob/master/src/lib/htmlRules.js
+
+### Q: My Angular project that uses Mirador 3 is not displaying thumbnails! How can I get this to work?
+Angular uses a sub-project called [Zone.js](https://github.com/angular/angular/tree/master/packages/zone.js) to monkeypatch/polyfill [IntersectionObserver](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API). IntersectionObserver is the API that Mirador uses to lazy load thumbnails.
+
+You will need to disable the Zone.js monkeypatch. (Make sure you are on at least zone.js v0.11.2 in which this was tested with)
+```html
+<script>
+  __Zone_disable_IntersectionObserver = true
+</script>
+```
+This is a super weird thing that it seems is unhelpfully done by Angular.
