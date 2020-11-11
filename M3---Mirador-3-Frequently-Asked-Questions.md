@@ -176,3 +176,34 @@ You will need to disable the Zone.js monkeypatch. (Make sure you are on at least
 </script>
 ```
 This is a super weird thing that it seems is unhelpfully done by Angular.
+
+### Q: How do I change the view of an image to zoom to a certain area?
+This can be accomplished in a few different ways but this answer will focus on the approach of dispatching an action to update the OSD viewport (useful when outside the context of Mirador or Mirador plugins).
+
+Given a Mirador instance, we can dispatch on action on a window that updates the [OpenSeadragon viewport](https://openseadragon.github.io/docs/OpenSeadragon.Viewport.html) using [Mirador's `updateViewport` action](https://github.com/ProjectMirador/mirador/blob/625c20ce59d406659fa26b9d92bfedb5397098e6/src/state/actions/canvas.js#L56-L68).
+
+```javascript
+// Box to zoom to
+const boxToZoom = {
+  x: 1420,
+  y: 1831,
+  width: 800,
+  height: 1195
+};
+
+const zoomCenter = {
+  x: boxToZoom.x + boxToZoom.width / 2,
+  y: boxToZoom.y + boxToZoom.height / 2
+};
+var action = Mirador.actions.updateViewport(windowId, {
+  x: zoomCenter.x,
+  y: zoomCenter.y,
+  zoom: 1 / boxToZoom.width
+});
+
+miradorInstance.store.dispatch(action);
+```
+A full example of this is [implemented here](https://codesandbox.io/s/mirador-dispatch-view-changes-80vym
+) and assumes that a Mirador instance is already initialized. Note: Do not use the `setTimeout` method for waiting for a window to initialize. There are more appropriate redux based ways to do this.
+
+See: https://codesandbox.io/s/mirador-dispatch-view-changes-80vym
