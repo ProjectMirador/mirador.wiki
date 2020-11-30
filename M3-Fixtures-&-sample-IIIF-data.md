@@ -103,6 +103,7 @@ Several examples from different languages (e.g., Arabic, Hebrew, Japanese) would
 - https://candra.dhii.jp/iiif/blackjacky/b001/manifest.json
 - [Top to Bottom - https://iiif.bodleian.ox.ac.uk/iiif/manifest/b924ffc6-3b6d-40d7-99c3-f11a86f456df.json](https://iiif.bodleian.ox.ac.uk/iiif/manifest/b924ffc6-3b6d-40d7-99c3-f11a86f456df.json)
 - [Top to Bottom - Buddhist Manuscript as a gist](https://gist.github.com/rsinghal/941df4b0b75b0ffebe7cc4313541a370)
+- [UCLA, Ms. 46 Ṣālot bā᾽eneta bāreyā; Ṣalota Mastem(Top-to-bottom)](https://iiif.library.ucla.edu/ark%3A%2F21198%2Fzz001nwthk/manifest) 
 
 ## Layers
 Based on user feedback/requirements, we're adding quite a bit of layer functionality to Mirador 3. To develop and test this functionality we need realistic examples of manifests that use multiple layers for different purposes.
