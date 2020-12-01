@@ -11,3 +11,7 @@ https://zavicajna.digitalna.rs/iiif/mirador3/
 ###  SAT Taishōzō Image DB
 
 https://dzkimgs.l.u-tokyo.ac.jp/SATi/imagesm3.php
+
+### Estense Digital Library (EDL)
+
+https://edl.beniculturali.it/beu/850013655 — https://edl.beniculturali.it/beu/850016178 — https://edl.beniculturali.it/beu/850013654
