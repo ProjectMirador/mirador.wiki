@@ -35,3 +35,6 @@ http://numismatics.org/mirador/?manifest=http://numismatics.org/archives/manifes
 ### Communist Vietnam Transnational Propaganda Corpus 
 
 https://vni.ens-lyon.hasdai.org/records/159
+
+### OCLC ResearchWorks IIIF Explorer
+https://researchworks.oclc.org/iiif-explorer/
