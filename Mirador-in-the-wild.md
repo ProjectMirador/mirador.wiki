@@ -16,5 +16,7 @@ https://dzkimgs.l.u-tokyo.ac.jp/SATi/imagesm3.php
 
 https://edl.beniculturali.it/beu/850013655 — https://edl.beniculturali.it/beu/850016178 — https://edl.beniculturali.it/beu/850013654
 
+### Stanford Digital Library
+https://exhibits.stanford.edu/fitch/catalog/kb487gt5106
 ### Big 10 Academic Alliance Geoportal
 https://geo.btaa.org/catalog/0ea01ec7-a838-4911-bf87-6478514b2e51
