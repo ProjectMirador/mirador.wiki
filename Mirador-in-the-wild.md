@@ -2,7 +2,8 @@
 
 ### Portail Biblissima
 
-mirador in mirador in biblissima https://portail.biblissima.fr/fr/ark:/43093/descaf4f848e48ddc00b1ed9b785111446326ab9f6e3
+A mirador in Mirador!: https://portail.biblissima.fr/en/ark:/43093/descaf4f848e48ddc00b1ed9b785111446326ab9f6e3
+Hedgehogs: https://portail.biblissima.fr/en/ark:/43093/desc3bebd80707f5e1ec834503ead77509f91e158fd8
 
 ### Mirador 3 default in dark theme and Serbian
 
@@ -18,5 +19,18 @@ https://edl.beniculturali.it/beu/850013655 — https://edl.beniculturali.it/beu
 
 ### Stanford Digital Library
 https://exhibits.stanford.edu/fitch/catalog/kb487gt5106
+
 ### Big 10 Academic Alliance Geoportal
 https://geo.btaa.org/catalog/0ea01ec7-a838-4911-bf87-6478514b2e51
+
+### National Institute for Newman Studies, Pittsburgh
+
+https://digitalcollections.newmanstudies.org/document?di=5d1c4af2ba8a93001fbfb7cd
+
+### American Numismatic Society Archives
+
+http://numismatics.org/mirador/?manifest=http://numismatics.org/archives/manifest/nnan0037
+
+### Communist Vietnam Transnational Propaganda Corpus 
+
+https://vni.ens-lyon.hasdai.org/records/159
