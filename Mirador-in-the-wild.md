@@ -1,0 +1,13 @@
+## Collecting all of the places we have found Mirador 3
+
+### Portail Biblissima
+
+mirador in mirador in biblissima https://portail.biblissima.fr/fr/ark:/43093/descaf4f848e48ddc00b1ed9b785111446326ab9f6e3
+
+### Mirador 3 default in dark theme and Serbian
+
+https://zavicajna.digitalna.rs/iiif/mirador3/
+
+###  SAT Taishōzō Image DB
+
+https://dzkimgs.l.u-tokyo.ac.jp/SATi/imagesm3.php
