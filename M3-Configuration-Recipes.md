@@ -26,29 +26,30 @@ View a single item and restrict user's ability to tinker with Workspace settings
 }
 ```
 ## Gallery viewer
-Instantiate with a single manifest that has multiple canvases.
-[Demo: Codepen](https://codepen.io/cazilla11/pen/jRgxqe)
+Focus on a single manifest with multiple canvases ([Code](https://github.com/ProjectMirador/mirador-workshop/pull/7) | [Demo](https://deploy-preview-7--mirador-workshop.netlify.app/) )
 ```javascript
-{
-  window: {
-    allowClose: false,
-    allowMaximize: false,
-    defaultSideBarPanel: 'info',
-    defaultView: 'gallery',
-    sideBarOpenByDefault: true,
-  },
-  thumbnailNavigation: {
-    defaultPosition: 'off',
-  },
-  workspace: {
-    type: 'mosaic', // Which workspace type to load by default. Other possible values are "elastic"
-  },
-  workspaceControlPanel: {
-    enabled: false,
-  },
-}
+{ ...
+windows: [{
+        manifestId: 'https://iiif.bodleian.ox.ac.uk/iiif/manifest/e32a277e-91e2-4a6d-8ba6-cc4bad230410.json',
+        view: 'gallery',
+    }],
+    window: {
+        allowClose: false, // Prevent the user from closing this window
+        allowMaximize: false,
+        defaultSideBarPanel: 'info',
+        sideBarOpenByDefault: true,
+        views: [ // Only allow the user to select single and gallery view
+            { key: 'single' },
+            { key: 'gallery' },
+        ]
+    },
+    workspace: {
+        type: 'mosaic',
+    },
+    workspaceControlPanel: {
+        enabled: false, // Remove extra workspace settings
+    },
+...}
 ```
-
-## Museum mode
 
 ## Researcher Workspace
