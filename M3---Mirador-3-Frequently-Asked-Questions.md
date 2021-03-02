@@ -209,7 +209,7 @@ A full example of this is [implemented here](https://codesandbox.io/s/mirador-di
 See: https://codesandbox.io/s/mirador-dispatch-view-changes-80vym
 
 ### Q: How can I customize the OpenSeadragon options used?
-You can do this by passing in 
+[OpenSeadragon options](https://openseadragon.github.io/docs/OpenSeadragon.html#.Options) can be customized by configuring the `osdConfig` key in the Mirador config. The default options are available here: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js#L328-L334
 
 ```javascript
 var miradorInstance = Mirador.viewer({
@@ -217,7 +217,8 @@ var miradorInstance = Mirador.viewer({
   windows: [{
     loadedManifest: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest'
   }]
-  osdOptions: {
-
+  osdConfig: {
+    maxZoomPixelRatio: 5
+  }
 })
 ```
