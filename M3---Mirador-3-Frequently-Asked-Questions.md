@@ -207,3 +207,17 @@ A full example of this is [implemented here](https://codesandbox.io/s/mirador-di
 ) and assumes that a Mirador instance is already initialized. Note: Do not use the `setTimeout` method for waiting for a window to initialize. There are more appropriate redux based ways to do this.
 
 See: https://codesandbox.io/s/mirador-dispatch-view-changes-80vym
+
+### Q: How can I customize the OpenSeadragon options used?
+You can do this by passing in 
+
+```javascript
+var miradorInstance = Mirador.viewer({
+  id: 'mirador',
+  windows: [{
+    loadedManifest: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest'
+  }]
+  osdOptions: {
+
+})
+```
