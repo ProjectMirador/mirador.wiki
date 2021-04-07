@@ -36,11 +36,13 @@ $ npm run test
 
     **Note:** if you are shipping an alpha or beta version, add the appropriate argument
      ```bash
-     npm publish --tag alpha
+     # --dry-run to try it out first without actually doing it
+     $ npm publish --tag alpha
      ```
 
     If you are shipping a regular version of Mirador, use the following:
       ```bash
+      # --dry-run to try it out first without actually doing it
       $ npm publish
       ```
 1. Publish the GitHub release
