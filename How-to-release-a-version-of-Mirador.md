@@ -34,6 +34,8 @@ $ npm run test
 
 1. Release the npm package 
 
+    **Make sure you are first on the `master` branch.**
+
     **Note:** if you are shipping an alpha or beta version, add the appropriate argument
      ```bash
      # --dry-run to try it out first without actually doing it
