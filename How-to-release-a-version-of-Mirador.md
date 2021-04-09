@@ -1,4 +1,4 @@
-Before releasing, ensure that you're on the `master` branch. Run all tests and ensure that they pass. Also check the [continuous integration server](https://travis-ci.org/ProjectMirador/mirador) to make sure tests are passing.
+Before releasing, ensure that you're on the `master` branch. Run all tests and ensure that they pass. Also check the [continuous integration workflow](https://github.com/ProjectMirador/mirador/actions/workflows/node.js.yml) to make sure tests are passing.
 
 ```
 $ npm run test
