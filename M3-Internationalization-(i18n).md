@@ -9,7 +9,7 @@ translations: {
 ```
 
 ## Adding a new language
-1. Create a directory with the locale code for the language you're adding in the [`locales`](https://github.com/ProjectMirador/mirador/tree/master/locales) directory.
+1. Create a directory with the locale code for the language you're adding in the [`locales`](https://github.com/ProjectMirador/mirador/tree/master/src/locales) directory.
 1. Create a `translation.json` file in the newly created directory.
 1. Translate all the keys found in an existing language's `translation.json` file.
 1. Import your `translation.json` file in the [`i18n.js`](https://github.com/ProjectMirador/mirador/blob/master/src/i18n.js) file and add it to the `resources` object under the appropriate locale.
