@@ -8,7 +8,7 @@ Hedgehogs: https://portail.biblissima.fr/en/ark:/43093/desc3bebd80707f5e1ec83450
 
 ### Mirador 3 default in dark theme and Serbian
 
-https://zavicajna.digitalna.rs/iiif/mirador3/
+https://zavicajna.digitalna.rs/iiif/mirador/
 
 ###  SAT Taishōzō Image DB
 
