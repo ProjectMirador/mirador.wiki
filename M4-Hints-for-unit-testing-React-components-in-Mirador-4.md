@@ -76,7 +76,7 @@ And here is the test code with comments.
 // __tests__/src/components/CollectionInfo.test.js
 
 /*
-  *  __tests__/utils/test-utils.js exports a customr wrapper around the render function from React Testing Library.
+  *  __tests__/utils/test-utils.js exports a custome wrapper around the render function from React Testing Library.
   * It provides the ability to pass in a preloaded state and a custom Redux store to the rendered test component, 
   * and wraps a Material-UI theme around it. It also re-exports all the functions from React Testing Library,
   * so we can import everything from our test-utils file, such as 'render', 'screen', 'fireEvent', etc.
@@ -93,7 +93,6 @@ import { render, screen } from 'test-utils';
 import { CollectionInfo } from '../../../src/components/CollectionInfo';
 // Required to simulate events
 import userEvent from '@testing-library/user-event';
-
 
 /*
   * createWrapper is useful when your test needs different test setups. You can provide
@@ -144,10 +143,10 @@ describe('CollectionInfo', () => {
 
     /*
       * Simulate a user clicking a button
-      * This will trigger the event handler `toggleUpperCase` which will change the state
+      * This will trigger the event handler `openCollectionDialog` which will change the state
       * and trigger a rerendering of the component.
       * Use `await` to wait for the state change and the rerendering to complete.
-      * In this case, although the `collapseSection` button is defined in a different component (CollapsileSection), because the resulting DOM is rendered in this component (CollectionInfo), we can test the resulting DOM here.
+      * In this case, although the `collapseSection` button is defined in a different component (CollapsibleSection), because the resulting DOM is rendered in this component (CollectionInfo), we can test the resulting DOM here.
     */
     await user.click(screen.getByRole('button', { name: 'collapseSection' }));
     // Check that the button is no longer visible
@@ -176,6 +175,4 @@ describe('CollectionInfo', () => {
     expect(showCollectionDialog).toHaveBeenCalled();
   });
 });
-
-
 ```
