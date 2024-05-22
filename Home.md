@@ -3,6 +3,7 @@
 ## Resources
 - [Live demo of `master`](https://mirador-dev.netlify.com/__tests__/integration/mirador/)
 - [Frequently Asked Questions](https://github.com/ProjectMirador/mirador/wiki/M3---Mirador-3-Frequently-Asked-Questions)
+- [List of available live demo examples](https://github.com/ProjectMirador/mirador/wiki/M4-Demos---examples-with-different-configurations)
 
 ## Documentation
 - [Accessibility Guidelines for Contributors](https://github.com/ProjectMirador/mirador/wiki/M3-Accessibility-Guidelines-for-Contributors)
