@@ -184,7 +184,7 @@ You can reference our [intitial-viewer-config](https://github.com/ProjectMirador
 
 If running locally, you can go the the local fixture page `http://localhost:4444/__tests__/integration/mirador/viewer-config.html` to see the result of setting x, y, and zoom values.
 
-**Note:** this value is referenced in the viewers reducer on first load. After that it is not touched, used, or exported in any state. It is set used for the intitial instantiation.
+**Note:** this value is referenced in the viewers reducer on first load. After that it is not touched, updated, or exported in any state. It is used for the first instantiation.
 
 #### 2. Dispatching an action to update the OSD viewport (useful when outside the context of Mirador or Mirador plugins).
 
