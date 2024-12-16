@@ -178,7 +178,12 @@ You will need to disable the Zone.js monkeypatch. (Make sure you are on at least
 This is a super weird thing that it seems is unhelpfully done by Angular.
 
 ### Q: How do I change the view of an image to zoom to a certain area?
-This can be accomplished in a few different ways but this answer will focus on the approach of dispatching an action to update the OSD viewport (useful when outside the context of Mirador or Mirador plugins).
+This can be accomplished in a few different ways.
+1. Use `initialViewerConfig` to set parameters on initial Mirador instance load. 
+You can reference our [intitial-viewer-config](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/mirador-configs/initial-viewer-config.js) fixture file to see an example. If running locally, you can go the the local fixture page `http://localhost:4444/__tests__/integration/mirador/viewer-config.html` to see the result of setting x, y, and zoom values.
+Note: this value is referenced in the viewers reducer on first load. After that it is not touched, used, or exported in any state. It is set used for the intitial instantiation.
+
+2. Dispatching an action to update the OSD viewport (useful when outside the context of Mirador or Mirador plugins).
 
 Given a Mirador instance, we can dispatch on action on a window that updates the [OpenSeadragon viewport](https://openseadragon.github.io/docs/OpenSeadragon.Viewport.html) using [Mirador's `updateViewport` action](https://github.com/ProjectMirador/mirador/blob/625c20ce59d406659fa26b9d92bfedb5397098e6/src/state/actions/canvas.js#L56-L68).
 
