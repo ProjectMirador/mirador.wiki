@@ -180,11 +180,26 @@ This is a super weird thing that it seems is unhelpfully done by Angular.
 ### Q: How do I change the view of an image to zoom to a certain area?
 This can be accomplished in a few different ways.
 #### 1. Use `initialViewerConfig` to set parameters on initial Mirador instance load. 
-You can reference our [intitial-viewer-config](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/mirador-configs/initial-viewer-config.js) fixture file to see an example. 
+You can reference our **[intitial-viewer-config](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/mirador-configs/initial-viewer-config.js)** fixture file to see an example. 
 
 If running locally, you can go the the local fixture page `http://localhost:4444/__tests__/integration/mirador/viewer-config.html` to see the result of setting x, y, and zoom values.
 
-**Note:** this value is referenced in the viewers reducer on first load. After that it is not touched, updated, or exported in any state. It is used for the first instantiation.
+**Note:** this value is referenced in the viewers reducer on first load. After that it is not touched, updated, or exported in any state. It is used for the first instantiation. If you want the most recently updated values for the image position after the initial load, look under the viewers key in the state:
+
+```
+// The Workspace state export
+....
+"viewers": {
+    "window-5a931c96-0bcf-4b72-8a7a-6bb4efc511b8": {
+      "thumbnailNavigationPosition": "far-bottom",
+      "x": 1541,
+      "y": 1087,
+      "zoom": 0.00035,
+      "flip": false,
+      "rotation": 0
+    }
+  },
+``` 
 
 #### 2. Dispatching an action to update the OSD viewport (useful when outside the context of Mirador or Mirador plugins).
 
