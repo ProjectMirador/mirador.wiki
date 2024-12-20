@@ -1,5 +1,9 @@
 _(this page was mistakenly deleted and recreated. It was last edited by Mathias Maaß in 2019)_
 
+## Mirador 4 / Vitest
+Coming soon. See `__tests__` directory in the meantime.
+
+## Mirador 3
 Here are some recommendations for unit testing React components in Mirador 3. Next you will see an example component followed by an commented unit test suite for that component. The intend of that unit test is to provide a template that can guide a developer while writing tests. Please consider the recommendations as rules of thumb that you can deviate from if you have reasons for that.
 
 ### Example Component
@@ -72,7 +76,6 @@ export default TodoList;
 
 ### Test Code
 And here is the test code with comments.
-
 
 
 ```javascript
