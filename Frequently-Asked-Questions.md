@@ -1,7 +1,4 @@
-# Mirador 3 Frequently Asked Questions
-
-### Q: When will Mirador 3 be released? 
-It already has been!
+# Frequently Asked Questions
 
 ### Q: How do I install Mirador?
 You can install Mirador a few different ways.
