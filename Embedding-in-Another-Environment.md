@@ -1,15 +1,8 @@
 # Embedding Mirador
 
-```diff
-- Until the maintainers deem the documentation has matured and marks so, contents 
-- presented here should be considered to be an ongoing collaborative work that will 
-- keep changing upon trials and errors.
-```
-
-
 ## In an HTML document with JavaScript
 
-With the UMD version of Mirador, the global name `Mirador` or `window.Mirador` is exposed for you to use -- see `webpack.config.js` and `src/index.js`.
+With the CJS version of Mirador, the global name `Mirador` or `window.Mirador` is exposed for you to use.
 
 ```html
 <!-- By default uses Roboto font. Be sure to load this or change the font -->
@@ -36,20 +29,20 @@ var mirador = Mirador.viewer({
 </script>
 ```
 
-## Using Mirador with a plugin
-Mirador users wanting to plugins should setup a Webpack or Parcel build and install the mirador and mirador plugin dependencies separately. Examples of basic examples are available here: [https://github.com/projectmirador/mirador-integration](https://github.com/projectmirador/mirador-integration)
+## Using Mirador with a plugin (Mirador 3)
+Mirador users wanting to integrate plugins should install the mirador and mirador plugin dependencies separately. Examples of basic examples are available here: [https://github.com/projectmirador/mirador-integration](https://github.com/projectmirador/mirador-integration)
 
 ## As a child component of a React App
 
 Install Mirador from NPM:
 
 ```
-npm install mirador@rc
+npm install mirador
 ```
 
 Then you have two options to embed Mirador in a React app.
 
-### Approach 1: Build a wrapper around the init function of Mirador
+### Approach 1: Build a wrapper around the init function of Mirador (Mirador 3)
 
 Codesandbox: https://codesandbox.io/s/react-example-0uwig
 
@@ -70,7 +63,7 @@ class Mirador extends Component {
 }
 ```
 
-### Approach 2: Import and assemble Mirador components directly
+### Approach 2: Import and assemble Mirador components directly (Mirador 3)
 
 Codesandox: https://codesandbox.io/s/react-example-jmkpc
 
