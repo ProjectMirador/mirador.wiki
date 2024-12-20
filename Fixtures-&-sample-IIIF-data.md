@@ -1,4 +1,4 @@
-The list below is intended to be quick reference to different types of IIIF manifests and related resources (e.g., annotations) we need for Mirador 3 design and development. As the list becomes more complete it'll be easier to find manifests and related resources that can serve as sample data for Mirador 3 design, development, testing, and demonstration. 
+The list below is intended to be quick reference to different types of IIIF manifests and related resources (e.g., annotations) we need for Mirador design and development. As the list becomes more complete it'll be easier to find manifests and related resources that can serve as sample data for Mirador design, development, testing, and demonstration. 
 
 - [Simple cases](#simple-cases)
 - [Metadata](#metadata)
