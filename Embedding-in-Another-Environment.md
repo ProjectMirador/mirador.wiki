@@ -28,6 +28,31 @@ var mirador = Mirador.viewer({
 });
 </script>
 ```
+## Using Mirador with a plugin (Mirador 4)
+More on plugins, and a link to updated `mirador-integration` repo, coming soon. 
+
+Here is a basic template:
+```
+// Import Mirador from node_modules
+import Mirador from 'mirador';
+import { miradorImageToolsPlugin } from 'mirador-image-tools';
+Mirador.viewer({
+    id: 'demo',
+    windows: [{
+        imageToolsEnabled: true,
+        imageToolsOpen: true,
+        manifestId: 'https://purl.stanford.edu/sn904cj3429/iiif/manifest',
+    }],
+    theme: {
+        palette: {
+            primary: {
+                main: '#1967d2',
+            },
+        },
+    },
+});
+```
+
 
 ## Using Mirador with a plugin (Mirador 3)
 Mirador users wanting to integrate plugins should install the mirador and mirador plugin dependencies separately. Examples of basic examples are available here: [https://github.com/projectmirador/mirador-integration](https://github.com/projectmirador/mirador-integration)
