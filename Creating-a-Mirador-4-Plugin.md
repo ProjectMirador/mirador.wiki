@@ -17,7 +17,7 @@ npm install
 
 You can now run `npm run dev` and browse to the url provided by Vite.
 
-From here you should edit Vite's default config to distribute in **Library Mode**. This will allow others to import your plugin as a packaged library. See the [Mirador Download Plugin](https://github.com/ProjectMirador/mirador-dl-plugin/blob/main/vite.config.js#L37) and [Vite's documentation](https://vite.dev/guide/build#library-mode)for reference.
+From here you should edit Vite's default config to distribute in **Library Mode**. This will allow others to import your plugin as a packaged library. See the [Mirador Download Plugin](https://github.com/ProjectMirador/mirador-dl-plugin/blob/main/vite.config.js#L37) and [Vite's documentation](https://vite.dev/guide/build#library-mode) for reference.
 
 **Note:** Vite is definitely not required, it is just a tool we find handy for setting up and building plugins. You can design your framework as desired. React is the only requirement.
 
