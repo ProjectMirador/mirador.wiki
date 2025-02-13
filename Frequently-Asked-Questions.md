@@ -29,7 +29,9 @@ Installing through a package manager can give you more flexibility for customiza
 They are conveniently located in one file. See: https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js
 
 ### Q: Where can I find a list of available plugins? How do I build a plugin?
-See the [M3 Plugins wiki page](https://github.com/ProjectMirador/mirador/wiki/Mirador-3-plugins).
+[M4 Plugins](https://github.com/ProjectMirador/mirador/wiki/Creating-a-Mirador-4-Plugin)
+
+[M3 Plugins](https://github.com/ProjectMirador/mirador/wiki/Mirador-3-plugins)
 
 ### Q: How do I enable the elastic workspace by default?
 You can setup your Mirador instance to use this by default in the config: https://codesandbox.io/s/mirador-elastic-workspace-qgcq0
