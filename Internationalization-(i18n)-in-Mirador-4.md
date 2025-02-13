@@ -17,11 +17,20 @@ translations: {
 ## Internationalizing a component
 There are several different ways to internationalize a component (Hook, HOC, Render Prop, etc) that you can choose to best fit your needs and the kind of component you're working with. The [react-18next](https://react.i18next.com/) documentation has detailed information on all of these scenarios, but we'll document some of our most common usage here.
 
-### useTranslation Hook (from react-i18next)
-1. import the hook
-```
-import { useTranslation } from 'react-i18next';
-```
+### useTranslation Hook
+1. import the hook 
+   #### For Mirador core developers:
+   ```
+   import { useTranslation } from 'react-i18next';
+   ```
+
+   #### For downstream implementers and plugin developers
+   ```
+   import { useTranslation } from 'mirador';
+   ```
+
+   Mirador Core re-exports the useTranslation hook from the react-i18next for downstream consumers.
+
 
 2. get the `{t}`
 ```
@@ -37,6 +46,7 @@ import { useTranslation } from 'react-i18next';
 ```
 
 This example is taken from the `CanvasInfo` component; you can view the code [here](https://github.com/ProjectMirador/mirador/blob/main/src/components/CanvasInfo.js). All of our components with translatable text use this same pattern.
+
 
 #### Required vs. default `t` prop
 As of writing this, the pattern we're using here is fluid. It'll be best to look at what the established pattern in the code is and try to use that.
