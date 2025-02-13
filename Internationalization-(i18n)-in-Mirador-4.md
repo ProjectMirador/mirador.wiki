@@ -29,21 +29,21 @@ There are several different ways to internationalize a component (Hook, HOC, Ren
    import { useTranslation } from 'mirador';
    ```
 
-   Mirador Core re-exports the useTranslation hook from the react-i18next for downstream consumers.
+   Mirador Core re-exports the useTranslation hook from the react-i18next for downstream consumers. See also [Creating a Mirador 4 plugin](https://github.com/ProjectMirador/mirador/wiki/Creating-a-Mirador-4-Plugin)
 
 
 2. get the `{t}`
-```
-  const { t } = useTranslation();
-```
+   ```
+     const { t } = useTranslation();
+   ```
 
 3. use the `{t}`
-```
- <CollapsibleSection
-      id={`${id}-currentItem-${index}`}
-      label={t('currentItem', { context: `${index + 1}/${totalSize}` })}
- >
-```
+   ```
+    <CollapsibleSection
+         id={`${id}-currentItem-${index}`}
+         label={t('currentItem', { context: `${index + 1}/${totalSize}` })}
+    >
+   ```
 
 This example is taken from the `CanvasInfo` component; you can view the code [here](https://github.com/ProjectMirador/mirador/blob/main/src/components/CanvasInfo.js). All of our components with translatable text use this same pattern.
 
