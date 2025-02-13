@@ -1,6 +1,6 @@
-### Annotation display compatibility support in Mirador 3
+### Annotation display compatibility support in Mirador 4 and 3
 
-M3 Supported Type | M3 Class | IIIF Pres v2.x | IIIF Pres v3.x | Supported Selectors
+Mirador Supported Type | Mirador Class | IIIF Pres v2.x | IIIF Pres v3.x | Supported Selectors
 --- | --- | --- | --- | ---
 [IIIF - AnnotationList](https://iiif.io/api/presentation/2.1/#annotation-list) | `AnnotationList` | ✅  | 
 [Open Annotation - Annotation](http://openannotation.org/spec/core/core.html) | `AnnotationResource` | ✅  | | `SvgSelector`, `FragmentSelector`
