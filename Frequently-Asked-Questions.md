@@ -51,7 +51,7 @@ Mirador.viewer({
 });
 ```
 
-### Q: How can I control the starting position and order of windows in Mirador 3?
+### Q: How can I control the starting position and order of windows in Mirador 4 and 3?
 To do this, you will need to specify unique identifiers for your starting windows, and a workspace layout.
 Layout here is a binary tree structure that can be used to define the window layout. 
 See: https://codesandbox.io/s/mirador-with-mosaic-workspace-configured-54jtk
