@@ -11,7 +11,7 @@ Add the Mirador umd build to your page.
 <script src="https://unpkg.com/mirador@latest/dist/mirador.min.js"></script>
 ```
 
-See [Embedding Mirador](https://github.com/ProjectMirador/mirador/wiki/M3-Embedding-in-Another-Environment#in-an-html-document-with-javascript) for more about how to use this.
+See [Embedding Mirador](https://github.com/ProjectMirador/mirador/wiki/Embedding-in-Another-Environment#in-an-html-document-with-javascript) for more about how to use this.
 
 Requires more dependencies:
 
