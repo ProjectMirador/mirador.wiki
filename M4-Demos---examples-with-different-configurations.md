@@ -34,8 +34,8 @@ This demo collects several [IIIF Content Search API 1.0](https://iiif.io/api/sea
 
 This demo page shows how a single page can embed more than one Mirador instance.
 
-* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/embedding.html
-* Source: [embedding.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/embedding.html)
+* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/multiple-viewers.html
+* Source: [multiple-viewers.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/multiple-viewers.html)
 	
 ## Mirador in an iframe
 
@@ -76,22 +76,22 @@ This example shows how right-to-left views work in Mirador. While the UI of the 
 
 The SVG annotations demo provides some examples of manifests with annotations that are SVG paths instead of XYWH.
 
-* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/svg_annos.html
-* Source: [svg_annos.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/svg_annos.html)
+* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/svg-annotations.html
+* Source: [svg-annotations.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/svg-annotations.html)
 
 ## Table of content
 
 The table of content demo uses several Presentation API v2 and v3 manifests that provide logical structures. It has the ToC as the default sidebar panel.
 
-* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/toc.html
-* Source: [toc.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/toc.html)
+* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/table-of-contents.html
+* Source: [table-of-contents.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/table-of-contents.html)
 	
 ## Image / Presentation API v3 with content negotiation
 
 If a service provides both API v2 and v3 resources, the HTTP `Accept` header can be used for content negotiation. (Beware: the example does only provide correct headers for presentation resources, not for image services.)
 
-* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/v3.html
-* Source: [v3.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/v3.html)
+* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/iiif-v3.html
+* Source: [iiif-v3.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/iiif-v3.html)
 	
 ## Audio / Video examples
 
