@@ -27,8 +27,8 @@ This demo show how a collection can be loaded as window resource and how the nav
 
 This demo collects several [IIIF Content Search API 1.0](https://iiif.io/api/search/1.0/) examples, including some services based on the draft version of the API. [IIIF Content Search API 2.0](https://iiif.io/api/search/2.0/) is not supported yet (May 2024).
 
-* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/contentsearch.html
-* Source: [contentsearch.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/contentsearch.html)
+* Demo: https://mirador-dev.netlify.app/__tests__/integration/mirador/content-search.html
+* Source: [content-search.html](https://github.com/ProjectMirador/mirador/blob/master/__tests__/integration/mirador/content-search.html)
 
 ## Multiple Mirador instances embedded in a website
 
