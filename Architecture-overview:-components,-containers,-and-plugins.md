@@ -25,5 +25,3 @@ In the plugin system:
 - **Add** plugins are used with **components**.
 - **Wrap** plugins are used with **containers**.
 
-> 📝 _This page is a conceptual overview. For details on writing your own plugins, see other Wiki pages (add link), and explore examples in the `mirador-integration` repository (add link)._
-
