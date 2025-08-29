@@ -2,7 +2,7 @@
 
 **Add** plugins allow React components to be dynamically extended by **injecting external components** at predefined locations in the component tree.
 
-These are typically used to insert new UI elements into existing views.
+These are used to insert new UI elements into existing views.
 
 The `usePlugins(targetName)` hook is how components discover what plugins have been registered for them. This hook is called within Mirador **components**, such as `/src/components/AttributionPanel.jsx`.
 
