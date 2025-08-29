@@ -41,7 +41,8 @@ Mirador provides two ways to render **add plugins** inside components:
 This is a helper component that uses `usePlugins` internally. It is the way to render all plugins for a given component.
 It maps over and renders all plugin components for the given `targetName` and uutomatically injects props and handles plugin rendering.
 
-Example usage:
+**Example usage**
+[link](https://github.com/ProjectMirador/mirador/blob/feb13759b7ce63301a357f6e336323591ce9c976/src/components/AttributionPanel.jsx#L76)
 ```
 <PluginHook targetName="AttributionPanel" {...pluginProps} />
 ```
@@ -54,15 +55,24 @@ Example usage:
   { PluginComponents: [ComponentA, ComponentB, ...] }
 If you need custom or conditional logic beyond what `PluginHook` does, you can use `usePlugins` directly in your component.
 
-Example usage:
+**Example usage**
+[link](https://github.com/ProjectMirador/mirador/blob/feb13759b7ce63301a357f6e336323591ce9c976/src/components/WindowSideBarButtons.jsx#L155)
+
+`WindowSideBarButtons` directly accesses `usePlugins` because it wants to do custom things with the attributes of each component:
+
 ```jsx
 const { PluginComponents } = usePlugins('WindowSideBarButtons');
 
 return (
-  <>
-    {PluginComponents.map((Plugin, idx) => (
-      <Plugin key={idx} someProp="value" />
-    ))}
-  </>
-);
+  ...
+  { PluginComponents
+        && PluginComponents.map(PluginComponent => (
+          <TabButton
+            key={PluginComponent.value}
+            value={PluginComponent.value}
+            icon={<PluginComponent />}
+          />
+        ))
+    }
 ```
+
