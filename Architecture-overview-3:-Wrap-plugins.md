@@ -46,9 +46,3 @@ export default enhance(CanvasInfo);
 This means:
 * CanvasInfo will be enhanced with props from Redux
 * Any plugin registered under `CanvasInfo.wrap` will be applied as wrappers around the component
-
-## Comparison Table
-Plugin Type | Target Location | Registered In | Used In | Injects At Runtime
--- | -- | -- | -- | --
-add | Component .jsx | PluginContext.add | <PluginHook> | Inside the component tree
-wrap | Container .js | PluginContext.wrap | withPlugins() | Around the entire component
