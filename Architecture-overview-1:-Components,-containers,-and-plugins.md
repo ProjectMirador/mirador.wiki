@@ -4,8 +4,8 @@ Mirador’s plugin system supports two types of plugins: **add** plugins and **w
 
 
 > This page is a conceptual overview of the Mirador plugin system. For detailed guides on creating plugins, please see the related pages linked below.
-> - [Add Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Add-plugins)
-> - [Wrap Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Wrap-plugins)
+> - [Add Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview-32:-Add-plugins)
+> - [Wrap Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview-3:-Wrap-plugins)
 > - [Writing your own plugin](https://github.com/ProjectMirador/mirador/wiki/Creating-a-Mirador-4-Plugin)
 > - [Plugin integration example repository](https://github.com/ProjectMirador/mirador-integration)
 
