@@ -37,14 +37,22 @@ Mirador provides two ways to render **add plugins** inside components:
 
 ---
 
+#### `<PluginHook targetName="..." {...props} />`
+This is a helper component that uses `usePlugins` internally. It is the way to render all plugins for a given component.
+It maps over and renders all plugin components for the given `targetName` and uutomatically injects props and handles plugin rendering.
+
+Example usage:
+```
+<PluginHook targetName="AttributionPanel" {...pluginProps} />
+```
+
 #### `usePlugins(targetName)`
 
 - A **React hook** that retrieves all registered add plugins for the given `targetName`.
 - Returns an object:  
   ```js
   { PluginComponents: [ComponentA, ComponentB, ...] }
-Use this if:
-* You want conditional logic, custom layout, or control over how plugins are rendered.
+If you need custom or conditional logic beyond what `PluginHook` does, you can use `usePlugins` directly in your component.
 
 Example usage:
 ```jsx
@@ -57,19 +65,4 @@ return (
     ))}
   </>
 );
-```
-
-#### `<PluginHook targetName="..." {...props} />`
-A helper component that uses usePlugins internally.
-Maps over and renders all plugin components for the given `targetName`.
-Automatically injects props and handles plugin rendering.
-Use this if:
-
-* You want a standard, declarative way to render all plugins for a given component.
-
-* You don’t need custom rendering logic.
-
-Example usage:
-```
-<PluginHook targetName="AttributionPanel" {...pluginProps} />
 ```
