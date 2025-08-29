@@ -2,6 +2,13 @@
 
 Mirador’s plugin system supports two types of plugins: **add** plugins and **wrap** plugins. The system is powerful, but using it effectively requires some understanding of Mirador’s architecture — particularly the distinction between **containers** and **components**.
 
+
+> This page is a conceptual overview of the Mirador plugin system. For detailed guides on creating plugins, please see the related pages linked below.
+> - [Add Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Add-plugins)
+> - [Wrap Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Wrap-plugins)
+> - [Writing your own plugin](https://github.com/ProjectMirador/mirador/wiki/Creating-a-Mirador-4-Plugin)
+> - [Plugin integration example repository](https://github.com/ProjectMirador/mirador-integration)
+
 In Mirador:
 
 - **Components** are stateless, presentational UI elements. These are `.jsx` files located in `/src/components`.
@@ -17,9 +24,3 @@ In the plugin system:
 
 - **Add** plugins are used with **components**.
 - **Wrap** plugins are used with **containers**.
-
-> This page is a conceptual overview of the Mirador plugin system. For detailed guides on creating plugins, please see the related pages linked below.
-> - [Add Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Add-plugins)
-> - [Wrap Plugins](https://github.com/ProjectMirador/mirador/wiki/Architecture-overview:-Wrap-plugins)
-> - [Writing your own plugin](https://github.com/ProjectMirador/mirador/wiki/Creating-a-Mirador-4-Plugin)
-> - [Plugin integration example repository](https://github.com/ProjectMirador/mirador-integration)
