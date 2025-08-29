@@ -59,7 +59,7 @@ return (
 );
 ```
 
-#### 🪄 `<PluginHook targetName="..." {...props} />`
+#### `<PluginHook targetName="..." {...props} />`
 A helper component that uses usePlugins internally.
 Maps over and renders all plugin components for the given `targetName`.
 Automatically injects props and handles plugin rendering.
