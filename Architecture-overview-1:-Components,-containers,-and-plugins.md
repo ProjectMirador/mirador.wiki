@@ -24,3 +24,9 @@ In the plugin system:
 
 - **Add** plugins are used with **components**.
 - **Wrap** plugins are used with **containers**.
+
+### Comparison Table
+Plugin Type | Target Location | Registered In | Used In | Injects At Runtime
+-- | -- | -- | -- | --
+add | Component .jsx | PluginContext.add | <PluginHook> or usePlugins | Inside the component tree
+wrap | Container .js | PluginContext.wrap | withPlugins() | Around the entire component
