@@ -4,8 +4,6 @@
 
 These are used to insert new UI elements into existing views.
 
-The `usePlugins(targetName)` hook is how components discover what plugins have been registered for them. This hook is called within Mirador **components**, such as `/src/components/AttributionPanel.jsx`.
-
 ### Key elements
 
 - **`PluginContext`** – A React context holding a plugin map for different targets:
