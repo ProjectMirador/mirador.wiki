@@ -1,6 +1,6 @@
 # Overview
 
-Mirador’s plugin system supports two types of plugins: **add** plugins and **wrap** plugins. The system is powerful, but using it effectively requires some understanding of Mirador’s architecture — particularly the distinction between **containers** and **components**.
+Mirador’s plugin system supports two types of plugins: **add** plugins and **wrap** plugins. The system is powerful, but using it requires some understanding of Mirador’s architecture — especially the difference between **containers** and **components**.
 
 
 > This page is a conceptual overview of the Mirador plugin system. For detailed guides on creating plugins, please see the related pages linked below.
