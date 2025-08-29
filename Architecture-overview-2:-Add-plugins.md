@@ -26,7 +26,7 @@ The `usePlugins(targetName)` hook is how components discover what plugins have b
 - **`PluginHook`** – A utility component that renders the matching add plugins for a given targetName. Uses `usePlugins` internally for standard rendering of registered plugins.
 - **`usePlugins(targetName)`** – A React hook that returns all add plugins registered for a given target component. Use directly in the component if custom rendering is desired.
 
-### 🔄 `usePlugins` vs `<PluginHook />`
+### `usePlugins` vs `<PluginHook />`
 
 Mirador provides two ways to render **add plugins** inside components:
 
@@ -37,7 +37,7 @@ Mirador provides two ways to render **add plugins** inside components:
 
 ---
 
-#### 🧩 `usePlugins(targetName)`
+#### `usePlugins(targetName)`
 
 - A **React hook** that retrieves all registered add plugins for the given `targetName`.
 - Returns an object:  
