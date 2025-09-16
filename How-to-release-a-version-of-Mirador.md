@@ -41,7 +41,11 @@ $ git push origin v3.x.x
 
 1. Release the npm package 
 
-    **Make sure you are first on the `master` branch.**
+    **Make sure you are first on the `main` branch.**
+    **ALWAYS BUILD THE PACKAGE FIRST**
+```
+npm run build
+```
 
     **Note:** if you are shipping an alpha or beta version, add the appropriate argument
      ```bash
