@@ -1,7 +1,7 @@
 # Mirador 3 / 4 Documentation
 
 ## Resources
-- [Live demo of `main`](https://mirador-dev.netlify.app/__tests__/integration/mirador/)
+- [Live demo of `main`](https://mirador-dev.netlify.app/)
 - [Frequently Asked Questions](https://github.com/ProjectMirador/mirador/wiki/Frequently-Asked-Questions)
 - [List of available live demo examples](https://github.com/ProjectMirador/mirador/wiki/M4-Demos---examples-with-different-configurations)
 
