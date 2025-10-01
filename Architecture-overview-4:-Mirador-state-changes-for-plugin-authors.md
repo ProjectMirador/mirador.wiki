@@ -8,7 +8,7 @@ Redux uses:
 * **Middleware** – logic that can run between actions and reducers
 
 Plugin authors might want to respond to state changes. This is an example of an analytics plugin that wants to know when a canvas is set. 
-Mirador emits an action in this case, which plugin authors can "listen" for. Here's what a plugin might look like:
+Mirador emits an action, which plugin authors can "listen" for.
 
 ```js
 import { all, put, select, takeEvery } from 'redux-saga/effects'
