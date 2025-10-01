@@ -51,14 +51,13 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 
 
 ### ActionTypes
-
-| Action Type |
-|-------------|
-| ADD_COMPANION_WINDOW |
-| UPDATE_COMPANION_WINDOW |
-| REMOVE_COMPANION_WINDOW |
-| TOGGLE_TOC_NODE |
-| UPDATE_WINDOW |
+| Action Type                    | Action Payload Schema                                                                 |
+|-------------------------------|----------------------------------------------------------------------------------------|
+| ADD_COMPANION_WINDOW          |                                                                                        |
+| UPDATE_COMPANION_WINDOW       |                                                                                        |
+| REMOVE_COMPANION_WINDOW       |                                                                                        |
+| TOGGLE_TOC_NODE               |                                                                                        |
+| UPDATE_WINDOW                 |                                                                                        |
 | REQUEST_CANVAS_ANNOTATIONS    | `{ windowId: string, canvasId: string }`                                              |
 | HOVER_ANNOTATION              | `{ windowId: string, annotationIds: Array<string> }`                                  |
 | REQUEST_ANNOTATION            | `{ targetId: string, annotationId: string }`                                          |
@@ -66,64 +65,58 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_ANNOTATION_FAILURE    | `{ targetId: string, annotationId: string, error: string }`                          |
 | DESELECT_ANNOTATION           | `{ windowId: string, annotationId: string }`                                          |
 | SELECT_ANNOTATION             | `{ windowId: string, annotationId: string }`                                          |
-| TOGGLE_ANNOTATION_DISPLAY     | `{ windowId: string }`
-| FOCUS_WINDOW |
-| SET_WORKSPACE_FULLSCREEN |
-| SET_WORKSPACE_VIEWPORT_POSITION |
-| ADD_MANIFEST |
-| ADD_WINDOW |
-| ADD_ERROR |
-| IMPORT_CONFIG |
-| IMPORT_MIRADOR_STATE |
-| SET_CANVAS |
-| MAXIMIZE_WINDOW |
-| MINIMIZE_WINDOW |
-| UPDATE_WINDOW_POSITION |
-| SET_WINDOW_SIZE |
-| REMOVE_WINDOW |
-| PICK_WINDOWING_SYSTEM |
-| REQUEST_MANIFEST |
-| RECEIVE_MANIFEST |
-| RECEIVE_MANIFEST_FAILURE |
-| REMOVE_ERROR |
-| SET_CONFIG |
-| UPDATE_WORKSPACE |
-| SET_WINDOW_THUMBNAIL_POSITION |
-| SET_WINDOW_VIEW_TYPE |
-| SET_WORKSPACE_ADD_VISIBILITY |
-| TOGGLE_WINDOW_SIDE_BAR |
-| TOGGLE_DRAGGING |
-| TOGGLE_ZOOM_CONTROLS |
-| UPDATE_CONFIG |
-| REMOVE_MANIFEST |
-| REQUEST_INFO_RESPONSE |
-| RECEIVE_INFO_RESPONSE |
-| RECEIVE_DEGRADED_INFO_RESPONSE |
-| RECEIVE_INFO_RESPONSE_FAILURE |
-| REMOVE_INFO_RESPONSE |
-| UPDATE_WORKSPACE_MOSAIC_LAYOUT |
-| UPDATE_VIEWPORT |
-| UPDATE_ELASTIC_WINDOW_LAYOUT |
-| ADD_AUTHENTICATION_REQUEST |
-| RESOLVE_AUTHENTICATION_REQUEST |
-| REQUEST_ACCESS_TOKEN |
-| RECEIVE_ACCESS_TOKEN |
-| RECEIVE_ACCESS_TOKEN_FAILURE |
-| RESET_AUTHENTICATION_STATE |
-| CLEAR_ACCESS_TOKEN_QUEUE |
-| REQUEST_SEARCH |
-| RECEIVE_SEARCH |
-| RECEIVE_SEARCH_FAILURE |
-| REMOVE_SEARCH |
-| SET_CONTENT_SEARCH_CURRENT_ANNOTATIONS |
-| UPDATE_LAYERS |
-| ADD_RESOURCE |
-| REMOVE_RESOURCE |
-| SHOW_COLLECTION_DIALOG |
-| HIDE_COLLECTION_DIALOG |
-
-
-
-
-
-
+| TOGGLE_ANNOTATION_DISPLAY     | `{ windowId: string }`                                                                |
+| FOCUS_WINDOW                  |                                                                                        |
+| SET_WORKSPACE_FULLSCREEN      |                                                                                        |
+| SET_WORKSPACE_VIEWPORT_POSITION |                                                                                     |
+| ADD_MANIFEST                  |                                                                                        |
+| ADD_WINDOW                    |                                                                                        |
+| ADD_ERROR                     |                                                                                        |
+| IMPORT_CONFIG                 |                                                                                        |
+| IMPORT_MIRADOR_STATE          |                                                                                        |
+| SET_CANVAS                    |                                                                                        |
+| MAXIMIZE_WINDOW               |                                                                                        |
+| MINIMIZE_WINDOW               |                                                                                        |
+| UPDATE_WINDOW_POSITION        |                                                                                        |
+| SET_WINDOW_SIZE               |                                                                                        |
+| REMOVE_WINDOW                 |                                                                                        |
+| PICK_WINDOWING_SYSTEM         |                                                                                        |
+| REQUEST_MANIFEST              |                                                                                        |
+| RECEIVE_MANIFEST              |                                                                                        |
+| RECEIVE_MANIFEST_FAILURE      |                                                                                        |
+| REMOVE_ERROR                  |                                                                                        |
+| SET_CONFIG                    |                                                                                        |
+| UPDATE_WORKSPACE              |                                                                                        |
+| SET_WINDOW_THUMBNAIL_POSITION |                                                                                        |
+| SET_WINDOW_VIEW_TYPE          |                                                                                        |
+| SET_WORKSPACE_ADD_VISIBILITY  |                                                                                        |
+| TOGGLE_WINDOW_SIDE_BAR        |                                                                                        |
+| TOGGLE_DRAGGING               |                                                                                        |
+| TOGGLE_ZOOM_CONTROLS          |                                                                                        |
+| UPDATE_CONFIG                 |                                                                                        |
+| REMOVE_MANIFEST               |                                                                                        |
+| REQUEST_INFO_RESPONSE         |                                                                                        |
+| RECEIVE_INFO_RESPONSE         |                                                                                        |
+| RECEIVE_DEGRADED_INFO_RESPONSE|                                                                                        |
+| RECEIVE_INFO_RESPONSE_FAILURE |                                                                                        |
+| REMOVE_INFO_RESPONSE          |                                                                                        |
+| UPDATE_WORKSPACE_MOSAIC_LAYOUT|                                                                                        |
+| UPDATE_VIEWPORT               |                                                                                        |
+| UPDATE_ELASTIC_WINDOW_LAYOUT  |                                                                                        |
+| ADD_AUTHENTICATION_REQUEST    |                                                                                        |
+| RESOLVE_AUTHENTICATION_REQUEST|                                                                                        |
+| REQUEST_ACCESS_TOKEN          |                                                                                        |
+| RECEIVE_ACCESS_TOKEN          |                                                                                        |
+| RECEIVE_ACCESS_TOKEN_FAILURE  |                                                                                        |
+| RESET_AUTHENTICATION_STATE    |                                                                                        |
+| CLEAR_ACCESS_TOKEN_QUEUE      |                                                                                        |
+| REQUEST_SEARCH                |                                                                                        |
+| RECEIVE_SEARCH                |                                                                                        |
+| RECEIVE_SEARCH_FAILURE        |                                                                                        |
+| REMOVE_SEARCH                 |                                                                                        |
+| SET_CONTENT_SEARCH_CURRENT_ANNOTATIONS |                                                                               |
+| UPDATE_LAYERS                 |                                                                                        |
+| ADD_RESOURCE                  |                                                                                        |
+| REMOVE_RESOURCE               |                                                                                        |
+| SHOW_COLLECTION_DIALOG        |                                                                                        |
+| HIDE_COLLECTION_DIALOG        |                                                                                        |
