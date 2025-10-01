@@ -53,10 +53,10 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 ### ActionTypes
 | Action Type                    | Action Payload Schema                                                                 |
 |-------------------------------|----------------------------------------------------------------------------------------|
-| ADD_COMPANION_WINDOW          |                                                                                        |
-| UPDATE_COMPANION_WINDOW       |                                                                                        |
-| REMOVE_COMPANION_WINDOW       |                                                                                        |
-| TOGGLE_TOC_NODE               |                                                                                        |
+| ADD_COMPANION_WINDOW  | `{ id: string, payload: { id: string, windowId: string, content?: any, position?: any, ... }, windowId: string }`         |
+| UPDATE_COMPANION_WINDOW | `{ id: string, payload: object, windowId: string }`                                                                     |
+| REMOVE_COMPANION_WINDOW | `{ id: string, windowId: string }`                                                                                      |
+| TOGGLE_TOC_NODE       | `{ id: string, payload: { [nodeId: string]: { expanded: boolean } }, windowId: string }`                                  |
 | UPDATE_WINDOW                 |                                                                                        |
 | REQUEST_CANVAS_ANNOTATIONS    | `{ windowId: string, canvasId: string }`                                              |
 | HOVER_ANNOTATION              | `{ windowId: string, annotationIds: Array<string> }`                                  |
@@ -74,7 +74,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | ADD_ERROR                     |                                                                                        |
 | IMPORT_CONFIG                 |                                                                                        |
 | IMPORT_MIRADOR_STATE          |                                                                                        |
-| SET_CANVAS                    |                                                                                        |
+| SET_CANVAS             | `{ windowId: string, canvasId: string, visibleCanvases: Array<string>, preserveViewport: boolean, ...options }` |
 | MAXIMIZE_WINDOW               |                                                                                        |
 | MINIMIZE_WINDOW               |                                                                                        |
 | UPDATE_WINDOW_POSITION        |                                                                                        |
@@ -101,14 +101,14 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_INFO_RESPONSE_FAILURE |                                                                                        |
 | REMOVE_INFO_RESPONSE          |                                                                                        |
 | UPDATE_WORKSPACE_MOSAIC_LAYOUT|                                                                                        |
-| UPDATE_VIEWPORT               |                                                                                        |
+| UPDATE_VIEWPORT        | `{ windowId: string, payload: object }`                                               |
 | UPDATE_ELASTIC_WINDOW_LAYOUT  |                                                                                        |
-| ADD_AUTHENTICATION_REQUEST    |                                                                                        |
-| RESOLVE_AUTHENTICATION_REQUEST|                                                                                        |
-| REQUEST_ACCESS_TOKEN          |                                                                                        |
-| RECEIVE_ACCESS_TOKEN          |                                                                                        |
-| RECEIVE_ACCESS_TOKEN_FAILURE  |                                                                                        |
-| RESET_AUTHENTICATION_STATE    |                                                                                        |
+| ADD_AUTHENTICATION_REQUEST        | `{ windowId: string, id: string, profile?: string }`                             |
+| RESOLVE_AUTHENTICATION_REQUEST    | `{ id: string, tokenServiceId: string, ...props: object }`                       |
+| REQUEST_ACCESS_TOKEN              | `{ serviceId: string, authId: string }`                                          |
+| RECEIVE_ACCESS_TOKEN              | `{ authId: string, serviceId: string, json: object }`                            |
+| RECEIVE_ACCESS_TOKEN_FAILURE      | `{ authId: string, serviceId: string, error: object }`                           |
+| RESET_AUTHENTICATION_STATE        | `{ id: string, tokenServiceId: string }`  
 | CLEAR_ACCESS_TOKEN_QUEUE      |                                                                                        |
 | REQUEST_SEARCH                |                                                                                        |
 | RECEIVE_SEARCH                |                                                                                        |
@@ -116,7 +116,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | REMOVE_SEARCH                 |                                                                                        |
 | SET_CONTENT_SEARCH_CURRENT_ANNOTATIONS |                                                                               |
 | UPDATE_LAYERS                 |                                                                                        |
-| ADD_RESOURCE                  |                                                                                        |
-| REMOVE_RESOURCE               |                                                                                        |
+| ADD_RESOURCE     | `{ manifestId: string, manifestJson?: object, payload?: object }`           |
+| REMOVE_RESOURCE  | `{ manifestId: string }`                                                    |
 | SHOW_COLLECTION_DIALOG        |                                                                                        |
 | HIDE_COLLECTION_DIALOG        |                                                                                        |
