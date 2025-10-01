@@ -59,14 +59,14 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | REMOVE_COMPANION_WINDOW |
 | TOGGLE_TOC_NODE |
 | UPDATE_WINDOW |
-| REQUEST_CANVAS_ANNOTATIONS |
-| HOVER_ANNOTATION |
-| REQUEST_ANNOTATION |
-| RECEIVE_ANNOTATION |
-| RECEIVE_ANNOTATION_FAILURE |
-| DESELECT_ANNOTATION |
-| SELECT_ANNOTATION |
-| TOGGLE_ANNOTATION_DISPLAY |
+| REQUEST_CANVAS_ANNOTATIONS    | `{ windowId: string, canvasId: string }`                                              |
+| HOVER_ANNOTATION              | `{ windowId: string, annotationIds: Array<string> }`                                  |
+| REQUEST_ANNOTATION            | `{ targetId: string, annotationId: string }`                                          |
+| RECEIVE_ANNOTATION            | `{ targetId: string, annotationId: string, annotationJson: object }`                 |
+| RECEIVE_ANNOTATION_FAILURE    | `{ targetId: string, annotationId: string, error: string }`                          |
+| DESELECT_ANNOTATION           | `{ windowId: string, annotationId: string }`                                          |
+| SELECT_ANNOTATION             | `{ windowId: string, annotationId: string }`                                          |
+| TOGGLE_ANNOTATION_DISPLAY     | `{ windowId: string }`
 | FOCUS_WINDOW |
 | SET_WORKSPACE_FULLSCREEN |
 | SET_WORKSPACE_VIEWPORT_POSITION |
