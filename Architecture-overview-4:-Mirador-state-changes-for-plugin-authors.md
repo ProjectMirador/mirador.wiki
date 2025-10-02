@@ -102,17 +102,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_INFO_RESPONSE_FAILURE | `{ infoId: string, error: string, tokenServiceId?: string }`                                             |
 | REMOVE_INFO_RESPONSE        | `{ infoId: string }`                                                                                        |
 | UPDATE_WORKSPACE_MOSAIC_LAYOUT  | `{ layout: Object }`                                                    |
-| UPDATE_VIEWPORT        | `{
-  windowId: string,
-  payload: {
-    bounds: object,
-    flip: boolean,
-    rotation: number,
-    x: number,
-    y: number,
-    zoom: number,
-  }
-}`|
+| UPDATE_VIEWPORT        | `{windowId: string, payload: {bounds: object, flip: boolean, rotation: number, x: number ,y: number,zoom: number} }`|
 | UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: {
     height: number,
     width: number,
