@@ -78,17 +78,13 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | SET_CANVAS             | `{ windowId: string, canvasId: string, visibleCanvases: Array<string>, preserveViewport: boolean, ...options }` |
 | MAXIMIZE_WINDOW            | `{ windowId: string }`                                                                                                           |
 | MINIMIZE_WINDOW            | `{ windowId: string }`                                                                                                           |
-| UPDATE_WINDOW_POSITION        |                                                                                        |
-| SET_WINDOW_SIZE               |                                                                                        |
 | REMOVE_WINDOW              | `{ windowId: string }`                                                                                                           |
-| PICK_WINDOWING_SYSTEM         |                                                                                        |
 | REQUEST_MANIFEST        | `{ manifestId: string, properties?: object }`                          |
 | RECEIVE_MANIFEST        | `{ manifestId: string, manifestJson: object }`                         |
 | RECEIVE_MANIFEST_FAILURE | `{ manifestId: string, error: string | object }`                      |
 | REMOVE_ERROR| `{ id: string }`                     |
 | SET_CONFIG            | `{ config: object }`                             |
 | UPDATE_WORKSPACE                | `{ config: Object }`                                                    |
-| SET_WINDOW_THUMBNAIL_POSITION |                                                                                        |
 | SET_WINDOW_VIEW_TYPE       | `{ windowId: string, viewType: string }`                                                                                         |
 | SET_WORKSPACE_ADD_VISIBILITY    | `{ isWorkspaceAddVisible: boolean }`                                  |
 | TOGGLE_WINDOW_SIDE_BAR     | `{ windowId: string }`                                                                                                           |
@@ -103,12 +99,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | REMOVE_INFO_RESPONSE        | `{ infoId: string }`                                                                                        |
 | UPDATE_WORKSPACE_MOSAIC_LAYOUT  | `{ layout: Object }`                                                    |
 | UPDATE_VIEWPORT        | `{windowId: string, payload: {bounds: object, flip: boolean, rotation: number, x: number ,y: number,zoom: number} }`|
-| UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: {
-    height: number,
-    width: number,
-    x: number,
-    y: number,
-  } }` |
+| UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: { height: number, width: number, x: number, y: number } }` |
 | ADD_AUTHENTICATION_REQUEST        | `{ windowId: string, id: string, profile?: string }`                             |
 | RESOLVE_AUTHENTICATION_REQUEST    | `{ id: string, tokenServiceId: string, ...props: object }`                       |
 | REQUEST_ACCESS_TOKEN              | `{ serviceId: string, authId: string }`                                          |
