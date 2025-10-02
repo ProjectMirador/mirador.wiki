@@ -67,7 +67,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | SELECT_ANNOTATION             | `{ windowId: string, annotationId: string }`                                          |
 | TOGGLE_ANNOTATION_DISPLAY     | `{ windowId: string }`                                                                |
 | FOCUS_WINDOW               | `{ windowId: string, pan?: boolean }`                                                                                            |
-| SET_WORKSPACE_FULLSCREEN      |                                                                                        |
+| SET_WORKSPACE_FULLSCREEN      |                     `{ isFullscreenEnabled: boolean }`                                                                   |
 | SET_WORKSPACE_VIEWPORT_POSITION | (setWorkspaceViewportPosition) `{ payload: { position: { x: number, y: number } } }`                 |
 | SET_WORKSPACE_VIEWPORT_POSITION | (setWorkspaceViewportDimensions) `{ payload: { position: { width: number, height: number } } }`        |
 | ADD_MANIFEST                  |                                                                                        |
