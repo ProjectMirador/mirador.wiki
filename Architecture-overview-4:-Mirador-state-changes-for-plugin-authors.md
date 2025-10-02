@@ -105,19 +105,19 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | UPDATE_VIEWPORT        | `{
   windowId: string,
   payload: {
-    bounds: object,     // from viewport.getBounds(), typically { x: number, y: number, width: number, height: number }
-    flip: boolean,      // from viewport.getFlip()
-    rotation: number,   // from viewport.getRotation()
-    x: number,          // rounded viewport center x
-    y: number,          // rounded viewport center y
-    zoom: number,       // zoom scale value
+    bounds: object,
+    flip: boolean,
+    rotation: number,
+    x: number,
+    y: number,
+    zoom: number,
   }
-}`                                               |
+}`|
 | UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: {
-    height: number, // parsed from ref.style.height minus companionWindowDimensions.height
-    width: number,  // parsed from ref.style.width minus companionWindowDimensions.width
-    x: number,      // adjusted position.x (minus offsetX)
-    y: number,      // adjusted position.y (minus offsetY)
+    height: number,
+    width: number,
+    x: number,
+    y: number,
   } }` |
 | ADD_AUTHENTICATION_REQUEST        | `{ windowId: string, id: string, profile?: string }`                             |
 | RESOLVE_AUTHENTICATION_REQUEST    | `{ id: string, tokenServiceId: string, ...props: object }`                       |
