@@ -81,7 +81,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | REMOVE_WINDOW              | `{ windowId: string }`                                                                                                           |
 | REQUEST_MANIFEST        | `{ manifestId: string, properties?: object }`                          |
 | RECEIVE_MANIFEST        | `{ manifestId: string, manifestJson: object }`                         |
-| RECEIVE_MANIFEST_FAILURE | `{ manifestId: string, error: string | object }`                      |
+| RECEIVE_MANIFEST_FAILURE | `{ manifestId: string, error: string or object }`                      |
 | REMOVE_ERROR| `{ id: string }`                     |
 | SET_CONFIG            | `{ config: object }`                             |
 | UPDATE_WORKSPACE                | `{ config: Object }`                                                    |
