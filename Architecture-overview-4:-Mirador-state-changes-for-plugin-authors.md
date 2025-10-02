@@ -73,7 +73,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | SET_WORKSPACE_VIEWPORT_POSITION | (setWorkspaceViewportPosition) `{ payload: { position: { x: number, y: number } } }`                 |
 | SET_WORKSPACE_VIEWPORT_POSITION | (setWorkspaceViewportDimensions) `{ payload: { position: { width: number, height: number } } }`        |
 | ADD_MANIFEST                  |                                                                                        |
-| ADD_WINDOW                 | *Thunk action* — dispatches `{ type: ActionTypes.ADD_WINDOW, window: object, companionWindows: Array<object>, elasticLayout: object, manifest?: object }` |
+| ADD_WINDOW                 | `{ window: { ...defaultOptions, ...options }, companionWindows: Array<object>, elasticLayout: object, manifest?: object }` |
 | ADD_ERROR   | `{ id: string, message: string }`    |
 | IMPORT_CONFIG         | `{ config: object }`                             |
 | IMPORT_MIRADOR_STATE  | `{ state: object (with workspace.id: string) }`|
