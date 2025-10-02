@@ -54,11 +54,10 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | Action Type                    | Action Payload Schema                                                                 |
 |-------------------------------|----------------------------------------------------------------------------------------|
 | ADD_COMPANION_WINDOW  | `{ id: string, payload: { id: string, windowId: string, content?: any, position?: any, ... }, windowId: string }`         |
-| UPDATE_COMPANION_WINDOW | payload varies on origin of call.`{ id: string, payload: object, windowId: string }`                                                                   |
+| UPDATE_COMPANION_WINDOW | payload varies on dispatch context (see calls to `updateCompanionWindow`, `setWindowThumbnailPosition`, ) `{ id: string, payload: object, windowId: string }`                                                                   |
 | REMOVE_COMPANION_WINDOW | `{ id: string, windowId: string }`                                                                                      |
 | TOGGLE_TOC_NODE       | `{ id: string, payload: { [nodeId: string]: { expanded: boolean } }, windowId: string }`                                  |
-| UPDATE_WINDOW              | `{ id: string, payload: object }`                                                                                          |
-| UPDATE_WINDOW (setCompanionAreaOpen) | `{ id: string, payload: { companionAreaOpen: boolean } }`                                                                    |
+| UPDATE_WINDOW              | payload varies on dispatch (see calls to updateWindow) `{ id: string, payload: object }`                                                                                          |                                                                |
 | REQUEST_CANVAS_ANNOTATIONS    | `{ windowId: string, canvasId: string }`                                              |
 | HOVER_ANNOTATION              | `{ windowId: string, annotationIds: Array<string> }`                                  |
 | REQUEST_ANNOTATION            | `{ targetId: string, annotationId: string }`                                          |
@@ -103,8 +102,23 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_INFO_RESPONSE_FAILURE | `{ infoId: string, error: string, tokenServiceId?: string }`                                             |
 | REMOVE_INFO_RESPONSE        | `{ infoId: string }`                                                                                        |
 | UPDATE_WORKSPACE_MOSAIC_LAYOUT  | `{ layout: Object }`                                                    |
-| UPDATE_VIEWPORT        | `{ windowId: string, payload: object }`                                               |
-| UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: object }` |
+| UPDATE_VIEWPORT        | `{
+  windowId: string,
+  payload: {
+    bounds: object,     // from viewport.getBounds(), typically { x: number, y: number, width: number, height: number }
+    flip: boolean,      // from viewport.getFlip()
+    rotation: number,   // from viewport.getRotation()
+    x: number,          // rounded viewport center x
+    y: number,          // rounded viewport center y
+    zoom: number,       // zoom scale value
+  }
+}`                                               |
+| UPDATE_ELASTIC_WINDOW_LAYOUT | `{ windowId: string, payload: {
+    height: number, // parsed from ref.style.height minus companionWindowDimensions.height
+    width: number,  // parsed from ref.style.width minus companionWindowDimensions.width
+    x: number,      // adjusted position.x (minus offsetX)
+    y: number,      // adjusted position.y (minus offsetY)
+  } }` |
 | ADD_AUTHENTICATION_REQUEST        | `{ windowId: string, id: string, profile?: string }`                             |
 | RESOLVE_AUTHENTICATION_REQUEST    | `{ id: string, tokenServiceId: string, ...props: object }`                       |
 | REQUEST_ACCESS_TOKEN              | `{ serviceId: string, authId: string }`                                          |
@@ -118,7 +132,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | REMOVE_SEARCH                   | `{ windowId: string, companionWindowId: string }`                                             |
 | SET_CONTENT_SEARCH_CURRENT_ANNOTATIONS | `{ windowId: string, companionWindowId: string, annotationIds: Array<string> }`         |
 | UPDATE_LAYERS                 |                `{ windowId: string, canvasId: string, payload: { [layerId: string]: { opacity?: number, visibility?: boolean, index?: number } } }`                                                                        |
-| ADD_RESOURCE     | `{ manifestId: string, manifestJson?: object, payload?: object }`           |
+| ADD_RESOURCE     | `{ manifestId: string, manifestJson?: object, payload?: { provider: string }          |
 | REMOVE_RESOURCE  | `{ manifestId: string }`                                                    |
 | SHOW_COLLECTION_DIALOG     | `{ manifestId: string, dialogCollectionPath?: Array, windowId?: string }`                                                        |
 | HIDE_COLLECTION_DIALOG     | `{ windowId: string }`                                                                                                           |
