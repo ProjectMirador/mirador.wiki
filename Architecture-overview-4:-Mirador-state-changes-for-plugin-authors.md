@@ -118,7 +118,7 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_SEARCH_FAILURE           | `{ windowId: string, companionWindowId: string, searchId: string, error: string }`             |
 | REMOVE_SEARCH                   | `{ windowId: string, companionWindowId: string }`                                             |
 | SET_CONTENT_SEARCH_CURRENT_ANNOTATIONS | `{ windowId: string, companionWindowId: string, annotationIds: Array<string> }`         |
-| UPDATE_LAYERS                 |                                                                                        |
+| UPDATE_LAYERS                 |                `{ windowId: string, canvasId: string, payload: { [layerId: string]: { opacity?: number, visibility?: boolean, index?: number } } }`                                                                        |
 | ADD_RESOURCE     | `{ manifestId: string, manifestJson?: object, payload?: object }`           |
 | REMOVE_RESOURCE  | `{ manifestId: string }`                                                    |
 | SHOW_COLLECTION_DIALOG     | `{ manifestId: string, dialogCollectionPath?: Array, windowId?: string }`                                                        |
