@@ -106,7 +106,6 @@ The plugin can be included in Mirador's typical plugin array on initialization (
 | RECEIVE_ACCESS_TOKEN              | `{ authId: string, serviceId: string, json: object }`                            |
 | RECEIVE_ACCESS_TOKEN_FAILURE      | `{ authId: string, serviceId: string, error: object }`                           |
 | RESET_AUTHENTICATION_STATE        | `{ id: string, tokenServiceId: string }`  
-| CLEAR_ACCESS_TOKEN_QUEUE      |                                                                                        |
 | REQUEST_SEARCH                   | `{ windowId: string, companionWindowId: string, searchId: string, query: string }`             |
 | RECEIVE_SEARCH                   | `{ windowId: string, companionWindowId: string, searchId: string, searchJson: object }`        |
 | RECEIVE_SEARCH_FAILURE           | `{ windowId: string, companionWindowId: string, searchId: string, error: string }`             |
