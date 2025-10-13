@@ -72,8 +72,8 @@ Here is an example of what your peer dependencies would look like:
 ```json
   "peerDependencies": {
     "@mui/icons-material": "^7.0.0",
-    "@mui/material": "7.x",
-    "@mui/system": "7.x",
+    "@mui/material": "^7.0.0",
+    "@mui/system": "^7.0.0",
     "react": "^18.0.0 || ^19.0.0",
     "react-dom": "^18.0.0 || ^19.0.0",
     "mirador": "^4.0.0"
