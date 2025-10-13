@@ -21,11 +21,66 @@ From here you should edit Vite's default config to distribute in **Library Mode*
 
 **Note:** Vite is definitely not required, it is just a tool we find handy for setting up and building plugins. You can design your framework as desired. React is the only requirement.
 
+As an example here is a simple build script that you could end-up with:
+Here is the basic setup for a Mirador plugin build config.
+
+```js
+// vite.config.js
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import fs from 'fs/promises';
+import pkg from './package.json';
+
+/**
+ * Vite configuration
+ */
+export default defineConfig({
+  build: {
+    lib: {
+      entry: './src/index.js',
+      fileName: (format) => (format === 'umd' ? 'plugin-name.min.js': 'plugin-name.es.js'),
+      formats: ['umd', 'es'], // Provide umd and es module builds.
+      name: 'YourPluginNames', // The name of the global for the umd build.
+    },
+    rollupOptions: {
+      // Exclude the peer dependencies from your final bundle. These are the dependencies from mirrador.
+      external: (id) => {
+        const peers = Object.keys(pkg.peerDependencies);
+        return peers.indexOf(id) > -1
+          || peers.find((peer) => id.startsWith(`${peer}/`));
+      },
+    },
+    // Enable source mapping for better debuging.
+    sourcemap: true,
+  },
+  plugins: [react()],
+  server: {
+    open: 'demo/src/index.html', // Your file for demonstrating your plugin.
+    port: 4444, // Port to use on localhost.
+  },
+})
+
+```
+
+
 ### Dependencies
 Once you have a scaffolded React app, make sure the dependencies play well with Mirador 4.
 * React version requirement of React 18+
 * Material UI 5.
 
+Here is an example of what your peer dependencies would look like:
+```json
+  "peerDependencies": {
+    "@mui/icons-material": "^7.0.0",
+    "@mui/material": "7.x",
+    "@mui/system": "7.x",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0",
+    "mirador": "^4.0.0"
+  },
+```
+
+### Vite build.
 
 ### Plugin conventions
 
