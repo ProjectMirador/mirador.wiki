@@ -13,4 +13,25 @@ Annotation creation is not included with the default build. Annotation creation 
 
 For Mirador 4, See [TETRAS-IIIF/mirador-annotation-editor](https://github.com/TETRAS-IIIF/mirador-annotation-editor) 
 
-For Mirador 3, See [projectmirador/mirador-annotations](https://github.com/ProjectMirador/mirador-annotations) (Unmaintained now) for more information and configuration examples.
+For Mirador 3, See [projectmirador/mirador-annotations](https://github.com/ProjectMirador/mirador-annotations) (Unmaintained now) 
+
+### Annotation on video 
+
+See https://github.com/TETRAS-IIIF/mirador-video and https://github.com/ProjectMirador/mirador/issues/4251
+
+### Filtering annotation
+
+Since https://github.com/ProjectMirador/mirador/pull/4218/changes, Mirador display by default all the annotations (no filtering on the motivation).
+
+TODO : when officially release, indicate the Mirador version 
+
+If you want to keep old behavior, integrate following line in your Mirador configuration : 
+
+```js
+ annotations: {
+    htmlSanitizationRuleSet: 'iiif', // See src/lib/htmlRules.js for acceptable values
+    filteredMotivations: ['oa:commenting', 'oa:tagging', 'sc:painting', 'commenting', 'tagging'],
+    // filteredMotivations: if empty, all annotation motivations will be shown.
+    // Otherwise, only annotations with motivations listed in the array will be shown.
+  },
+```
