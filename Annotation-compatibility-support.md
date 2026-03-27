@@ -25,7 +25,7 @@ Since https://github.com/ProjectMirador/mirador/pull/4218/changes, Mirador displ
 
 TODO : when officially release, indicate the Mirador version 
 
-If you want to keep old behavior, integrate following line in your Mirador configuration : 
+If you want to keep old behavior, integrate following lines in your Mirador configuration : 
 
 ```js
  annotations: {
