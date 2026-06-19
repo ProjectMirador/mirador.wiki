@@ -65,3 +65,4 @@ npm run build
       ![screen shot 2019-03-06 at 7 16 53 am](https://user-images.githubusercontent.com/1656824/53887741-248dae80-3fe0-11e9-9efe-4311b19c4aa4.png)
 
 1. Send release announcement to Mirador community
+2. Update related repositories: the core plugins (share, download, and image-tools), and the integration repo, to use the new version.
