@@ -43,6 +43,7 @@ npm notice shasum: 02ba890839555f81f1c46aab486ca1973468b516
 ```bash
  npm publish  --dry-run --tag alpha
 ```
+## Publish the release on `npm`
 
 6. Actually publish when ready: `npm publish`
 
