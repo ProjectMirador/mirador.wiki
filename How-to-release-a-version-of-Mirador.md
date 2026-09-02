@@ -21,7 +21,7 @@ Note: Mirador uses [Semantic Versioning](https://semver.org/) to determine versi
 4. Create the tag: `git tag v4.x.x`
 3. Push the tag: `git push origin v4.x.x`
 
-## Build the package for release to `npm`
+## Prepare the package for release to `npm`
 1. Run `npm ci` -- this command respects absolutely whatever is in `package-lock.json`, which is not true of the `npm install` command.
 2. `npm run clean` -- cleans the dist folder
 3. `npm run build` -- rebuild dist folder
