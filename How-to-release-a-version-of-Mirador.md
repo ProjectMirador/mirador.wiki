@@ -45,7 +45,7 @@ npm notice shasum: 02ba890839555f81f1c46aab486ca1973468b516
 ```
 ## Publish the release on `npm`
 
-6. Actually publish when ready: `npm publish`
+1. Actually publish when ready: `npm publish`
 
 ## Publish the release on Github
 1. Go into the Github Releases area of the UI
@@ -55,10 +55,10 @@ npm notice shasum: 02ba890839555f81f1c46aab486ca1973468b516
 3. Your new tag should be at the top of the list. Click the `...` menu, and then click "Create release from this tag"
 4. On the Release edit screen, name your release `v4.x.x` to match the tag
 5. Use the "Generate Release Notes" button -- if desired, reorganize or add to this. Consider describing the following categories of changes:
-- Breaking changes
-- New Features and improvements
-- Bug Fixes
-- Upgrade notes
+     - Breaking changes
+     - New Features and improvements
+     - Bug Fixes
+     - Upgrade notes
 
 ## Follow-on work
 Every time we release, there is follow-on work. As of now (September 2026) these are the dependent repositories that require follow-on upgrades:
