@@ -27,7 +27,7 @@ var mirador = Mirador.viewer({
   },
   "windows": [
     {
-      "loadedManifest": "https://mps.lib.harvard.edu/iiif/2/URN-3:FHCL.HOUGH:12007389",
+      "manifestId": "https://mps.lib.harvard.edu/iiif/2/URN-3:FHCL.HOUGH:12007389",
       "canvasId": "https://nrs.lib.harvard.edu/URN-3:FHCL.HOUGH:12007389:MANIFEST:2/canvas/canvas-drs:48309546",
       "thumbnailNavigationPosition": 'far-bottom'
     }
