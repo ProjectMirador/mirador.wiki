@@ -8,9 +8,9 @@ $ npm run test
 ## Record the new version in `package.json` and `package-lock.json`
 Note: Mirador uses [Semantic Versioning](https://semver.org/) to determine version numbers.
 
-1. Locally, prepare a PR to update the version number in `./package.json` and at the top of `./package-lock.json`. I usually create a local branch that will NOT conflict with the Github tag name (explained below). The only rule here is don't name your branch `v4.x.x` -- usually use `version4.x.x`.
-2. `git add package.json package-lock.json`
-3. `git commit -m "Bump version to 4.x.x`"
+1. Locally, prepare a PR to update the version number in `./package.json` and at the top of `./package-lock.json`. I usually create a local branch that will NOT conflict with the Github tag name (explained below). The only rule here is don't name your branch `v4.x.x`.
+2. You can hand-edit `package.json` with the new version number and then run `npm i --package-lock-only` to update `package-lock.json`
+2. Add and commit these changes locally: `git commit -m "Bump version to 4.x.x`"
 4. `gh pr create` -- or create the PR in your preferred manner
 5. Get this PR merged into `main`. Once main is on this version number, you can proceed to next steps.
 6. Note: it will be cleanest if you refrain from merging other PRs into main until this process is done. That way, your last commit message of "Bump version to 4.x.x" will align with the tag.
@@ -74,7 +74,7 @@ Every time we release, there is follow-on work. As of now (September 2026) these
 - Then, if the upgrade is significant enough, you must follow the same process above to release a new version of each plugin
 
 ### 3. Mirador website
-- For minor updates, this should be automatically incremented on `npm install`. See https://github.com/ProjectMirador/mirador-website/blob/772afb82633a1daacb90082c2b7c7f9c9eda54ed/package.json#L13
+- For minor version updates, this should be automatically incremented on `npm install`. See https://github.com/ProjectMirador/mirador-website/blob/772afb82633a1daacb90082c2b7c7f9c9eda54ed/package.json#L13
 - You will need to check out the repository, `npm install` the new version, and then PR that into `mirador-website` `main`. Once merged into main, it will automatically deploy with the new version.
 
 
