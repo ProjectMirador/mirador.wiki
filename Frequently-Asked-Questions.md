@@ -134,7 +134,7 @@ Yes, initialize a `window` or a `window` config object with the `defaultSearchQu
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
   windows: [{
-    loadedManifest: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest',
+    manifestId: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest',
     defaultSearchQuery: 'NSF'
   }],
 })
@@ -151,7 +151,7 @@ var miradorInstance = Mirador.viewer({
   id: 'mirador',
   windows: [{
     id: 'known-window-id',
-    loadedManifest: 'https://iiif.harvardartmuseums.org/manifests/object/299843',
+    manifestId: 'https://iiif.harvardartmuseums.org/manifests/object/299843',
   }],
 });
 // We create the action first. Note we are using a specified `windowId` here. This could be accessed from the store instead of specifying upfront.
@@ -237,7 +237,7 @@ See: https://codesandbox.io/s/mirador-dispatch-view-changes-80vym
 var miradorInstance = Mirador.viewer({
   id: 'mirador',
   windows: [{
-    loadedManifest: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest'
+    manifestId: 'https://purl.stanford.edu/fg165hz3589/iiif/manifest'
   }]
   osdConfig: {
     maxZoomPixelRatio: 5
