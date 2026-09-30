@@ -15,12 +15,12 @@ const state = {
   windows: {
     'window-1': {
       id: 'window-1',
-      canvasIndex: 5,
+      canvasId: 'canvas-x',
       manifestId: 'manifest-1'
     },
     'window-2': {
       id: 'window-2',
-      canvasIndex: 2,
+      canvasId: 'canvas-z',
       manifestId: 'manifest-2'
     },
   },
@@ -44,7 +44,7 @@ const state = {
 }
 ```
 
-As you can see, there are three pieces of data at the top level of the state: `windows`, `manifests` and `config`. Let's consider the first two. `windows` and `manifests` are database like __tables__. Each table has a bunch of rows that each have an ID (e.g. `window-1` and `window-2`). Each row has a number of fields (e.g. `canvasIndex`). For the sake of convenient access, the ID of an row is copied in one of the fields.
+As you can see, there are three pieces of data at the top level of the state: `windows`, `manifests` and `config`. Let's consider the first two. `windows` and `manifests` are database like __tables__. Each table has a bunch of rows that each have an ID (e.g. `window-1` and `window-2`). Each row has a number of fields (e.g. `canvasId`). For the sake of convenient access, the ID of an row is copied in one of the fields.
 
 If a piece of data has a relation to another piece of data somewhere in the store it can reference this data by ID. For example, the `window-1` has a relation to `manifest-1` and stores the ID of this manifest in the `manifestId` field, rather than storing the entire manifest object.
 
@@ -128,7 +128,7 @@ import { createTableReducerActions, createSingletonReducerActions } from './crea
 import actionTypes from './actionTypes';
 
 const windowDefaults = {
-  canvasIndex: 0,
+  canvasId: '',
   manifestId: null,
   rangeId: null,
   xywh: [0, 0, 400, 400],
